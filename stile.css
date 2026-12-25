@@ -82,6 +82,14 @@ summary h3{flex:1}details .chips{padding:2px 0 18px}
 .dett{padding:0 6px 14px 48px;font-size:15px}.dett p{margin-bottom:8px}.posiz{font-weight:700;color:var(--oro)}
 .avatar{display:grid;grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px;margin:10px 0}.avatar button{font-size:28px;line-height:1;min-height:50px;border-radius:12px;background:var(--velo);padding:0}.squadra .avatar button{background:var(--notte)}.avatar button[aria-pressed=true]{background:var(--carta)!important}.avatar button:disabled{opacity:.2}
 .avbtn{width:64px;height:64px;font-size:38px;line-height:1;border-radius:16px;background:var(--notte);padding:0}.avgrande{font-size:92px;line-height:1.15}
+/* battute e finale */
+.battuta{display:flex;gap:10px;align-items:flex-start;background:var(--oro);color:#2b2000;border-radius:16px 16px 16px 4px;padding:12px 14px;margin:16px 0;font-weight:700;font-size:18px;line-height:1.3}.tv .battuta{font-size:clamp(20px,2.2vw,36px)}
+#festa{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:8}#festa i{position:absolute;top:-20px;width:11px;height:15px;animation:cade linear both}@keyframes cade{to{transform:translate(var(--x),110vh) rotate(900deg)}}
+.podio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end;margin:18px 0 10px;min-height:310px}.gradino{text-align:center}.gradino b{display:block;font:20px/1.1 Lilita;margin:4px 0 8px;overflow-wrap:anywhere}.gradino .avgrande{font-size:clamp(48px,15vw,84px)}
+.blocco{background:var(--c);color:#111;border-radius:12px 12px 0 0;display:grid;align-content:start;justify-items:center;padding-top:10px;font:34px/1 Lilita}.blocco small{font-size:20px;margin-top:8px}.g1 .blocco{height:150px}.g2 .blocco{height:108px}.g3 .blocco{height:76px;padding-top:8px;font-size:26px}
+.pena{background:var(--carta);color:var(--inchiostro);border-radius:18px;padding:18px}.pena .disp{font-size:25px;line-height:1.2}
+.pagelle{list-style:none;padding:0;margin:8px 0}.pagelle li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--riga)}.voto{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--rosso);font:28px Lilita}
+@media(prefers-reduced-motion:no-preference){.sorpresa{animation:sale .7s cubic-bezier(.2,1.4,.4,1) both;animation-delay:calc(var(--d) + var(--passato,0s))}@keyframes sale{from{opacity:0;transform:translateY(60px) scale(.8)}}}
 /* immagini, esiti, premi, torneo */
 .foto{display:block;width:100%;max-height:min(44dvh,420px);object-fit:contain;border-radius:10px;margin:4px 0 14px;background:#0000000d}
 .ascolta{font-weight:700;margin:10px 0 0}.cred{font-size:13px;opacity:.75;margin-top:4px}
