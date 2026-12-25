@@ -34,7 +34,7 @@ document.addEventListener('pointerdown', sblocca);
 
 /* ---------- musica: melodie suonate dal gioco o basi caricate ---------- */
 let mus = null, ripresa = null; // cosa sta suonando e da dove riprendere
-const haMusica = q => !!(q.mel || q.base || q.aud), lettore = new Audio(); // un solo lettore: sull'iPhone resta sbloccato
+const haMusica = q => !!(q.mel || q.base || q.aud || q.ap), lettore = new Audio(); // un solo lettore: sull'iPhone resta sbloccato
 const NOTE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
 function fermaMusica() { if (!mus) return; clearTimeout(mus.t); try { if (mus.g) mus.g.disconnect(); else { ripresa = { id: mus.id, t: lettore.currentTime }; lettore.pause(); } } catch {} mus = null; }
 // scarica in anticipo il primo minuto dei prossimi brani: così la musica non si inceppa con la rete lenta
@@ -44,7 +44,7 @@ async function scarica(m) {
   try {
     const r = await fetch(m.aud, { headers: { Range: 'bytes=0-1799999' } }); if (!r.ok) throw 0; const rd = r.body.getReader(), v = []; let n = 0;
     for (;;) { const { done, value } = await rd.read(); if (done) break; v.push(value); n += value.length; if (n > 1800000) { rd.cancel().catch(() => {}); break; } }
-    if (n < 60000) throw 0; CLIP[m.aud] = URL.createObjectURL(new Blob(v, { type: 'audio/mpeg' }));
+    if (n < 60000) throw 0; CLIP[m.aud] = URL.createObjectURL(new Blob(v, { type: /\.m4a/.test(m.aud) ? 'audio/mp4' : 'audio/mpeg' }));
     if (!mus && lettore.dataset.id === m.id && lettore.paused) { lettore.src = CLIP[m.aud]; lettore.load(); }
   } catch { delete CLIP[m.aud]; }
 }
@@ -121,8 +121,18 @@ function caricaTemi() {
   const mie = leggi(mem.get('mie', ''), MIE); if (mie.length) TEMI[MIE] = { cat: MIE, qs: mie };
   if (basi.length) TEMI[BASI] = { cat: BASI, qs: basi.map(b => ({ id: BASI + '#' + b.id, tema: BASI, kid: false, d: 2, t: 'Che canzone è?', a: b.nome, base: b.id,
     w: mescola([...new Set([...basi.map(x => x.nome), ...(basi.length < 4 ? ALTRI_TITOLI : [])])].filter(x => x !== b.nome)).slice(0, 3) })) };
+  mettiHit();
 }
-caricaTemi(); caricaBasi().then(() => { if (H?.fase === 'setup') disegna(); });
+// Canzoni di oggi: nel gioco ci sono solo i numeri di catalogo; l'anteprima di 30 secondi si chiede ad Apple al momento
+let hit = mem.get('hit', null);
+function mettiHit() { if (!hit) return; const m = q => { if (q?.ap && hit.u[q.ap]) q.aud = hit.u[q.ap]; }; Object.values(TEMI).forEach(t => t.qs.forEach(m)); H?.qs?.forEach(m); }
+async function caricaHit() {
+  const ids = [...new Set(Object.values(TEMI).flatMap(t => t.qs).map(q => q.ap).filter(Boolean))], serve = ids.filter(i => !hit?.u[i]);
+  if (!ids.length || (hit && Date.now() - hit.q < 864e5 && serve.length < 30)) return mettiHit();
+  const u = {}; for (let k = 0; k < ids.length; k += 100) { try { const j = await (await fetch('https://itunes.apple.com/lookup?country=it&id=' + ids.slice(k, k + 100).join(','))).json(); j.results.forEach(x => { if (x.previewUrl) u[x.trackId] = x.previewUrl; }); } catch {} }
+  if (Object.keys(u).length) { hit = { q: Date.now(), u: { ...hit?.u, ...u } }; mem.set('hit', hit); } mettiHit();
+}
+caricaTemi(); caricaHit(); caricaBasi().then(() => { if (H?.fase === 'setup') disegna(); });
 
 /* ---------- stato ---------- */
 let ruolo = null;           // null | 'host' | 'client'
@@ -208,7 +218,7 @@ function aMano(k) {
 }
 
 /* ---------- scelta delle domande ---------- */
-const buona = q => q.kid || H.livelli.includes(q.d);
+const buona = q => (!q.ap || q.aud) && (q.kid || H.livelli.includes(q.d));
 function pesca() {
   const N = H.torneo ? H.nSfida : H.n, gara = inGara();
   const usate = new Set(mem.get('usate', [])), no = new Set(mem.get('contestate', []));
@@ -226,7 +236,9 @@ function pesca() {
     out.push({ ...q, o: q.w.length ? mescola([q.a, ...q.w]) : [] });
   }
   if (!H.sara) return out;
-  const m = Object.keys(TEMI).filter(soloMusica), presi = new Set(out.map(q => q.id)), g = [...(TEMI[BASI] ? ordina(TEMI[BASI].qs) : []), ...alterna(m.filter(t => t !== BASI), false)].filter(q => !presi.has(q.id)), p = alterna(m, true).filter(q => !presi.has(q.id)), con = [];
+  // due canzoni moderne ogni brano classico, inno o melodia di Natale
+  const conHit = t => { const moderno = x => TEMI[x].qs.some(q => q.ap), a = alterna(t.filter(moderno), false), b = alterna(t.filter(x => !moderno(x)), false), v = []; while (a.length || b.length) v.push(...a.splice(0, 2), ...b.splice(0, 1)); return v; };
+  const m = Object.keys(TEMI).filter(soloMusica), presi = new Set(out.map(q => q.id)), g = [...(TEMI[BASI] ? ordina(TEMI[BASI].qs) : []), ...conHit(m.filter(t => t !== BASI))].filter(q => !presi.has(q.id)), p = alterna(m, true).filter(q => !presi.has(q.id)), con = [];
   out.forEach((q, i) => { con.push(q); if ((i + 1) % H.sara === 0) { const x = (soli ? p : g).shift(); if (x) con.push({ ...x, o: mescola([x.a, ...x.w]) }); } });
   return con;
 }
@@ -339,7 +351,7 @@ function pubblico() {
     if (H.qf === 'puntate') s.puntate = Object.keys(H.puntate);
     if (H.qf === 'tutti') { s.risposto = Object.keys(H.risposte); s.ms = Math.max(0, H.fine - Date.now()); }
     if (!['pronta', 'puntate'].includes(H.qf)) { s.q.t = q.t; s.q.img = q.img; s.q.mus = haMusica(q); if (conOpz() && !coperte()) s.q.o = q.o; s.tocco = aTocco(); s.sba = H.sba; }
-    if (H.qf === 'svelata') { s.q.a = q.a; s.q.cr = q.cr; s.esito = H.esito; }
+    if (H.qf === 'svelata') { s.q.a = q.a; s.q.cr = q.cr; s.q.ap = q.ap; s.esito = H.esito; }
     if (H.buzz) s.buzz = { team: H.buzz.team, chi: H.buzz.chi, pid: H.buzz.pid, ms: Math.max(0, H.buzz.fine - Date.now()) };
   }
   return s;
@@ -569,7 +581,7 @@ const piede = (h) => `<div class="piede"><div class="row">${h}</div></div>`;
 const cartaDomanda = (q, risp, { act, sba = [], scelta } = {}) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${esc(q.tema)}${q.kid ? ', domanda per bambini' : ''}${q.et ? ' (' + esc(q.et) + ')' : ''}</div>
   ${q.img ? `<img class="foto" src="${esc(q.img)}" alt="Immagine della domanda">` : ''}
   <div class="testo">${esc(q.t)}</div>${q.mus ? '<p class="ascolta">🎧 Sarabanda! La musica esce dal dispositivo di chi conduce.</p>' : ''}${q.o?.length ? `<ol class="opz">${q.o.map((o, i) => { const no = sba.includes(o), c = [risp && o === q.a && 'giusta', no && 'sba', act && !no && 'tocca', scelta === o && 'scelta'].filter(Boolean).join(' '), d = `<b>${LETT[i]}</b><span>${esc(o)}</span>`; return `<li class="${c}">${act && !no ? `<button data-a="${act}" data-v="${esc(o)}">${d}</button>` : d}</li>`; }).join('')}</ol>` : ''}
-  ${risp ? `<div class="risp">Risposta: ${esc(q.a)}</div>${q.cr ? `<div class="cred">${esc(q.cr)}</div>` : ''}` : ''}</div>`;
+  ${risp ? `<div class="risp">Risposta: ${esc(q.a)}</div>${q.cr ? `<div class="cred">${esc(q.cr)}${q.ap ? ` <a href="https://music.apple.com/it/song/${esc(q.ap)}" target="_blank" rel="noopener">Ascoltala su Apple Music</a>` : ''}</div>` : ''}` : ''}</div>`;
 const cartaTema = (q, finale) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${finale ? 'Domanda finale, si punta su' : 'Prossimo argomento' + (q.kid ? ', per bambini' : '')}${q.et ? ' (' + esc(q.et) + ')' : ''}</div><div class="testo">${esc(q.tema)}</div></div>`;
 const segno = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
 const vEsito = (e, teams) => { const n = id => { const t = teams.find(t => t.id === id); return t ? (e?.tutti ? nomeAv(t) : esc(t.name)) : ''; };
