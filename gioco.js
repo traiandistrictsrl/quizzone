@@ -22,7 +22,7 @@ const mem = {
 let tt; const toast = m => { const t = document.getElementById('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 3200); };
 
 /* ---------- suoni, vibrazione, schermo acceso ---------- */
-let ac;
+let ac; try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {} // iPhone: suona anche in silenzioso
 const sblocca = () => { try { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); ac.onstatechange = () => { if (ac.state !== 'running' && typeof mus !== 'undefined' && mus?.g) ac.resume().catch(() => {}); }; } if (ac.state === 'suspended') ac.resume(); } catch {} };
 function suona(tipo) {
   if (!ac) return;
@@ -53,18 +53,27 @@ async function scaricaProssimi() { let n = 0; for (let k = H.i; k < H.qs.length 
 function preparaMusica(q) { const m = q && traccia(q); if (!m?.aud || lettore.dataset.id === m.id) return; lettore.dataset.id = m.id; lettore.preload = 'auto'; lettore.src = CLIP[m.aud] || m.aud; try { lettore.load(); } catch {} }
 // se una registrazione non parte, si passa a una melodia che suona il gioco stesso
 function ricambio(id, q) {
+  if (q.loc && mus?.id === id) { mus = null; suonaMusica({ ...q, aud: '', sint: true }); return disegna(); }
   if (mus?.id !== id || ruolo !== 'host' || H?.fase !== 'gioco') return; mus = null; const ora = D();
   if (!haMusica(ora)) { suonaMusica({ id: id + 'f', fondo: true }); return disegna(); }
   if (!['aperta', 'letta'].includes(H.qf)) return disegna();
   const no = new Set(H.qs.map(x => x.id)), n = mescola(Object.values(TEMI).flatMap(t => t.qs).filter(x => x.mel && x.kid === ora.kid && !no.has(x.id)))[0]; if (!n) return disegna();
   H.qs[H.i] = { ...n, o: mescola([n.a, ...n.w]) }; suonaMusica(n); cambia();
 }
+// la base vera della canzone citata tra virgolette nella domanda
+const pulito = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+let titoli = null;
+function baseDi(t) {
+  if (!titoli) { titoli = {}; for (const k in window.BASI_TITOLI || {}) titoli[pulito(k)] = window.BASI_TITOLI[k]; for (const x of Object.values(TEMI).flatMap(t => t.qs)) if (x.ap) { const m = x.cr.match(/^"(.+?)", portata/); if (m) titoli[pulito(m[1])] ||= x.ap; } }
+  return hit?.u[titoli[pulito(t)]] || null;
+}
 // musica che accompagna le domande scritte
 const ACCOMPAGNA = { 'Chi ha composto "Le quattro stagioni"?': 'La primavera, Vivaldi', 'Quante sinfonie numerate compose Beethoven?': 'Quinta sinfonia, Beethoven', 'In quale tonalità è la Quinta sinfonia di Beethoven?': 'Quinta sinfonia, Beethoven', 'In quale città nacque Mozart?': 'Piccola serenata notturna, Mozart', 'Quale compositore è detto "il re del valzer"?': 'Sul bel Danubio blu, Strauss', 'In quanti tempi si balla il valzer?': 'Sul bel Danubio blu, Strauss', 'Chi compose "Il lago dei cigni"?': 'Il lago dei cigni, Čajkovskij', 'Chi compose il balletto "Lo schiaccianoci"?': 'Danza della fata confetto, Čajkovskij', 'Quale celebre marcia chiude il Concerto di Capodanno di Vienna?': 'Marcia di Radetzky', "Come comincia l'inno d'Italia?": 'Italia', 'In quale Paese nacque "Stille Nacht"?': 'Astro del ciel', 'Chi musicò "Stille Nacht"?': 'Astro del ciel', 'Come si intitola in italiano "Silent Night"?': 'Astro del ciel', 'Completa il titolo: "Jingle..."': 'Jingle Bells', 'Completa: "Nella vecchia fattoria, ia ia..."': 'Nella vecchia fattoria', 'Quale ballo popolare è legato al Salento?': 'Tarantella', 'Quale strumento piccolo a corde è tipico di Napoli?': 'Tarantella', 'Chi era soprannominato "The King"?': null };
 function traccia(q) {
-  if (haMusica(q)) return q; if (!H?.sotto || H.finale) return null; const n = ACCOMPAGNA[q.t];
+  if (haMusica(q)) return q; if (!H?.sotto || H.finale) return null;
+  const tit = q.t.match(/"([^"]+)"/)?.[1], base = tit && /^(Musica|Natale)$/.test(TEMI[q.tema]?.cat) && baseDi(tit); if (base) return { id: q.id + '~', aud: base, vol: .8, piano: true }; const n = ACCOMPAGNA[q.t];
   if (n) { const x = Object.values(TEMI).flatMap(t => t.qs).find(x => x.a === n && (x.aud || x.mel)); if (x) return { ...x, id: q.id + '~', vol: (x.vol || 1) * .7, piano: true }; }
-  return TEMI[q.tema]?.cat === 'Musica' || q.tema === 'Canzoni di Natale' ? { id: q.id + '~', fondo: true } : null;
+  return TEMI[q.tema]?.cat === 'Musica' || /^Canzoni di Natale/.test(q.tema) ? { id: q.id + '~', fondo: true } : null;
 }
 // giro di accordi originale, da studio televisivo
 function sottofondo(g) {
@@ -73,8 +82,10 @@ function sottofondo(g) {
   for (let b = 0; b < 16; b++) { const c = giri[b % 4], t = t0 + b * 8 * u; [0, 3, 4, 6].forEach(k => nota(c[0] - 12, t + k * u, .3, .3, 'triangle')); [0, 2, 1, 3, 2, 1, 3, 2].forEach((n, k) => nota(c[n] + 12, t + k * u, .26, .1, 'sine')); for (let k = 0; k < 8; k++) if (k % 2) nota(100, t + k * u, .04, .035, 'square'); }
   return 16 * 8 * u;
 }
+// melodie e accompagnamento sono file audio: la sintesi resta solo come riserva, perché l'iPhone in silenzioso la azzera
 function suonaMusica(q) {
   fermaMusica(); sblocca(); taci();
+  if (!q.aud && !q.base && !q.sint) { const n = q.fondo ? 'fondo' : q.mel ? 'mel-' + window.MELODIE?.[q.mel + '@' + q.bpm] : ''; if (n && !n.endsWith('undefined')) q = { ...q, aud: `voci/${n}.mp3`, vol: q.fondo || q.piano ? .6 : 1, loc: true }; }
   if (q.base || q.aud) {
     const b = q.base && basi.find(x => x.id === q.base); if (q.base && !b) return toast('Questa base non è più su questo dispositivo.');
     const id = q.id, da = ripresa?.id === id ? ripresa.t : q.da || 0; if (lettore.dataset.id !== id) { lettore.dataset.id = id; lettore.src = b ? URL.createObjectURL(b.blob) : CLIP[q.aud] || q.aud; }
@@ -127,8 +138,8 @@ function caricaTemi() {
 let hit = mem.get('hit', null);
 function mettiHit() { if (!hit) return; const m = q => { if (q?.ap && hit.u[q.ap]) q.aud = hit.u[q.ap]; }; Object.values(TEMI).forEach(t => t.qs.forEach(m)); H?.qs?.forEach(m); }
 async function caricaHit() {
-  const ids = [...new Set(Object.values(TEMI).flatMap(t => t.qs).map(q => q.ap).filter(Boolean))], serve = ids.filter(i => !hit?.u[i]);
-  if (!ids.length || (hit && Date.now() - hit.q < 864e5 && serve.length < 30)) return mettiHit();
+  const ids = [...new Set([...Object.values(TEMI).flatMap(t => t.qs).map(q => q.ap), ...Object.values(window.BASI_TITOLI || {}).map(String)].filter(Boolean))], serve = ids.filter(i => !hit?.u[i]);
+  if (!ids.length || (hit && Date.now() - hit.q < 864e5 && serve.length < 10)) return mettiHit();
   const u = {}; for (let k = 0; k < ids.length; k += 100) { try { const j = await (await fetch('https://itunes.apple.com/lookup?country=it&id=' + ids.slice(k, k + 100).join(','))).json(); j.results.forEach(x => { if (x.previewUrl) u[x.trackId] = x.previewUrl; }); } catch {} }
   if (Object.keys(u).length) { hit = { q: Date.now(), u: { ...hit?.u, ...u } }; mem.set('hit', hit); } mettiHit();
 }
@@ -467,7 +478,7 @@ const durataVoce = x => 900 + x.length * 78;
 function parla(x, attesa = 600, clip) { if (H?.voce && H.voceDove !== 'tv') racconta(x, attesa, clip, H.voceTipo); }
 // Le battute registrate (cartella voci) funzionano ovunque come la musica; la voce del telefono dice anche i nomi, ma non tutti i telefoni la fanno partire.
 const oratore = new Audio(); let oratoreOk = false;
-document.addEventListener('click', () => { if (oratoreOk || !oratore.paused) return; oratore.src = 'voci/zitto.mp3'; oratore.play().then(() => { oratoreOk = true; }).catch(() => {}); }, true);
+document.addEventListener('click', () => { if (oratoreOk || !oratore.paused) return; oratore.src = 'voci/zitto.mp3'; oratore.play().then(() => { oratoreOk = true; }).catch(() => {}); if (!mus && !lettore.dataset.id) { lettore.src = 'voci/zitto.mp3'; lettore.play().catch(() => {}); } }, true);
 function abbassa(si) { try { if (mus && !mus.g) lettore.volume = (D()?.vol || 1) * (si ? .3 : 1); } catch {} }
 function registrata(clip) {
   oratore.onended = () => abbassa(false); oratore.src = `voci/${clip}.mp3`; abbassa(true);
