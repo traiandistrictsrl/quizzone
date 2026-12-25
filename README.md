@@ -28,6 +28,11 @@ Serve internet su tutti i dispositivi. Il collegamento è più affidabile se son
 
 Nel passo della durata scegli tu: **a voce** (decide il conduttore) oppure **toccando la risposta** (chi si prenota sceglie sul telefono e il gioco corregge).
 
+## Contestazioni e spareggio
+
+- **Domanda contestata:** annulla la domanda in corso, toglie i punti che ha dato e ne fa uscire un'altra. Quella contestata non torna più su quel dispositivo.
+- **Spareggio:** se a fine partita c'è parità, si gioca una domanda solo tra le squadre in testa.
+
 ## Usare la TV
 
 - **Tabellone:** apri il gioco sulla TV o su un computer collegato, scrivi il codice e scegli il tabellone.

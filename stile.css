@@ -69,7 +69,7 @@ summary h3{flex:1}details .chips{padding:2px 0 18px}
 .punti{width:100%;border-collapse:collapse}.punti td{padding:9px 4px;border-bottom:1px solid var(--riga)}.punti .n{text-align:right;font:24px Lilita;font-variant-numeric:tabular-nums}
 .punti .pal{width:22px}.punti .pal i{display:block;width:14px;height:14px;border-radius:50%;background:var(--c)}
 .vince{text-align:center;padding:30px 0}.vince .disp{font-size:clamp(44px,14vw,80px);color:var(--oro);overflow-wrap:anywhere}
-#toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#fff;color:#1c2b25;padding:12px 18px;border-radius:12px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;z-index:9}#toast.on{opacity:1}
+#toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));width:max-content;transform:translateX(-50%);background:#fff;color:#1c2b25;padding:12px 18px;border-radius:12px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;z-index:9}#toast.on{opacity:1}
 .opz li.tocca{padding:0;background:#fff;box-shadow:inset 0 0 0 2px #8e1717}.opz li button{display:flex;gap:10px;width:100%;min-height:52px;padding:10px 12px;background:none;text-align:left;font-weight:700;align-items:center;border-radius:10px}
 .opz li.tocca:active{background:#ffe2dc}.opz li.sba{text-decoration:line-through;opacity:.5}.opz li.scelta{box-shadow:inset 0 0 0 3px var(--inchiostro)}
 /* schermo TV */
