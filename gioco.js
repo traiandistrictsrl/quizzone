@@ -1,5 +1,6 @@
 /* Il quizzone di Natale: conduttore, giocatori con prenotazione, schermo TV.
-   I dispositivi si parlano direttamente (WebRTC, libreria PeerJS): non serve un server tuo. */
+   I messaggi passano da due server pubblici gratuiti (MQTT), che funzionano con qualsiasi rete;
+   il collegamento diretto tra telefoni (PeerJS) resta come riserva. */
 (() => {
 'use strict';
 const PREFISSO = 'quizzone-natale-vt-';
@@ -154,32 +155,75 @@ const inTesta = () => { const g = inGara(), m = Math.max(...g.map(t => t.pt)); r
 const nomi = v => v.map(t => t.name).join(v.length > 2 ? ', ' : ' e ');
 const disponibili = () => { const g = H.topics.reduce((s, t) => s + (TEMI[t]?.qs.filter(q => !q.kid && buona(q)).length || 0), 0); return H.bimbi && H.teams.some(haBimbo) ? g * 2 : g; };
 
+/* ---------- rete: filo verso un server MQTT ---------- */
+const FILI = window.QUIZZONE_FILI || (window.QUIZZONE_DEMO ? [] : ['wss://broker.emqx.io:8084/mqtt', 'wss://broker.hivemq.com:8884/mqtt']);
+const BASE = c => 'quizzone-natale-vt/2/' + c + '/';
+const enc = new TextEncoder(), dec = new TextDecoder();
+class Filo {
+  constructor(url, ascolta, su, msg, giu) {
+    Object.assign(this, { su, msg, giu, pronto: false, visto: Date.now(), buf: new Uint8Array(0) });
+    let w; try { w = this.w = new WebSocket(url, 'mqtt'); } catch { setTimeout(() => this.fine(), 0); return; }
+    w.binaryType = 'arraybuffer';
+    w.onopen = () => this.manda(0x10, [...this.str('MQTT'), 4, 2, 0, 40, ...this.str('qz' + uid() + uid())]);
+    w.onmessage = e => { this.visto = Date.now(); const n = new Uint8Array(e.data), b = new Uint8Array(this.buf.length + n.length); b.set(this.buf); b.set(n, this.buf.length); this.buf = b; this.leggi(ascolta); };
+    w.onclose = w.onerror = () => this.fine();
+    this.t = setInterval(() => { if (Date.now() - this.visto > (this.pronto ? 25000 : 9000)) return this.fine(); if (this.pronto) this.manda(0xC0, []); }, 8000);
+  }
+  str(s) { const b = enc.encode(s); return [b.length >> 8, b.length & 255, ...b]; }
+  manda(tipo, corpo) { if (this.w?.readyState !== 1) return; const l = []; let n = corpo.length; do { let b = n % 128; n = Math.floor(n / 128); if (n) b |= 128; l.push(b); } while (n); const p = new Uint8Array(1 + l.length + corpo.length); p[0] = tipo; p.set(l, 1); p.set(corpo, 1 + l.length); this.w.send(p); }
+  pub(topic, dati) { const t = this.str(topic), d = enc.encode(JSON.stringify(dati)), c = new Uint8Array(t.length + d.length); c.set(t); c.set(d, t.length); this.manda(0x30, c); }
+  leggi(ascolta) {
+    for (;;) {
+      const b = this.buf; if (b.length < 2) return; let i = 1, n = 0, m = 1, x;
+      do { if (i >= b.length) return; x = b[i++]; n += (x & 127) * m; m *= 128; } while (x & 128);
+      if (b.length < i + n) return; const p = b.subarray(i, i + n), tipo = b[0] >> 4, qos = (b[0] >> 1) & 3; this.buf = b.slice(i + n);
+      if (tipo === 2) { if (p[1] !== 0) return this.fine(); this.manda(0x82, [0, 1, ...this.str(ascolta), 0]); }
+      else if (tipo === 9) { this.pronto = true; this.su(this); }
+      else if (tipo === 3) { const l = p[0] * 256 + p[1]; try { this.msg(JSON.parse(dec.decode(p.subarray(2 + l + (qos ? 2 : 0))))); } catch (e) { if (!(e instanceof SyntaxError)) throw e; } }
+    }
+  }
+  fine() { if (this.morto) return; this.chiudi(); this.giu(this); }
+  chiudi() { this.morto = true; this.pronto = false; clearInterval(this.t); try { this.w.onclose = this.w.onerror = null; this.w.close(); } catch {} }
+}
+
 /* ---------- rete: conduttore ---------- */
-let peer = null, conns = new Map(), rete = 'giu', retry;
+let peer = null, fili = [], conns = new Map(), rete = 'giu', retry, giro = 0;
 const opzPeer = () => window.QUIZZONE_PEER || {};
+function statoLinea() { const n = fili.some(f => f.pronto) || peer?.open ? 'su' : 'giu'; if (n !== rete) { rete = n; disegna(); } }
+function tendiFilo(k, g) {
+  const virt = new Map(), code = H.code;
+  fili[k] = new Filo(FILI[k], BASE(code) + 'h', statoLinea, x => {
+    if (g !== giro || !x?.d || typeof x.m !== 'object') return;
+    let c = virt.get(x.d); if (!c) { const f = fili[k]; virt.set(x.d, c = { get open() { return f.pronto; }, send: m => f.pub(BASE(code) + 'c/' + x.d, m), close() {} }); }
+    daGiocatore(c, x.m);
+  }, () => { for (const c of virt.values()) conns.delete(c); statoLinea(); setTimeout(() => { if (g === giro && ruolo === 'host') tendiFilo(k, g); }, 1500); });
+}
 function apriStanza(ripresa) {
-  clearTimeout(retry); if (peer) { const p = peer; peer = null; p.destroy(); }
-  conns.clear(); rete = 'giu';
+  const g = ++giro; fili.forEach(f => f.chiudi()); fili = []; conns.clear(); rete = 'giu';
   if (!H.code) H.code = String(Math.floor(1000 + Math.random() * 9000));
+  FILI.forEach((_, k) => tendiFilo(k, g)); apriPeer(ripresa);
+}
+function apriPeer(ripresa) {
+  clearTimeout(retry); if (peer) { const p = peer; peer = null; p.destroy(); }
   const p = peer = new Peer(PREFISSO + H.code, opzPeer());
-  p.on('open', () => { if (p !== peer) return; rete = 'su'; disegna(); });
+  p.on('open', () => { if (p === peer) statoLinea(); });
   p.on('connection', c => {
     c.on('data', m => { if (p === peer && m && typeof m === 'object') daGiocatore(c, m); });
     const via = () => { if (conns.delete(c)) { if (H?.fase === 'attesa') disegna(); diffondi(); } };
     c.on('close', via); c.on('error', via);
   });
-  p.on('disconnected', () => { if (p !== peer) return; rete = 'giu'; disegna(); retry = setTimeout(() => { if (p === peer && !p.destroyed) { try { p.reconnect(); } catch {} } }, 1500); });
+  p.on('disconnected', () => { if (p !== peer) return; statoLinea(); retry = setTimeout(() => { if (p === peer && !p.destroyed) { try { p.reconnect(); } catch {} } }, 3000); });
   p.on('error', e => {
     if (p !== peer) return;
-    if (e.type === 'unavailable-id') { if (!ripresa) H.code = null; retry = setTimeout(() => p === peer && apriStanza(ripresa), ripresa ? 2500 : 50); }
-    else if (['network', 'server-error', 'socket-error', 'socket-closed'].includes(e.type)) { rete = 'giu'; disegna(); retry = setTimeout(() => p === peer && !p.open && apriStanza(true), 4000); }
+    if (e.type === 'unavailable-id') { if (!ripresa && !conns.size) { H.code = null; retry = setTimeout(() => p === peer && apriStanza(false), 50); } else retry = setTimeout(() => p === peer && apriPeer(true), 4000); }
+    else if (['network', 'server-error', 'socket-error', 'socket-closed'].includes(e.type)) { statoLinea(); retry = setTimeout(() => p === peer && !p.open && apriPeer(true), 6000); }
   });
 }
 function daGiocatore(c, m) {
   const info = conns.get(c);
   if (info) info.visto = Date.now();
-  if (m.k === 'ciao') { conns.set(c, { dev: m.dev, pid: m.pid || null, tv: !!m.tv, visto: Date.now() }); if (H.fase === 'attesa' || H.fase === 'gioco') disegna(); diffondi(); }
-  else if (m.k === 'ping') { try { c.send({ k: 'pong' }); } catch {} }
+  if (m.k === 'ciao') { for (const [x, i] of conns) if (x !== c && i.dev === m.dev) conns.delete(x); conns.set(c, { dev: m.dev, pid: m.pid || null, tv: !!m.tv, visto: Date.now() }); if (H.fase === 'attesa' || H.fase === 'gioco') disegna(); diffondi(); }
+  else if (m.k === 'ping') { try { c.send({ k: info ? 'pong' : 'chi' }); } catch {} }
   else if (m.k === 'buzz' && info?.pid && H.fase === 'gioco' && m.i === H.i) {
     const t = H.teams.find(t => t.members.includes(info.pid)); if (t) prenota(t.id, info.pid);
   }
@@ -305,38 +349,47 @@ setInterval(() => {
 }, 200);
 
 /* ---------- rete: partecipante ---------- */
-let cp = null, cc = null, cr;
+let cp = null, cf = [], cc = null, cr, cgiro = 0;
 const DEV = mem.get('dev') || (() => { const d = uid() + uid(); mem.set('dev', d); return d; })();
+const IO = DEV + uid(); // un nome per scheda: due schede dello stesso telefono restano distinte
 function entra(code, dati = {}) {
   ruolo = 'client'; C = { code, pid: null, tv: false, s: null, rete: 'giu', visto: 0, err: null, ...dati }; collega(); disegna();
 }
+function staccaTutto(tranne) { cf.forEach(f => f !== tranne && f.chiudi()); cf = cf.filter(f => f === tranne); if (cp && tranne !== cp) { const o = cp; cp = null; o.destroy(); } }
 function collega() {
-  clearTimeout(cr); if (cp) { const o = cp; cp = null; o.destroy(); } cc = null;
-  if (!C) return; C.rete = 'giu'; C.visto = Date.now();
-  const p = cp = new Peer(opzPeer());
-  const riprova = ms => { clearTimeout(cr); cr = setTimeout(() => p === cp && collega(), ms); };
-  riprova(12000);
-  p.on('open', () => {
-    if (p !== cp) return; const c = cc = p.connect(PREFISSO + C.code, { reliable: true });
-    c.on('open', () => { if (c !== cc) return; clearTimeout(cr); C.rete = 'su'; C.err = null; C.visto = Date.now(); saluta(); });
-    c.on('data', m => {
-      if (c !== cc || !C || !m) return; C.visto = Date.now(); if (m.k !== 'stato') return;
-      const prima = C.s; C.s = m; C.fine = m.buzz ? Date.now() + m.buzz.ms : m.ms !== undefined ? Date.now() + m.ms : null; if (m.qf !== prima?.qf) scaduto = false;
-      if (C.pid && !m.teams.some(t => t.members.some(x => x.id === C.pid))) { C.pid = null; }
-      if (m.ev) { if (m.ev === 'buzz') scaduto = false; if (C.tv) suona(m.ev); else if (m.ev === 'buzz' && navigator.vibrate) navigator.vibrate(120); }
-      if (!prima || m.i !== prima.i || m.qf !== prima.qf) { C.premuto = C.scelta = false; if (m.qf !== 'puntate') C.punt = null; }
-      disegna();
-    });
-    c.on('close', () => { if (c === cc) { C.rete = 'giu'; disegna(); riprova(1000); } });
-  });
-  p.on('error', e => { if (p !== cp || !C) return; C.rete = 'giu'; C.err = e.type === 'peer-unavailable' ? 'Non trovo la partita ' + C.code + '. Controlla il codice; se il conduttore è uscito un attimo, continuo a riprovare.' : 'Connessione assente: riprovo da solo.'; disegna(); riprova(3000); });
+  clearTimeout(cr); staccaTutto(); cc = null; if (!C) return;
+  const g = ++cgiro; C.rete = 'giu'; C.visto = Date.now(); let aperti = 0;
+  const ciao = { k: 'ciao', dev: IO, pid: C.pid, tv: C.tv };
+  const arriva = (canale, tronco) => m => {
+    if (g !== cgiro || !C || !m || (cc && cc !== canale)) return;
+    if (!cc) { if (m.k !== 'stato') return; cc = canale; clearTimeout(cr); C.rete = 'su'; C.err = null; staccaTutto(tronco); saluta(); }
+    C.visto = Date.now(); if (m.k === 'chi') return saluta(); if (m.k === 'stato') riceviStato(m);
+  };
+  const caduto = canale => { if (g === cgiro && cc === canale && C) { C.rete = 'giu'; disegna(); cr = setTimeout(() => g === cgiro && collega(), 700); } };
+  FILI.forEach(url => { let canale; const f = new Filo(url, BASE(C.code) + 'c/' + IO, () => { if (g !== cgiro) return; aperti++; canale.send(ciao); }, m => arriva(canale, f)(m), () => caduto(canale)); canale = { send: m => f.pub(BASE(C.code) + 'h', { d: IO, m }) }; cf.push(f); });
+  // riserva: collegamento diretto, solo se i server non rispondono in fretta
+  setTimeout(() => {
+    if (g !== cgiro || cc || !C) return; const p = cp = new Peer(opzPeer());
+    p.on('open', () => { if (p !== cp || cc) return; aperti++; const c = p.connect(PREFISSO + C.code, { reliable: true }); c.on('open', () => { if (!cc) c.send(ciao); }); c.on('data', m => arriva(c, p)(m)); c.on('close', () => caduto(c)); });
+    p.on('error', () => {});
+  }, FILI.length ? 3500 : 0);
+  cr = setTimeout(() => { if (g !== cgiro || cc || !C) return;
+    C.err = aperti ? 'Non trovo la partita ' + C.code + '. Controllate il codice e che sul telefono del conduttore ci sia la versione ' + VER.n + ' con la partita aperta. Continuo a riprovare.' : 'Questo dispositivo non raggiunge i server del gioco. Provate a passare dal Wi-Fi ai dati mobili, o il contrario. Continuo a riprovare.';
+    disegna(); collega(); }, 11000);
 }
-const saluta = () => { if (!/[?&]tv=1/.test(location.search)) mem.set('io', { code: C.code, pid: C.pid, tv: C.tv }); try { cc?.send({ k: 'ciao', dev: DEV, pid: C.pid, tv: C.tv }); } catch {} };
+function riceviStato(m) {
+  const prima = C.s; C.s = m; C.fine = m.buzz ? Date.now() + m.buzz.ms : m.ms !== undefined ? Date.now() + m.ms : null; if (m.qf !== prima?.qf) scaduto = false;
+  if (C.pid && !m.teams.some(t => t.members.some(x => x.id === C.pid))) C.pid = null;
+  if (m.ev) { if (m.ev === 'buzz') scaduto = false; if (C.tv) suona(m.ev); else if (m.ev === 'buzz' && navigator.vibrate) navigator.vibrate(120); }
+  if (!prima || m.i !== prima.i || m.qf !== prima.qf) { C.premuto = C.scelta = false; if (m.qf !== 'puntate') C.punt = null; }
+  disegna();
+}
+const saluta = () => { if (!/[?&]tv=1/.test(location.search)) mem.set('io', { code: C.code, pid: C.pid, tv: C.tv }); try { cc?.send({ k: 'ciao', dev: IO, pid: C.pid, tv: C.tv }); } catch {} };
 setInterval(() => { if (ruolo !== 'client' || !C || C.rete !== 'su') return; try { cc.send({ k: 'ping' }); } catch {} if (Date.now() - C.visto > 9000) { C.rete = 'giu'; disegna(); collega(); } }, 3000);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible') return; if (ruolo) sveglio();
   if (ruolo === 'client' && C && Date.now() - C.visto > 4000) collega();
-  if (ruolo === 'host' && H.fase !== 'setup' && peer && (peer.disconnected || peer.destroyed)) apriStanza(true);
+  if (ruolo === 'host' && H.fase !== 'setup' && peer) { fili.forEach(f => Date.now() - f.visto > 12000 && f.fine()); if (peer.disconnected || peer.destroyed) apriPeer(true); }
 });
 
 /* ---------- pezzi di schermo ---------- */
@@ -544,7 +597,7 @@ function comincia() {
 }
 function avvia() { H.qs = pesca(); if (!H.qs.length) return toast('Non ci sono domande con questi argomenti e questa difficoltà.'); H.i = 0; H.spar = null; H.finale = H.finaleFatta = false; H.jolly = {}; H.teams.forEach(t => t.pt = 0); H.fase = 'gioco'; pronta(); }
 function pronta(annullata = false) { fermaMusica(); H.annullata = annullata; H.dati = []; H.stPrima = JSON.stringify([H.st, H.best]); H.risposte = {}; H.sel = null; if (H.finale) H.puntate = {}; H.qf = H.finale ? 'puntate' : 'pronta'; H.out = []; H.sba = []; H.vista = false; H.buzz = null; H.esito = null; if (D().kid && !H.teams.some(puo)) D().kid = false; cambia(); }
-function chiudi() { fermaMusica(); clearTimeout(retry); clearTimeout(cr); if (peer) { const p = peer; peer = null; p.destroy(); } if (cp) { const p = cp; cp = null; p.destroy(); } conns.clear(); cc = null; ruolo = null; H = C = null; if (location.search) history.replaceState(null, '', location.pathname); disegna(); }
+function chiudi() { fermaMusica(); clearTimeout(retry); clearTimeout(cr); giro++; cgiro++; fili.forEach(f => f.chiudi()); fili = []; if (peer) { const p = peer; peer = null; p.destroy(); } staccaTutto(); conns.clear(); cc = null; ruolo = null; H = C = null; if (location.search) history.replaceState(null, '', location.pathname); disegna(); }
 let installabile = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installabile = e; if (!ruolo) disegna(); });
 

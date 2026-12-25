@@ -22,7 +22,7 @@ Quiz a squadre per più dispositivi: uno conduce, gli altri si prenotano dal tel
 4. Il conduttore fa uscire la domanda. Il primo che si prenota risponde a voce e il conduttore decide: giusto o sbagliato.
 5. Se la risposta è sbagliata, gli altri possono prenotarsi di nuovo.
 
-Serve internet su tutti i dispositivi. Il collegamento è più affidabile se sono tutti sullo stesso Wi-Fi. Il conduttore deve tenere il gioco aperto sullo schermo.
+Serve internet su tutti i dispositivi. Va bene qualsiasi rete, anche mista tra Wi-Fi e dati mobili. I messaggi della partita (nomi dei giocatori, risposte, punti) passano in chiaro da due server pubblici gratuiti, EMQX e HiveMQ: usate nomi o soprannomi, niente dati personali. Il conduttore deve tenere il gioco aperto sullo schermo.
 
 ## Come si risponde
 
