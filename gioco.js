@@ -112,6 +112,33 @@ const tagli = m => [...new Set([0, .25, .5, .75, 1].map(x => x === 1 ? m : Math.
 const st = tid => H.st[tid] = H.st[tid] || { ok: 0, no: 0, n: 0, ms: 0 };
 const puo = t => (!H.campo || H.campo.includes(t.id)) && (!H.spar || H.spar.includes(t.id)) && !H.out.includes(t.id) && (!D().kid || haBimbo(t));
 
+/* ---------- foto delle squadre: rimpicciolite, cifrate in viaggio, mai salvate online ---------- */
+const FOTO = {}; // impronta -> immagine
+const buonaFoto = d => typeof d === 'string' && d.length < 24000 && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(d);
+const impronta = d => { let h = 5381; for (let i = 0; i < d.length; i++) h = (h * 33 ^ d.charCodeAt(i)) >>> 0; return h.toString(36) + d.length; };
+const avv = t => t.ft && FOTO[t.ft] ? `<img class="avf" src="${FOTO[t.ft]}" alt="">` : t.av || '';
+const b64 = u => { let x = ''; for (const c of new Uint8Array(u)) x += String.fromCharCode(c); return btoa(x); }, unb64 = x => Uint8Array.from(atob(x), c => c.charCodeAt(0));
+let mieChiavi = null, miaPk = null;
+const chiaviPronte = (async () => { try { mieChiavi = await crypto.subtle.generateKey({ name: 'ECDH', namedCurve: 'P-256' }, false, ['deriveKey']); miaPk = b64(await crypto.subtle.exportKey('raw', mieChiavi.publicKey)); } catch {} })();
+async function accordo(pk) { await chiaviPronte; const k = await crypto.subtle.importKey('raw', unb64(pk), { name: 'ECDH', namedCurve: 'P-256' }, false, []); return crypto.subtle.deriveKey({ name: 'ECDH', public: k }, mieChiavi.privateKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); }
+async function cifra(k, x) { const iv = crypto.getRandomValues(new Uint8Array(12)); return { iv: b64(iv), c: b64(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, k, new TextEncoder().encode(x))) }; }
+async function decifra(k, m) { return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(m.iv) }, k, unb64(m.c))); }
+function mettiFoto(t, d) { if (!t || !buonaFoto(d)) return false; const h = impronta(d); FOTO[h] = d; t.ft = h; H.foto = H.foto || {}; H.foto[h] = d; for (const k in H.foto) if (!H.teams.some(x => x.ft === k)) delete H.foto[k]; return true; }
+const fotoIn = document.createElement('input'); fotoIn.type = 'file'; fotoIn.accept = 'image/*'; fotoIn.hidden = true; document.body.append(fotoIn); let fotoPer = null;
+fotoIn.addEventListener('change', async () => {
+  const f = fotoIn.files[0]; if (!f) return;
+  try {
+    const u = URL.createObjectURL(f), im = new Image(); await new Promise((ok, no) => { im.onload = ok; im.onerror = no; im.src = u; });
+    const c = document.createElement('canvas'), L = Math.min(im.naturalWidth, im.naturalHeight); c.width = c.height = 128; const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, 128, 128);
+    x.drawImage(im, (im.naturalWidth - L) / 2, (im.naturalHeight - L) * .35, L, L, 0, 0, 128, 128); URL.revokeObjectURL(u); let q = .82, d; do { d = c.toDataURL('image/jpeg', q); q -= .15; } while (d.length > 23000 && q > .2);
+    scegliAv = null;
+    if (ruolo === 'host') { mettiFoto(squadra(fotoPer), d); H.fase === 'setup' ? disegna() : cambia(); }
+    else if (ruolo === 'client') { if (!C.key) throw 0; cc.send({ k: 'foto', ...await cifra(await C.key, d) }); toast('Foto inviata.'); disegna(); }
+  } catch { toast('Non riesco a usare questa foto. Provane un\'altra.'); }
+});
+function chiediFoto() { if (!C?.s || !cc) return; for (const t of C.s.teams) if (t.ft && !FOTO[t.ft] && Date.now() - (chieste[t.ft] || 0) > 4000) { chieste[t.ft] = Date.now(); try { cc.send({ k: 'vfoto', h: t.ft }); } catch {} } }
+const chieste = {}; setInterval(() => ruolo === 'client' && chiediFoto(), 2500);
+
 /* ---------- squadre ---------- */
 function divisione() { const n = H.players.length; return H.size === 1 ? n : Math.max(2, n % H.size > H.size / 2 ? Math.ceil(n / H.size) : Math.floor(n / H.size)); }
 function descriviDivisione() {
@@ -122,8 +149,8 @@ function descriviDivisione() {
 const nomeSquadra = i => NOMI[i] || 'Squadra ' + (i + 1);
 // ogni squadra ha un avatar diverso
 function vesti() { const presi = new Set(); for (const t of H.teams) { if (presi.has(t.av)) t.av = null; if (t.av) presi.add(t.av); } const liberi = mescola(AVATAR.filter(a => !presi.has(a))); for (const t of H.teams) if (!t.av) t.av = liberi.pop() || '⭐'; }
-function cambiaAvatar(t, a) { if (AVATAR.includes(a) && !H.teams.some(x => x !== t && x.av === a)) { t.av = a; return true; } return false; }
-function singoli() { const v = H.teams; H.teams = H.players.map((p, i) => { const o = v.find(t => t.id === p.id); return { id: p.id, name: o?.name || p.name, av: o?.av, c: COLORI[i % COLORI.length], members: [p.id], pt: 0 }; }); vesti(); }
+function cambiaAvatar(t, a) { if (AVATAR.includes(a) && !H.teams.some(x => x !== t && x.av === a)) { t.av = a; t.ft = null; return true; } return false; }
+function singoli() { const v = H.teams; H.teams = H.players.map((p, i) => { const o = v.find(t => t.id === p.id); return { id: p.id, name: o?.name || p.name, av: o?.av, ft: o?.ft, c: COLORI[i % COLORI.length], members: [p.id], pt: 0 }; }); vesti(); }
 function aCaso() {
   const k = divisione(), nomi = mescola(NOMI), v = H.teams.length === k && H.size > 1 ? H.teams : [];
   H.teams = Array.from({ length: k }, (_, i) => ({ id: uid(), name: v[i]?.name || (k <= nomi.length ? nomi[i] : nomeSquadra(i)), av: v[i]?.av, c: COLORI[i % COLORI.length], members: [], pt: 0 }));
@@ -240,11 +267,13 @@ function apriPeer(ripresa) {
 function daGiocatore(c, m) {
   const info = conns.get(c);
   if (info) info.visto = Date.now();
-  if (m.k === 'ciao') { for (const [x, i] of conns) if (x !== c && i.dev === m.dev) conns.delete(x); conns.set(c, { dev: m.dev, pid: m.pid || null, tv: !!m.tv, visto: Date.now() }); if (H.fase === 'attesa' || H.fase === 'gioco') disegna(); diffondi(); }
+  if (m.k === 'ciao') { for (const [x, i] of conns) if (x !== c && i.dev === m.dev) conns.delete(x); conns.set(c, { dev: m.dev, pid: m.pid || null, tv: !!m.tv, visto: Date.now(), key: m.pk && miaPk ? accordo(m.pk).catch(() => null) : null }); if (H.fase === 'attesa' || H.fase === 'gioco') disegna(); diffondi(); }
   else if (m.k === 'ping') { try { c.send({ k: info ? 'pong' : 'chi' }); } catch {} }
   else if (m.k === 'buzz' && info?.pid && H.fase === 'gioco' && m.i === H.i) {
     const t = H.teams.find(t => t.members.includes(info.pid)); if (t) prenota(t.id, info.pid);
   }
+  else if (m.k === 'vfoto') { const d = H.teams.some(t => t.ft === m.h) && FOTO[m.h]; if (d && info?.key) info.key.then(async k => k && c.send({ k: 'foto', h: m.h, ...await cifra(k, d) })).catch(() => {}); }
+  else if (m.k === 'foto' && info?.key && info.pid) { const pid = info.pid; info.key.then(k => decifra(k, m)).then(d => { if (H && mettiFoto(H.teams.find(t => t.members.includes(pid)), d)) cambia(); }).catch(() => {}); }
   else if (['jolly', 'punta', 'tutti', 'nome', 'avatar'].includes(m.k) && info?.pid) {
     const t = H.teams.find(t => t.members.includes(info.pid)); if (!t) return;
     if (m.k === 'avatar') { if (cambiaAvatar(t, m.v)) cambia(); return; }
@@ -257,8 +286,8 @@ function daGiocatore(c, m) {
 setInterval(() => { if (ruolo !== 'host') return; let v = false; for (const [c, i] of conns) if (Date.now() - i.visto > 12000) { conns.delete(c); try { c.close(); } catch {} v = true; } if (v) { if (H.fase === 'attesa') disegna(); diffondi(); } }, 4000);
 function pubblico() {
   const online = new Set([...conns.values()].map(i => i.pid)); if (H.io) online.add(H.io);
-  const s = { k: 'stato', v: VER.n, bat: H.bat, io: H.io, fase: H.fase, i: H.i, tot: H.qs.length, qf: H.qf, out: H.out, malus: H.malus,
-    pos: H.pos, teams: H.teams.map(t => ({ id: t.id, name: t.name, av: t.av, ok: st(t.id).ok, no: st(t.id).no, c: t.c, pt: t.pt, kid: haBimbo(t), members: t.members.map(id => { const p = giocatore(id); return { id, name: p.name, kid: p.kid, on: online.has(id) }; }) })) };
+  const s = { k: 'stato', v: VER.n, pk: miaPk, bat: H.bat, io: H.io, fase: H.fase, i: H.i, tot: H.qs.length, qf: H.qf, out: H.out, malus: H.malus,
+    pos: H.pos, teams: H.teams.map(t => ({ id: t.id, name: t.name, av: t.av, ft: t.ft, ok: st(t.id).ok, no: st(t.id).no, c: t.c, pt: t.pt, kid: haBimbo(t), members: t.members.map(id => { const p = giocatore(id); return { id, name: p.name, kid: p.kid, on: online.has(id) }; }) })) };
   const q = D(); s.spar = H.spar; s.annullata = H.annullata; s.campo = H.campo; s.sfida = H.torneo && H.tt ? nomeTurno() : null; s.finale = H.finale;
   if (H.torneo) s.tab = H.tab; if (H.fase === 'fine') { s.premi = H.premiOn ? premiFinali() : []; s.pagelle = H.pagelle; s.pena = H.pena; s.campione = campione(); }
   if (H.fase === 'gioco' && q) {
@@ -421,11 +450,12 @@ function staccaTutto(tranne) { cf.forEach(f => f !== tranne && f.chiudi()); cf =
 function collega() {
   clearTimeout(cr); staccaTutto(); cc = null; if (!C) return;
   const g = ++cgiro; C.rete = 'giu'; C.visto = Date.now(); let aperti = 0;
-  const ciao = { k: 'ciao', dev: IO, pid: C.pid, tv: C.tv };
+  const ciao = { k: 'ciao', dev: IO, pid: C.pid, tv: C.tv, pk: miaPk };
   const arriva = (canale, tronco) => m => {
     if (g !== cgiro || !C || !m || (cc && cc !== canale)) return;
     if (!cc) { if (m.k !== 'stato') return; cc = canale; clearTimeout(cr); C.rete = 'su'; C.err = null; staccaTutto(tronco); saluta(); }
     C.visto = Date.now(); if (m.k === 'chi') return saluta(); if (m.k === 'stato') riceviStato(m);
+    if (m.k === 'foto' && C.key) C.key.then(k => decifra(k, m)).then(d => { if (buonaFoto(d) && impronta(d) === m.h) { FOTO[m.h] = d; disegna(); } }).catch(() => {});
   };
   const caduto = canale => { if (g === cgiro && cc === canale && C) { C.rete = 'giu'; disegna(); cr = setTimeout(() => g === cgiro && collega(), 700); } };
   FILI.forEach(url => { let canale; const f = new Filo(url, BASE(C.code) + 'c/' + IO, () => { if (g !== cgiro) return; aperti++; canale.send(ciao); }, m => arriva(canale, f)(m), () => caduto(canale)); canale = { send: m => f.pub(BASE(C.code) + 'h', { d: IO, m }) }; cf.push(f); });
@@ -440,13 +470,14 @@ function collega() {
     disegna(); collega(); }, 11000);
 }
 function riceviStato(m) {
-  const prima = C.s; C.s = m; C.fine = m.buzz ? Date.now() + m.buzz.ms : m.ms !== undefined ? Date.now() + m.ms : null; if (m.qf !== prima?.qf) scaduto = false;
+  if (m.pk && m.pk !== C.pk) { C.pk = m.pk; C.key = accordo(m.pk); C.key.catch(() => {}); }
+  const prima = C.s; C.s = m; chiediFoto(); C.fine = m.buzz ? Date.now() + m.buzz.ms : m.ms !== undefined ? Date.now() + m.ms : null; if (m.qf !== prima?.qf) scaduto = false;
   if (C.pid && !m.teams.some(t => t.members.some(x => x.id === C.pid))) C.pid = null;
   if (m.ev) { if (m.ev === 'buzz') scaduto = false; if (C.tv) suona(m.ev); else if (m.ev === 'buzz' && navigator.vibrate) navigator.vibrate(120); }
   if (!prima || m.i !== prima.i || m.qf !== prima.qf) { C.premuto = C.scelta = false; if (m.qf !== 'puntate') C.punt = null; }
   disegna();
 }
-const saluta = () => { if (!/[?&]tv=1/.test(location.search)) mem.set('io', { code: C.code, pid: C.pid, tv: C.tv }); try { cc?.send({ k: 'ciao', dev: IO, pid: C.pid, tv: C.tv }); } catch {} };
+const saluta = () => { if (!/[?&]tv=1/.test(location.search)) mem.set('io', { code: C.code, pid: C.pid, tv: C.tv }); try { cc?.send({ k: 'ciao', dev: IO, pid: C.pid, tv: C.tv, pk: miaPk }); } catch {} };
 setInterval(() => { if (ruolo !== 'client' || !C || C.rete !== 'su') return; try { cc.send({ k: 'ping' }); } catch {} if (Date.now() - C.visto > 9000) { C.rete = 'giu'; disegna(); collega(); } }, 3000);
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState !== 'visible') return; if (ruolo) sveglio();
@@ -469,15 +500,15 @@ const vEsito = (e, teams) => { const n = id => { const t = teams.find(t => t.id 
 const vBat = x => x ? `<p class="battuta"><span aria-hidden="true">🎙️</span><span>${esc(x)}</span></p>` : '';
 const vPremi = p => p?.length ? `<section><h3>I premi della partita</h3><ul class="premi">${p.map(x => `<li><span class="tenue">${esc(x[0])}</span><b>${esc(x[1])}</b><span>${esc(x[2])}</span></li>`).join('')}</ul></section>` : '';
 const vTab = (tab, teams, ora) => { const n = id => { const t = id && teams.find(t => t.id === id); return t ? nomeAv(t) : null; }; return `<div class="tab" tabindex="0">${tab.map((g, r) => `<div class="turno"><h3>${TURNI[g.length]}</h3>${g.map((m, i) => { const riga = (id, p) => `<div class="${m.w && m.w === id ? 'v' : m.w ? 'p' : ''}"><span>${n(id) || (r === 0 ? 'passa il turno' : 'da decidere')}</span><b>${p ?? ''}</b></div>`; return `<div class="sfida ${ora && ora.r === r && ora.i === i ? 'ora' : ''}">${riga(m.a, m.pa)}${riga(m.b, m.pb)}</div>`; }).join('')}</div>`).join('')}</div>`; };
-const nomeAv = t => `<span class="av" aria-hidden="true">${t.av || ''}</span> ${esc(t.name)}`;
+const nomeAv = t => `<span class="av" aria-hidden="true">${avv(t)}</span> ${esc(t.name)}`;
 const posto = (t, ts) => 1 + ts.filter(x => x.pt > t.pt).length;
 let dett = null, scegliAv = null; // riga aperta in classifica, squadra che sta scegliendo l'avatar
-const vAvatar = (t, teams, act) => `<div class="avatar" role="group" aria-label="Scegli l'avatar">${AVATAR.map(a => { const p = teams.some(x => x !== t && x.id !== t.id && x.av === a); return `<button data-a="${act}" data-v="${a}" aria-pressed="${t.av === a}" ${p ? 'disabled' : ''}>${a}</button>`; }).join('')}</div>`;
+const vAvatar = (t, teams, act) => `<div class="avatar" role="group" aria-label="Scegli l'avatar"><button data-a="foto" data-v="${t.id}" class="scatta" aria-label="Usa una foto">${t.ft && FOTO[t.ft] ? avv(t) : '📷'}<small>Foto</small></button>${AVATAR.map(a => { const p = teams.some(x => x !== t && x.id !== t.id && x.av === a); return `<button data-a="${act}" data-v="${a}" aria-pressed="${!t.ft && t.av === a}" ${p ? 'disabled' : ''}>${a}</button>`; }).join('')}</div>`;
 function classifica(teams, mod) {
   const pos = (ruolo === 'host' ? H.pos : C?.s?.pos) || {}, max = Math.max(1, ...teams.map(t => t.pt)), giocato = teams.some(t => t.pt !== 0), mio = ruolo === 'client' && C.pid;
   return `<div class="lista punti">${[...teams].sort((a, b) => b.pt - a.pt).map(t => {
     const p = posto(t, teams), d = pos[t.id] ? pos[t.id] - p : 0, x = ruolo === 'host' ? { ...t, ...st(t.id), membri: t.members.map(id => giocatore(id)?.name) } : { ...t, membri: t.members.map(m => m.name) }, mia = mio && t.members.some(m => m.id === C.pid);
-    return `<div class="riga ${mia ? 'mia' : ''}" data-r="${t.id}" style="--c:${t.c}"><button data-a="dett" data-v="${t.id}" aria-expanded="${dett === t.id}"><span class="pos">${giocato ? (p === 1 ? '👑' : p + 'º') : ''}</span><span class="av">${t.av || ''}</span><span class="nm">${esc(t.name)}<i class="barra"><i data-b style="width:${Math.max(0, t.pt / max * 100)}%"></i></i></span>${d ? `<span class="mov ${d > 0 ? 'su' : 'gi'}" aria-label="${d > 0 ? 'sale' : 'scende'} di ${Math.abs(d)}">${d > 0 ? '▲' : '▼'}${Math.abs(d)}</span>` : ''}<span class="n">${t.pt}</span></button>
+    return `<div class="riga ${mia ? 'mia' : ''}" data-r="${t.id}" style="--c:${t.c}"><button data-a="dett" data-v="${t.id}" aria-expanded="${dett === t.id}"><span class="pos">${giocato ? (p === 1 ? '👑' : p + 'º') : ''}</span><span class="av">${avv(t)}</span><span class="nm">${esc(t.name)}<i class="barra"><i data-b style="width:${Math.max(0, t.pt / max * 100)}%"></i></i></span>${d ? `<span class="mov ${d > 0 ? 'su' : 'gi'}" aria-label="${d > 0 ? 'sale' : 'scende'} di ${Math.abs(d)}">${d > 0 ? '▲' : '▼'}${Math.abs(d)}</span>` : ''}<span class="n">${t.pt}</span></button>
     ${dett === t.id ? `<div class="dett"><p>${x.membri.length > 1 || x.membri[0] !== t.name ? esc(x.membri.join(', ')) + '. ' : ''}Risposte giuste ${x.ok || 0}, sbagliate ${x.no || 0}.${p > 1 ? ` A ${Math.max(...teams.map(y => y.pt)) - t.pt} punti dalla testa.` : ''}</p>${mod ? `<div class="row"><span>Correggi i punti</span><button class="mini fix" data-a="punti" data-v="${t.id}:-5" aria-label="Togli 5 punti a ${esc(t.name)}">−5</button><button class="mini fix" data-a="punti" data-v="${t.id}:5" aria-label="Aggiungi 5 punti a ${esc(t.name)}">+5</button></div>` : ''}${mia ? (scegliAv === t.id ? vAvatar(t, C.s.teams, 'avatar2') : `<button class="link" data-a="apriav" data-v="${t.id}">Cambia avatar</button>`) : ''}</div>` : ''}</div>`; }).join('')}</div>`;
 }
 const vPosizione = (mia, ts) => { if (!mia || !ts.includes(mia) || !ts.some(t => t.pt)) return ''; const p = posto(mia, ts), o = [...ts].sort((a, b) => b.pt - a.pt), pari = ts.filter(t => t.pt === mia.pt).length > 1;
@@ -515,7 +546,7 @@ function vSquadre() {
   ${H.come === 'caso' ? `<button class="btn" data-a="mescola">Rimescola</button>` : `<div class="row"><span>Numero di squadre</span><button class="mini fix" data-a="nsq" data-v="-1" aria-label="Una squadra in meno">−</button><b class="fix">${H.teams.length}</b><button class="mini fix" data-a="nsq" data-v="1" aria-label="Una squadra in più">+</button></div>
   <section>${H.players.map(p => `<div class="voce"><span class="nome">${esc(p.name)} ${p.kid ? '<span class="bimbo">bambino</span>' : ''}</span><select data-c="assegna" data-v="${p.id}" aria-label="Squadra di ${esc(p.name)}" style="width:52%"><option value="">Scegli squadra</option>${H.teams.map(t => `<option value="${t.id}" ${t.members.includes(p.id) ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}</select></div>`).join('')}</section>`}
 `}
-  <section class="stack"><div class="row"><h3>Nomi e avatar</h3>${H.size > 1 ? '<button class="mini fix" data-a="nomicaso">Nomi a caso</button>' : ''}</div>${H.teams.map(t => `<div class="squadra" style="--c:${t.c}"><div class="row"><button class="avbtn fix" data-a="apriav" data-v="${t.id}" aria-expanded="${scegliAv === t.id}" aria-label="Cambia avatar di ${esc(t.name)}">${t.av || ''}</button><div><label class="tenue picc" for="n${t.id}">${H.size === 1 ? 'Nome di battaglia' : 'Nome della squadra'}</label><input id="n${t.id}" class="nomesq" type="text" maxlength="24" data-c="nomesq" data-v="${t.id}" value="${esc(t.name)}"></div></div>${scegliAv === t.id ? vAvatar(t, H.teams, 'avatarhost') : ''}${H.size > 1 ? `<div>${t.members.map(id => esc(giocatore(id).name)).join(', ') || '<span class="tenue">Ancora nessuno</span>'}</div>` : ''}</div>`).join('')}</section>
+  <section class="stack"><div class="row"><h3>Nomi e avatar</h3>${H.size > 1 ? '<button class="mini fix" data-a="nomicaso">Nomi a caso</button>' : ''}</div>${H.teams.map(t => `<div class="squadra" style="--c:${t.c}"><div class="row"><button class="avbtn fix" data-a="apriav" data-v="${t.id}" aria-expanded="${scegliAv === t.id}" aria-label="Cambia avatar di ${esc(t.name)}">${avv(t)}</button><div><label class="tenue picc" for="n${t.id}">${H.size === 1 ? 'Nome di battaglia' : 'Nome della squadra'}</label><input id="n${t.id}" class="nomesq" type="text" maxlength="24" data-c="nomesq" data-v="${t.id}" value="${esc(t.name)}"></div></div>${scegliAv === t.id ? vAvatar(t, H.teams, 'avatarhost') : ''}${H.size > 1 ? `<div>${t.members.map(id => esc(giocatore(id).name)).join(', ') || '<span class="tenue">Ancora nessuno</span>'}</div>` : ''}</div>`).join('')}</section>
   ${H.size > 1 && liberi.length ? `<p>Senza squadra: ${liberi.map(p => esc(p.name)).join(', ')}.</p>` : ''}
   ${piede(`<button class="btn fix" data-a="passo" data-v="1">Indietro</button><button class="btn pri" data-a="passo" data-v="3" ${squadreOk() ? '' : 'disabled'}>Argomenti</button>`)}`;
 }
@@ -584,7 +615,7 @@ function vTabellone() {
 }
 function vConduci() {
   const q = D(), ult = H.i === H.qs.length - 1, conFinale = ult && H.finaleOn && !H.finaleFatta && !H.spar && ultimaSfida(), pari = ult && !conFinale && H.qf === 'svelata' && inTesta().length > 1, opz = conOpz(), sv = H.qf === 'svelata', vedo = !segreto() || H.vista || sv, mia = miaSq();
-  const testa = `<div class="top"><h3>${mia ? `<span class="av">${mia.av || ''}</span> ` : ''}${H.torneo ? esc(nomeTurno()) + ', ' : ''}${H.spar ? 'Spareggio' : H.finale ? 'Domanda finale' : `Domanda ${H.i + 1} di ${H.qs.length}`}</h3>${statoRete()}</div>${H.spar ? `<p>Giocano solo ${esc(nomi(H.spar.map(squadra)))}. Chi indovina vince.</p>` : ''}${H.annullata && ['pronta', 'puntate'].includes(H.qf) ? '<p><b>Domanda annullata.</b> Eccone un\'altra.</p>' : ''}`;
+  const testa = `<div class="top"><h3>${mia ? `<span class="av">${avv(mia)}</span> ` : ''}${H.torneo ? esc(nomeTurno()) + ', ' : ''}${H.spar ? 'Spareggio' : H.finale ? 'Domanda finale' : `Domanda ${H.i + 1} di ${H.qs.length}`}</h3>${statoRete()}</div>${H.spar ? `<p>Giocano solo ${esc(nomi(H.spar.map(squadra)))}. Chi indovina vince.</p>` : ''}${H.annullata && ['pronta', 'puntate'].includes(H.qf) ? '<p><b>Domanda annullata.</b> Eccone un\'altra.</p>' : ''}`;
   const qq = { ...q, et: etichetta(q) }, carta = (segreto() && H.qf === 'pronta') || H.qf === 'puntate' ? cartaTema(qq, H.finale) : cartaDomanda({ ...qq, o: opz && !(segreto() && coperte()) ? q.o : [] }, vedo, { act: opz && (H.qf === 'prenotata' || (H.qf === 'tutti' && H.sel)) ? 'scelta' : null, sba: H.sba });
   let chi = '', h = '';
   if (H.qf === 'pronta') h += `${segreto() ? '' : '<p class="tenue">Solo tu vedi la domanda.</p>'}<button class="btn pri" data-a="esce">Fai uscire la domanda</button>`;
@@ -613,7 +644,7 @@ function vConduci() {
   const occhio = H.io ? '' : `<button class="link" data-a="proietta">${H.proietta ? 'Non sto più proiettando: mostrami le risposte' : 'Sto proiettando: nascondi le risposte'}</button>`;
   return `${testa}<div class="griglia"><div>${carta}${chi}${vBat(H.bat)}</div><div style="margin-top:16px">${h}<section><h3>${H.torneo ? 'Punti della sfida' : 'Classifica'}</h3>${classifica(inGara(), true)}</section>${occhio}${H.battute && window.speechSynthesis ? `<br><button class="link" data-a="zitto">${H.voce ? 'Fai tacere la voce delle battute' : 'Leggi le battute ad alta voce'}</button>` : ''}<br><button class="link" data-a="fine">${H.torneo ? 'Chiudi la sfida adesso' : 'Chiudi la partita adesso'}</button></div></div>`;
 }
-const vCampione = (nome, tab, teams) => { const t = teams.find(x => x.name === nome); return `<div class="vince sorpresa" style="--d:3s"><p>Vince il torneo</p><div class="avgrande">${t?.av || ''}</div><div class="disp">${esc(nome)}</div></div>${vTab(tab, teams)}`; };
+const vCampione = (nome, tab, teams) => { const t = teams.find(x => x.name === nome); return `<div class="vince sorpresa" style="--d:3s"><p>Vince il torneo</p><div class="avgrande">${t ? avv(t) : ''}</div><div class="disp">${esc(nome)}</div></div>${vTab(tab, teams)}`; };
 let inizioFine = 0; // le animazioni non ripartono se lo schermo si ridisegna
 function festa() {
   if (matchMedia('(prefers-reduced-motion:reduce)').matches || document.getElementById('festa')) return;
@@ -623,7 +654,7 @@ function festa() {
 }
 function vPodio(teams) {
   const o = [...teams].sort((a, b) => b.pt - a.pt).slice(0, 3), v = teams.filter(t => t.pt === o[0].pt), giro = Date.now() - inizioFine;
-  const col = (t, k) => t ? `<div class="gradino g${k} sorpresa" style="--d:${[3, 1.7, .6][k - 1]}s;--c:${t.c}"><span class="avgrande">${t.av || ''}</span><b>${esc(t.name)}</b><div class="blocco"><span>${posto(t, teams)}º</span><small>${t.pt}</small></div></div>` : '';
+  const col = (t, k) => t ? `<div class="gradino g${k} sorpresa" style="--d:${[3, 1.7, .6][k - 1]}s;--c:${t.c}"><span class="avgrande">${avv(t)}</span><b>${esc(t.name)}</b><div class="blocco"><span>${posto(t, teams)}º</span><small>${t.pt}</small></div></div>` : '';
   return `<div class="podio">${col(o[1], 2)}${col(o[0], 1)}${col(o[2], 3)}</div><div class="vince sorpresa" style="--d:3.4s;padding:6px 0 18px"><p>${v.length > 1 ? 'Parità! Vincono' : 'Vince'}</p><div class="disp">${v.map(t => esc(t.name)).join(' e ')}</div><p>con ${o[0].pt} punti</p></div>`;
 }
 const vExtra = (pag, pena, bat, teams, host) => { const n = id => teams.find(t => t.id === id); return `${vBat(bat)}${pena && n(pena.team) ? `<section class="pena"><h3>${pena.bimbi ? 'Premio di consolazione' : 'La penitenza'}</h3><p><b>${nomeAv(n(pena.team))}</b></p><p class="disp">${esc(pena.t)}</p>${host ? '<button class="btn" data-a="altrapena">Un\'altra!</button>' : ''}</section>` : ''}${pag ? `<section><h3>Le pagelle</h3><ul class="pagelle">${[...teams].filter(t => pag[t.id]).sort((a, b) => pag[b.id].voto - pag[a.id].voto).map(t => `<li><span class="voto">${pag[t.id].voto}</span><div><b>${nomeAv(t)}</b><br>${esc(pag[t.id].t)}</div></li>`).join('')}</ul></section>` : ''}`; };
@@ -642,7 +673,7 @@ function vPartecipa() {
   const testa = `${giu}<div class="top"><h3>${mia ? nomeAv(mia) + ', ' + mia.pt + ' punti' : 'Il quizzone di Natale'}</h3>${s.fase === 'gioco' ? `<span class="tenue">${s.sfida ? esc(s.sfida) + ', ' : ''}${s.spar ? 'spareggio' : s.finale ? 'domanda finale' : `${s.i + 1} di ${s.tot}`}</span>` : ''}</div>${s.fase === 'gioco' && s.annullata && s.qf === 'pronta' ? '<p><b>Domanda contestata e annullata.</b> Ne arriva un\'altra.</p>' : ''}${s.fase === 'gioco' && s.spar && s.qf === 'pronta' ? `<p><b>Spareggio</b> tra ${esc(nomi(s.teams.filter(t => s.spar.includes(t.id))))}.</p>` : ''}`;
   if (s.fase === 'fine') return giu + (s.campione ? vCampione(s.campione, s.tab, s.teams) : vPodio(s.teams) + classifica(s.teams)) + vExtra(s.pagelle, s.pena, s.bat, s.teams) + vPremi(s.premi);
   if (s.fase === 'tabellone') return `${testa}<section><h2>Tabellone</h2>${vTab(s.tab, s.teams)}</section>`;
-  if (s.fase !== 'gioco') return `${testa}<section><h2>${C.tv ? 'Tabellone pronto' : 'Ci sei!'}</h2><p class="tenue">Aspettiamo che il conduttore dia il via.</p>${mia ? `<section><label class="l" for="mionome">Il nome della vostra squadra</label><div class="row"><input id="mionome" type="text" maxlength="24" value="${esc(mia.name)}"><button class="btn fix" style="width:auto" data-a="nome">Salva</button></div><p class="l" style="font-weight:700;margin:18px 0 6px">Il vostro avatar</p>${vAvatar(mia, s.teams, 'avatar2')}</section>` : ''}${C.tv ? `<div class="codice">${[...C.code].map(c => `<b>${c}</b>`).join('')}</div><section>${classifica(s.teams)}</section>` : ''}</section><button class="link" data-a="cambia">${C.tv ? 'Non usare come tabellone' : 'Non sono io, cambia nome'}</button>`;
+  if (s.fase !== 'gioco') return `${testa}<section><h2>${C.tv ? 'Tabellone pronto' : 'Ci sei!'}</h2><p class="tenue">Aspettiamo che il conduttore dia il via.</p>${mia ? `<section><label class="l" for="mionome">Il nome della vostra squadra</label><div class="row"><input id="mionome" type="text" maxlength="24" value="${esc(mia.name)}"><button class="btn fix" style="width:auto" data-a="nome">Salva</button></div><p class="l" style="font-weight:700;margin:18px 0 6px">Il vostro avatar</p><p class="tenue picc">La foto arriva cifrata solo ai telefoni di questa partita e non resta online.</p>${vAvatar(mia, s.teams, 'avatar2')}</section>` : ''}${C.tv ? `<div class="codice">${[...C.code].map(c => `<b>${c}</b>`).join('')}</div><section>${classifica(s.teams)}</section>` : ''}</section><button class="link" data-a="cambia">${C.tv ? 'Non usare come tabellone' : 'Non sono io, cambia nome'}</button>`;
   const giocano = s.campo ? s.teams.filter(t => s.campo.includes(t.id)) : s.teams, dentro = mia && giocano.includes(mia) && (!s.spar || s.spar.includes(mia.id)) && (!s.q.kid || mia.kid);
   const mioTurno = pren && s.tocco && s.buzz.pid && s.buzz.pid === C.pid && !C.scelta && C.rete === 'su';
   const tuttiOra = s.qf === 'tutti' && dentro && !C.scelta && !s.risposto.includes(mia.id) && C.rete === 'su';
@@ -708,7 +739,7 @@ const sicuro = (k, m) => { if (Date.now() - (conferma[k] || 0) < 4000) { conferm
 const A = {
   ricarica() { location.reload(); },
   conduco() { ruolo = 'host'; H = nuovoH(); sveglio(); disegna(); },
-  riprendi() { ruolo = 'host'; H = { ...nuovoH(), ...mem.get('partita') }; vesti(); if (H.buzz) H.buzz.fine = Date.now() + H.secs * 1000; if (H.qf === 'tutti') H.fine = Date.now() + H.secs * 1000; sveglio(); apriStanza(true); disegna(); },
+  riprendi() { ruolo = 'host'; H = { ...nuovoH(), ...mem.get('partita') }; for (const k in H.foto || {}) if (buonaFoto(H.foto[k])) FOTO[k] = H.foto[k]; vesti(); if (H.buzz) H.buzz.fine = Date.now() + H.secs * 1000; if (H.qf === 'tutti') H.fine = Date.now() + H.secs * 1000; sveglio(); apriStanza(true); disegna(); },
   entra() { const c = document.getElementById('cod').value.replace(/\D/g, ''); if (c.length !== 4) return toast('Il codice ha 4 cifre.'); sveglio(); entra(c); },
   async installa() { installabile.prompt(); await installabile.userChoice; installabile = null; disegna(); },
   esci() { if (H?.fase === 'fine') mem.del('partita'); chiudi(); },
@@ -754,6 +785,7 @@ const A = {
   sara(v) { H.sara = +v; disegna(); }, io(v) { H.io = v || null; disegna(); },
   dett(v) { dett = dett === v ? null : v; scegliAv = null; disegna(); },
   apriav(v) { scegliAv = scegliAv === v ? null : v; disegna(); },
+  foto(v) { fotoPer = v; fotoIn.value = ''; fotoIn.click(); },
   avatarhost(v) { cambiaAvatar(squadra(scegliAv), v); scegliAv = null; disegna(); },
   avatar2(v) { scegliAv = null; try { cc.send({ k: 'avatar', v }); } catch {} },
   nomicaso() { const n = mescola(NOMI); H.teams.forEach((t, i) => t.name = n[i] || nomeSquadra(i)); disegna(); },
