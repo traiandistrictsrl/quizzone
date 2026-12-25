@@ -136,7 +136,7 @@ function caricaTemi() {
 }
 // Canzoni di oggi: nel gioco ci sono solo i numeri di catalogo; l'anteprima di 30 secondi si chiede ad Apple al momento
 let hit = mem.get('hit', null);
-function mettiHit() { if (!hit) return; const m = q => { if (q?.ap && hit.u[q.ap]) q.aud = hit.u[q.ap]; }; Object.values(TEMI).forEach(t => t.qs.forEach(m)); H?.qs?.forEach(m); }
+function mettiHit() { if (!hit) return; const m = q => { if (q?.ap && hit.u[q.ap]) q.aud = hit.u[q.ap]; }; Object.values(TEMI).forEach(t => t.qs.forEach(m)); try { H?.qs?.forEach(m); } catch {} }
 async function caricaHit() {
   const ids = [...new Set([...Object.values(TEMI).flatMap(t => t.qs).map(q => q.ap), ...Object.values(window.BASI_TITOLI || {}).map(String)].filter(Boolean))], serve = ids.filter(i => !hit?.u[i]);
   if (!ids.length || (hit && Date.now() - hit.q < 864e5 && serve.length < 10)) return mettiHit();
