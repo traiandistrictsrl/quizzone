@@ -1,2 +1,2 @@
 /* Da aggiornare a ogni pubblicazione: compare in fondo a tutte le schermate. */
-self.VERSIONE = { n: '4.6', quando: '25/12/2026 ore 14:54' };
+self.VERSIONE = { n: '4.7', quando: '25/12/2026 ore 15:11' };
