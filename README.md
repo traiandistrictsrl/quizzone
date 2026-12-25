@@ -1,1 +1,48 @@
-# quizzone
+# Il quizzone di Natale
+
+Quiz a squadre per più dispositivi: uno conduce, gli altri si prenotano dal telefono. Il primo che preme risponde.
+
+## Metterlo online con GitHub Pages
+
+1. Su GitHub crea un repository pubblico, per esempio `quizzone`.
+2. Con **Add file > Upload files** carica tutti i file di questa cartella (non lo zip).
+3. Apri **Settings > Pages**. Sotto *Branch* scegli `main` e `/ (root)`, poi **Save**.
+4. Dopo qualche minuto il gioco risponde a `https://TUO-NOME.github.io/quizzone/`.
+
+## Installarlo
+
+- **Android:** apri il link in Chrome e tocca "Installa sul dispositivo".
+- **iPhone:** apri il link in Safari, tocca Condividi e poi "Aggiungi alla schermata Home".
+
+## Giocare
+
+1. Il conduttore tocca **Conduco io** e sceglie giocatori, squadre, argomenti e durata.
+2. Gli altri inquadrano il QR, oppure scrivono il codice di 4 cifre, e toccano il proprio nome.
+3. Una TV o un computer può entrare con lo stesso codice e fare da tabellone.
+4. Il conduttore fa uscire la domanda. Il primo che si prenota risponde a voce e il conduttore decide: giusto o sbagliato.
+5. Se la risposta è sbagliata, gli altri possono prenotarsi di nuovo.
+
+Serve internet su tutti i dispositivi. Il collegamento è più affidabile se sono tutti sullo stesso Wi-Fi. Il conduttore deve tenere il gioco aperto sullo schermo.
+
+## Come si risponde
+
+Nel passo della durata scegli tu: **a voce** (decide il conduttore) oppure **toccando la risposta** (chi si prenota sceglie sul telefono e il gioco corregge).
+
+## Usare la TV
+
+- **Tabellone:** apri il gioco sulla TV o su un computer collegato, scrivi il codice e scegli il tabellone.
+- **Duplicare lo schermo del conduttore:** attiva **Proietto il mio schermo sulla TV**. La risposta esatta resta nascosta fino alla fine della domanda.
+
+## Aggiungere domande
+
+Dal gioco: **Argomenti > Aggiungi domande vostre** (restano su quel dispositivo).
+
+Per tutti: modifica `domande.js`, una domanda per riga:
+
+    Domanda|Giusta|Sbagliata|Sbagliata|Sbagliata
+
+Con `*` davanti è una domanda per bambini.
+
+## Librerie incluse
+
+PeerJS (MIT), qrcode-generator (MIT), carattere Lilita One (SIL OFL).
