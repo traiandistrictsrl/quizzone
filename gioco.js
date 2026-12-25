@@ -437,17 +437,24 @@ function di(cat, chi, muto) {
 let detto = 0, frase = null, voceMuta = false;
 const durataVoce = x => 900 + x.length * 78;
 function parla(x, attesa = 600) { if (H?.voce && H.voceDove !== 'tv') pronuncia(x, attesa); }
-function pronuncia(x, attesa = 0, prova = 0) {
-  const S = window.speechSynthesis; if (!S || !x) { if (!S && !voceMuta) { voceMuta = true; toast('Questo browser non sa leggere ad alta voce: prova con Chrome o Safari.'); } return; }
+// alcune voci sono in elenco ma non funzionano: si provano una dopo l'altra e si ricorda quella buona
+function vociItaliane() { const v = window.speechSynthesis?.getVoices().filter(v => /^it/i.test(v.lang)) || [], buona = mem.get('voce'); return [...v.filter(x => x.voiceURI === buona), ...v.filter(x => x.voiceURI !== buona), null]; }
+try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); } catch {}
+function pronuncia(x, attesa = 0) {
+  const S = window.speechSynthesis; if (!x) return; if (!S) { if (!voceMuta) { voceMuta = true; toast('Questo browser non sa leggere ad alta voce: prova con Chrome o Safari.'); } return; }
   const n = ++detto;
-  const vai = () => {
-    if (n !== detto || (mus && !mus.prova)) return; if (S.speaking || S.pending) S.cancel(); S.resume();
-    const u = frase = new SpeechSynthesisUtterance(x); u.lang = 'it-IT'; u.rate = 1.05; u.volume = 1; // "frase" resta in memoria: su Android altrimenti può interrompersi
-    const v = !prova && S.getVoices().find(v => /^it/i.test(v.lang)); if (v) u.voice = v;
-    let partita = false; u.onstart = () => { partita = true; }; u.onend = () => { partita = true; };
-    S.speak(u); setTimeout(() => { if (partita || n !== detto) return; S.cancel(); if (prova < 1) pronuncia(x, 100, prova + 1); else if (!voceMuta) { voceMuta = true; toast('La voce non parte: alza il volume dei contenuti multimediali e controlla che sul telefono ci sia la sintesi vocale in italiano.'); } }, 2500);
+  const tenta = (voci, k) => {
+    if (n !== detto || (mus && !mus.prova)) return;
+    if (k >= voci.length) { if (!voceMuta) { voceMuta = true; toast('La voce non parte su questo dispositivo: controlla il volume e la sintesi vocale in italiano nelle impostazioni.'); } return; }
+    const occupata = S.speaking || S.pending; if (occupata) S.cancel(); S.resume();
+    setTimeout(() => {
+      if (n !== detto) return; const v = voci[k], u = frase = new SpeechSynthesisUtterance(x); u.lang = v?.lang.replace('_', '-') || 'it-IT'; if (v) u.voice = v; u.rate = 1.05; // "frase" resta in memoria: su Android altrimenti può interrompersi
+      let finito = false; const oltre = () => { if (finito) return; finito = true; tenta(voci, k + 1); };
+      u.onstart = () => { finito = true; voceMuta = false; if (v) mem.set('voce', v.voiceURI); }; u.onerror = e => { if (!['canceled', 'interrupted'].includes(e.error)) oltre(); };
+      S.speak(u); setTimeout(() => { if (!finito && n === detto) { S.cancel(); oltre(); } }, 2000);
+    }, occupata || k ? 140 : 0);
   };
-  attesa ? setTimeout(vai, attesa) : vai();
+  setTimeout(() => tenta(vociItaliane(), 0), attesa);
 }
 const sveglia = () => { try { const u = new SpeechSynthesisUtterance('ok'); u.volume = 0; u.lang = 'it-IT'; speechSynthesis.speak(u); } catch {} }; // sblocca la voce con il primo tocco
 const soloBimbi = t => t.members.every(id => giocatore(id)?.kid);
