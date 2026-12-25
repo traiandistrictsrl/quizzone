@@ -8,6 +8,7 @@ const NOMI = ['Le Renne','I Panettoni','Gli Elfi','I Pandori','Le Comete','I Tor
 const LETT = 'ABCD';
 const $app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const VER = window.VERSIONE || { n: 'anteprima', quando: '' };
 const uid = () => Math.random().toString(36).slice(2, 9);
 const mescola = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const MEM = window.QUIZZONE_MEM || 'quizzone.'; // l'anteprima usa memorie separate
@@ -134,7 +135,7 @@ function daGiocatore(c, m) {
 setInterval(() => { if (ruolo !== 'host') return; let v = false; for (const [c, i] of conns) if (Date.now() - i.visto > 12000) { conns.delete(c); try { c.close(); } catch {} v = true; } if (v) { if (H.fase === 'attesa') disegna(); diffondi(); } }, 4000);
 function pubblico() {
   const online = new Set([...conns.values()].map(i => i.pid));
-  const s = { k: 'stato', fase: H.fase, i: H.i, tot: H.qs.length, qf: H.qf, out: H.out, malus: H.malus,
+  const s = { k: 'stato', v: VER.n, fase: H.fase, i: H.i, tot: H.qs.length, qf: H.qf, out: H.out, malus: H.malus,
     teams: H.teams.map(t => ({ id: t.id, name: t.name, c: t.c, pt: t.pt, kid: haBimbo(t), members: t.members.map(id => { const p = giocatore(id); return { id, name: p.name, kid: p.kid, on: online.has(id) }; }) })) };
   const q = D();
   if (H.fase === 'gioco' && q) {
@@ -348,6 +349,8 @@ function disegna() {
   else if (ruolo === 'client') { h = vPartecipa(); chiave = 'c' + C.pid + C.s?.fase + C.s?.i + (C.s?.qf === 'pronta'); }
   else if (H.fase === 'setup') { h = [vGiocatori, vSquadre, vTemi, vDurata][H.step - 1](); chiave = 's' + H.step; }
   else { h = { attesa: vAttesa, gioco: vConduci, fine: vFine }[H.fase](); chiave = H.fase + H.i; }
+  if (ruolo === 'client' && C.s && C.s.v !== VER.n) h = `<div class="avviso"><b>Il conduttore usa la versione ${esc(C.s.v || 'precedente')}, qui c'è la ${esc(VER.n)}.</b> Se qualcosa non torna, ricaricate la pagina su tutti e due.<button class="btn" data-a="ricarica">Ricarica questa</button></div>` + h;
+  h += `<p class="ver">Versione ${esc(VER.n)}${VER.quando ? ', pubblicata il ' + esc(VER.quando) : ''}</p>`;
   $app.innerHTML = h; if (chiave !== ultimo) { ultimo = chiave; scrollTo(0, 0); }
 }
 
@@ -367,6 +370,7 @@ addEventListener('beforeinstallprompt', e => { e.preventDefault(); installabile 
 const conferma = {}; // doppio tocco per le azioni che chiudono la partita
 const sicuro = (k, m) => { if (Date.now() - (conferma[k] || 0) < 4000) { conferma[k] = 0; return true; } conferma[k] = Date.now(); toast(m); return false; };
 const A = {
+  ricarica() { location.reload(); },
   conduco() { ruolo = 'host'; H = nuovoH(); sveglio(); disegna(); },
   riprendi() { ruolo = 'host'; H = { ...nuovoH(), ...mem.get('partita') }; if (H.buzz) H.buzz.fine = Date.now() + H.secs * 1000; sveglio(); apriStanza(true); disegna(); },
   entra() { const c = document.getElementById('cod').value.replace(/\D/g, ''); if (c.length !== 4) return toast('Il codice ha 4 cifre.'); sveglio(); entra(c); },

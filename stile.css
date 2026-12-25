@@ -42,6 +42,8 @@ summary h3{flex:1}details .chips{padding:2px 0 18px}
 .check input{width:26px;height:26px;flex:none;accent-color:var(--oro);margin:0}
 .squadra{border-radius:14px;padding:12px 14px;background:var(--velo);border-left:10px solid var(--c)}
 .squadra input{background:transparent;color:var(--carta);padding:2px 0;min-height:44px;font:22px Lilita}
+.ver{margin:34px 0 0;text-align:center;font-size:14px;color:var(--tenue)}
+.avviso{background:var(--oro);color:#2b2000;border-radius:12px;padding:12px 14px;margin-bottom:16px}.avviso .btn{margin-top:10px}
 /* numeri della tombola */
 .codice{display:flex;gap:10px;justify-content:center}
 .codice b{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:var(--carta);color:var(--rosso);font:38px Lilita;box-shadow:inset 0 0 0 4px var(--carta),inset 0 0 0 6px var(--rosso)}
