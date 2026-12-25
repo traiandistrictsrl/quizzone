@@ -23,7 +23,7 @@ let tt; const toast = m => { const t = document.getElementById('toast'); t.textC
 
 /* ---------- suoni, vibrazione, schermo acceso ---------- */
 let ac;
-const sblocca = () => { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume(); } catch {} };
+const sblocca = () => { try { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); ac.onstatechange = () => { if (ac.state !== 'running' && typeof mus !== 'undefined' && mus?.g) ac.resume().catch(() => {}); }; } if (ac.state === 'suspended') ac.resume(); } catch {} };
 function suona(tipo) {
   if (!ac) return;
   const note = { buzz: [[330, 0, .12], [494, .1, .25]], ok: [[523, 0, .12], [659, .12, .12], [784, .24, .3]], no: [[196, 0, .2], [147, .2, .4]], tempo: [[220, 0, .5]], festa: [...Array.from({ length: 26 }, (_, i) => [90 + i * 2, i * .11, .07]), [523, 3, .18], [523, 3.2, .1], [659, 3.35, .18], [784, 3.55, .22], [1047, 3.8, .8], [784, 3.8, .8], [659, 3.8, .8]] }[tipo];
@@ -37,8 +37,20 @@ let mus = null, ripresa = null; // cosa sta suonando e da dove riprendere
 const haMusica = q => !!(q.mel || q.base || q.aud), lettore = new Audio(); // un solo lettore: sull'iPhone resta sbloccato
 const NOTE = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
 function fermaMusica() { if (!mus) return; clearTimeout(mus.t); try { if (mus.g) mus.g.disconnect(); else { ripresa = { id: mus.id, t: lettore.currentTime }; lettore.pause(); } } catch {} mus = null; }
+// scarica in anticipo il primo minuto dei prossimi brani: così la musica non si inceppa con la rete lenta
+const CLIP = {};
+async function scarica(m) {
+  if (!m?.aud || CLIP[m.aud] !== undefined) return; CLIP[m.aud] = null;
+  try {
+    const r = await fetch(m.aud, { headers: { Range: 'bytes=0-1799999' } }); if (!r.ok) throw 0; const rd = r.body.getReader(), v = []; let n = 0;
+    for (;;) { const { done, value } = await rd.read(); if (done) break; v.push(value); n += value.length; if (n > 1800000) { rd.cancel().catch(() => {}); break; } }
+    if (n < 60000) throw 0; CLIP[m.aud] = URL.createObjectURL(new Blob(v, { type: 'audio/mpeg' }));
+    if (!mus && lettore.dataset.id === m.id && lettore.paused) { lettore.src = CLIP[m.aud]; lettore.load(); }
+  } catch { delete CLIP[m.aud]; }
+}
+async function scaricaProssimi() { let n = 0; for (let k = H.i; k < H.qs.length && k < H.i + 12 && n < 3; k++) { const m = traccia(H.qs[k]); if (m?.aud) { n++; await scarica(m); if (ruolo !== 'host') return; } } }
 // prepara il brano prima che la domanda esca, così parte subito
-function preparaMusica(q) { const m = q && traccia(q); if (!m?.aud || lettore.dataset.id === m.id) return; lettore.dataset.id = m.id; lettore.preload = 'auto'; lettore.src = m.aud; try { lettore.load(); } catch {} }
+function preparaMusica(q) { const m = q && traccia(q); if (!m?.aud || lettore.dataset.id === m.id) return; lettore.dataset.id = m.id; lettore.preload = 'auto'; lettore.src = CLIP[m.aud] || m.aud; try { lettore.load(); } catch {} }
 // se una registrazione non parte, si passa a una melodia che suona il gioco stesso
 function ricambio(id, q) {
   if (mus?.id !== id || ruolo !== 'host' || H?.fase !== 'gioco') return; mus = null; const ora = D();
@@ -65,12 +77,13 @@ function suonaMusica(q) {
   fermaMusica(); sblocca(); if (window.speechSynthesis) speechSynthesis.cancel();
   if (q.base || q.aud) {
     const b = q.base && basi.find(x => x.id === q.base); if (q.base && !b) return toast('Questa base non è più su questo dispositivo.');
-    const id = q.id, da = ripresa?.id === id ? ripresa.t : q.da || 0; if (lettore.dataset.id !== id) { lettore.dataset.id = id; lettore.src = b ? URL.createObjectURL(b.blob) : q.aud; }
+    const id = q.id, da = ripresa?.id === id ? ripresa.t : q.da || 0; if (lettore.dataset.id !== id) { lettore.dataset.id = id; lettore.src = b ? URL.createObjectURL(b.blob) : CLIP[q.aud] || q.aud; }
     const vai = () => { try { lettore.currentTime = da; } catch {} }; if (lettore.readyState) vai(); else lettore.onloadedmetadata = vai;
     lettore.volume = q.vol || 1; mus = { id, carica: true }; const mio = mus;
     lettore.onplaying = () => { if (mus === mio && mio.carica) { mio.carica = false; clearTimeout(mio.t); if (ruolo) disegna(); } };
     if (q.aud) mio.t = setTimeout(() => { if (mus === mio && mio.carica) { lettore.pause(); lettore.dataset.id = ''; ricambio(id, q); } }, 6000);
-    lettore.onended = () => { mus = null; ripresa = null; disegna(); };
+    lettore.onended = () => { if (q.aud && mus === mio) { lettore.currentTime = q.da || 0; lettore.play().catch(() => {}); return; } mus = null; ripresa = null; disegna(); };
+    let fermo; lettore.onwaiting = lettore.onstalled = () => { clearTimeout(fermo); fermo = setTimeout(() => { if (mus !== mio || !q.aud || lettore.readyState > 2) return; const t = lettore.currentTime; if (CLIP[q.aud] && lettore.src !== CLIP[q.aud]) { lettore.src = CLIP[q.aud]; lettore.onloadedmetadata = () => { lettore.currentTime = t; lettore.play().catch(() => {}); }; } }, 700); };
     lettore.play().catch(e => { if (e.name === 'AbortError' || mus !== mio) return; clearTimeout(mio.t); if (q.aud && e.name !== 'NotAllowedError') { lettore.dataset.id = ''; return ricambio(id, q); } mus = null; toast('Non riesco a far partire questo brano: tocca di nuovo oppure cambia domanda.'); disegna(); }); return;
   }
   if ((!q.mel && !q.fondo) || !ac) return;
@@ -154,8 +167,9 @@ async function cifra(k, x) { const iv = crypto.getRandomValues(new Uint8Array(12
 async function decifra(k, m) { return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: unb64(m.iv) }, k, unb64(m.c))); }
 function mettiFoto(t, d) { if (!t || !buonaFoto(d)) return false; const h = impronta(d); FOTO[h] = d; t.ft = h; H.foto = H.foto || {}; H.foto[h] = d; for (const k in H.foto) if (!H.teams.some(x => x.ft === k)) delete H.foto[k]; return true; }
 const fotoIn = document.createElement('input'); fotoIn.type = 'file'; fotoIn.accept = 'image/*'; fotoIn.hidden = true; document.body.append(fotoIn); let fotoPer = null;
-fotoIn.addEventListener('change', async () => {
-  const f = fotoIn.files[0]; if (!f) return;
+fotoIn.addEventListener('change', () => usaFoto(fotoIn.files[0]));
+async function usaFoto(f) {
+  if (!f) return;
   try {
     const u = URL.createObjectURL(f), im = new Image(); await new Promise((ok, no) => { im.onload = ok; im.onerror = no; im.src = u; });
     const c = document.createElement('canvas'), L = Math.min(im.naturalWidth, im.naturalHeight); c.width = c.height = 128; const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, 128, 128);
@@ -164,7 +178,8 @@ fotoIn.addEventListener('change', async () => {
     if (ruolo === 'host') { mettiFoto(squadra(fotoPer), d); H.fase === 'setup' ? disegna() : cambia(); }
     else if (ruolo === 'client') { if (!C.key) throw 0; cc.send({ k: 'foto', ...await cifra(await C.key, d) }); toast('Foto inviata.'); disegna(); }
   } catch { toast('Non riesco a usare questa foto. Provane un\'altra.'); }
-});
+}
+const scattaIn = fotoIn.cloneNode(); scattaIn.setAttribute('capture', 'user'); document.body.append(scattaIn); scattaIn.addEventListener('change', () => usaFoto(scattaIn.files[0]));
 function chiediFoto() { if (!C?.s || !cc) return; for (const t of C.s.teams) if (t.ft && !FOTO[t.ft] && Date.now() - (chieste[t.ft] || 0) > 4000) { chieste[t.ft] = Date.now(); try { cc.send({ k: 'vfoto', h: t.ft }); } catch {} } }
 const chieste = {}; setInterval(() => ruolo === 'client' && chiediFoto(), 2500);
 
@@ -552,7 +567,7 @@ const vTab = (tab, teams, ora) => { const n = id => { const t = id && teams.find
 const nomeAv = t => `<span class="av" aria-hidden="true">${avv(t)}</span> ${esc(t.name)}`;
 const posto = (t, ts) => 1 + ts.filter(x => x.pt > t.pt).length;
 let dett = null, scegliAv = null; // riga aperta in classifica, squadra che sta scegliendo l'avatar
-const vAvatar = (t, teams, act) => `<div class="avatar" role="group" aria-label="Scegli l'avatar"><button data-a="foto" data-v="${t.id}" class="scatta" aria-label="Usa una foto">${t.ft && FOTO[t.ft] ? avv(t) : '📷'}<small>Foto</small></button>${AVATAR.map(a => { const p = teams.some(x => x !== t && x.id !== t.id && x.av === a); return `<button data-a="${act}" data-v="${a}" aria-pressed="${!t.ft && t.av === a}" ${p ? 'disabled' : ''}>${a}</button>`; }).join('')}</div>`;
+const vAvatar = (t, teams, act) => `<div class="avatar" role="group" aria-label="Scegli l'avatar"><button data-a="scatta" data-v="${t.id}" class="scatta" aria-label="Scatta una foto">📸<small>Scatta</small></button><button data-a="foto" data-v="${t.id}" class="scatta" aria-label="Scegli una foto dalla galleria">${t.ft && FOTO[t.ft] ? avv(t) : '🖼️'}<small>Galleria</small></button>${AVATAR.map(a => { const p = teams.some(x => x !== t && x.id !== t.id && x.av === a); return `<button data-a="${act}" data-v="${a}" aria-pressed="${!t.ft && t.av === a}" ${p ? 'disabled' : ''}>${a}</button>`; }).join('')}</div>`;
 function classifica(teams, mod) {
   const pos = (ruolo === 'host' ? H.pos : C?.s?.pos) || {}, max = Math.max(1, ...teams.map(t => t.pt)), giocato = teams.some(t => t.pt !== 0), mio = ruolo === 'client' && C.pid;
   return `<div class="lista punti">${[...teams].sort((a, b) => b.pt - a.pt).map(t => {
@@ -779,7 +794,7 @@ function comincia() {
   sorteggia(); H.spar = null; H.finale = false; H.fase = 'tabellone'; cambia();
 }
 function avvia() { H.qs = pesca(); if (!H.qs.length) return toast('Non ci sono domande con questi argomenti e questa difficoltà.'); H.i = 0; H.spar = null; H.finale = H.finaleFatta = false; H.jolly = {}; H.dette = H.dette || []; H.teams.forEach(t => t.pt = 0); H.fase = 'gioco'; pronta(); }
-function pronta(annullata = false) { fermaMusica(); ripresa = null; H.bat = null; detto++; H.annullata = annullata; H.dati = []; H.pos = Object.fromEntries(inGara().map(t => [t.id, posto(t, inGara())])); H.stPrima = JSON.stringify([H.st, H.best]); H.risposte = {}; H.sel = null; if (H.finale) H.puntate = {}; H.qf = H.finale ? 'puntate' : 'pronta'; H.out = []; H.sba = []; H.vista = false; H.buzz = null; H.esito = null; if (D().kid && !H.teams.some(puo)) D().kid = false; cambia(); if (ruolo === 'host' && H.fase === 'gioco') preparaMusica(D()); }
+function pronta(annullata = false) { fermaMusica(); ripresa = null; H.bat = null; detto++; H.annullata = annullata; H.dati = []; H.pos = Object.fromEntries(inGara().map(t => [t.id, posto(t, inGara())])); H.stPrima = JSON.stringify([H.st, H.best]); H.risposte = {}; H.sel = null; if (H.finale) H.puntate = {}; H.qf = H.finale ? 'puntate' : 'pronta'; H.out = []; H.sba = []; H.vista = false; H.buzz = null; H.esito = null; if (D().kid && !H.teams.some(puo)) D().kid = false; cambia(); if (ruolo === 'host' && H.fase === 'gioco') { preparaMusica(D()); scaricaProssimi(); } }
 function chiudi() { fermaMusica(); clearTimeout(retry); clearTimeout(cr); giro++; cgiro++; fili.forEach(f => f.chiudi()); fili = []; if (peer) { const p = peer; peer = null; p.destroy(); } staccaTutto(); conns.clear(); cc = null; ruolo = null; H = C = null; if (location.search) history.replaceState(null, '', location.pathname); disegna(); }
 let installabile = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installabile = e; if (!ruolo) disegna(); });
@@ -837,6 +852,7 @@ const A = {
   sara(v) { H.sara = +v; disegna(); }, io(v) { H.io = v || null; disegna(); },
   dett(v) { dett = dett === v ? null : v; scegliAv = null; disegna(); },
   apriav(v) { scegliAv = scegliAv === v ? null : v; disegna(); },
+  scatta(v) { fotoPer = v; scattaIn.value = ''; scattaIn.click(); },
   foto(v) { fotoPer = v; fotoIn.value = ''; fotoIn.click(); },
   avatarhost(v) { cambiaAvatar(squadra(scegliAv), v); scegliAv = null; disegna(); },
   avatar2(v) { scegliAv = null; try { cc.send({ k: 'avatar', v }); } catch {} },
