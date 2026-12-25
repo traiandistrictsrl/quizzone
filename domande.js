@@ -3595,8 +3595,416 @@ Che cosa indica un profilo "privato"?|Solo chi è accettato vede i post|Il profi
 Chi canta "Never Gonna Give You Up", la canzone del Rickroll?|Rick Astley|George Michael|Phil Collins|Boy George
 Di quale Paese è Psy, il cantante di Gangnam Style?|Corea del Sud|Giappone|Cina|Thailandia
 Di quale razza era il cane del meme Doge?|Shiba Inu|Akita|Husky|Chow chow
-Che cos'era il celebre meme "The Dress"?|La foto di un vestito dai colori discussi|Un balletto|Una ricetta|Un videogioco`}}
+Che cos'era il celebre meme "The Dress"?|La foto di un vestito dai colori discussi|Un balletto|Una ricetta|Un videogioco`}},
+
+{cat:"Anime e cartoni animati",ico:"🐉",temi:{
+"Anime: chi c'è?":`
+In quale anime compare Vegeta?|Dragon Ball|Doraemon|Holly e Benji|Detective Conan
+In quale anime compare Bulma?|Dragon Ball|Haikyu!!|Sailor Moon|Lady Oscar
+In quale anime compare Crilin?|Dragon Ball|Fullmetal Alchemist|City Hunter|Tokyo Ghoul
+In quale anime compare Freezer?|Dragon Ball|Lady Oscar|One-Punch Man|Haikyu!!
+In quale anime compare Sasuke Uchiha?|Naruto|Haikyu!!|Heidi|Fairy Tail
+In quale anime compare Kakashi Hatake?|Naruto|Ken il guerriero|Jujutsu Kaisen|Ghost in the Shell
+In quale anime compare Sakura Haruno?|Naruto|Hunter x Hunter|Digimon|Occhi di gatto
+In quale anime compare Itachi Uchiha?|Naruto|City Hunter|Death Note|Holly e Benji
+In quale anime compare Monkey D. Luffy?|One Piece|Holly e Benji|Yu-Gi-Oh!|I Cavalieri dello zodiaco
+In quale anime compare Roronoa Zoro?|One Piece|Chainsaw Man|Holly e Benji|I Cavalieri dello zodiaco
+In quale anime compare Nami, la navigatrice?|One Piece|Occhi di gatto|Digimon|Heidi
+In quale anime compare Nico Robin?|One Piece|Doraemon|Code Geass|Detective Conan
+In quale anime compare Light Yagami?|Death Note|Haikyu!!|Yu-Gi-Oh!|Berserk
+In quale anime compare Ryuk, il dio della morte?|Death Note|Fullmetal Alchemist|Lamù|Berserk
+In quale anime compare Eren Jaeger?|L'attacco dei giganti|Hunter x Hunter|Doraemon|Detective Conan
+In quale anime compare Mikasa Ackerman?|L'attacco dei giganti|Candy Candy|One-Punch Man|Demon Slayer
+In quale anime compare Levi Ackerman?|L'attacco dei giganti|Occhi di gatto|City Hunter|One-Punch Man
+In quale anime compare Edward Elric?|Fullmetal Alchemist|Berserk|My Hero Academia|Naruto
+In quale anime compare Roy Mustang?|Fullmetal Alchemist|Code Geass|Demon Slayer|Lupin III
+In quale anime compare Tanjiro Kamado?|Demon Slayer|Naruto|Lamù|Code Geass
+In quale anime compare Nezuko?|Demon Slayer|Inuyasha|Tokyo Ghoul|Heidi
+In quale anime compare Zenitsu Agatsuma?|Demon Slayer|Le bizzarre avventure di JoJo|Berserk|Goldrake
+In quale anime compare Izuku Midoriya?|My Hero Academia|Pokémon|Lamù|Candy Candy
+In quale anime compare All Might?|My Hero Academia|Demon Slayer|Occhi di gatto|Cowboy Bebop
+In quale anime compare Satoru Gojo?|Jujutsu Kaisen|Cowboy Bebop|Detective Conan|Ghost in the Shell
+In quale anime compare Yuji Itadori?|Jujutsu Kaisen|Chainsaw Man|Doraemon|Neon Genesis Evangelion
+In quale anime compare Ichigo Kurosaki?|Bleach|Fullmetal Alchemist|Ken il guerriero|Candy Candy
+In quale anime compare Rukia Kuchiki?|Bleach|Doraemon|Death Note|Jeeg robot d'acciaio
+In quale anime compare Gon Freecss?|Hunter x Hunter|Kiss me Licia|Cowboy Bebop|Lamù
+In quale anime compare Killua Zoldyck?|Hunter x Hunter|My Hero Academia|Heidi|Chainsaw Man
+In quale anime compare Hisoka?|Hunter x Hunter|Jujutsu Kaisen|Demon Slayer|Pokémon
+In quale anime compare Shinji Ikari?|Neon Genesis Evangelion|Bleach|Chainsaw Man|Dragon Ball
+In quale anime compare Asuka Langley?|Neon Genesis Evangelion|Inuyasha|Berserk|One Piece
+In quale anime compare Spike Spiegel?|Cowboy Bebop|Bleach|Ken il guerriero|Detective Conan
+In quale anime compare Shoyo Hinata?|Haikyu!!|Lamù|Ranma ½|One Piece
+In quale anime compare Anya Forger?|Spy x Family|City Hunter|Pokémon|L'attacco dei giganti
+In quale anime compare Loid Forger?|Spy x Family|Dragon Ball|City Hunter|Yu-Gi-Oh!
+In quale anime compare Hanamichi Sakuragi?|Slam Dunk|Digimon|Heidi|Sailor Moon
+In quale anime compare Ryo Saeba?|City Hunter|One Piece|Death Note|Kiss me Licia
+In quale anime compare Kenshiro?|Ken il guerriero|Slam Dunk|I Cavalieri dello zodiaco|City Hunter
+In quale anime compare Raoul?|Ken il guerriero|Hunter x Hunter|Candy Candy|Chainsaw Man
+In quale anime compare Pegasus?|I Cavalieri dello zodiaco|Le bizzarre avventure di JoJo|Jeeg robot d'acciaio|Doraemon
+In quale anime compare Sirio il Dragone?|I Cavalieri dello zodiaco|Chainsaw Man|Cowboy Bebop|Heidi
+In quale anime compare Bunny, che si trasforma in guerriera?|Sailor Moon|Heidi|Hunter x Hunter|Lady Oscar
+In quale anime compare Milord?|Sailor Moon|Tokyo Ghoul|L'attacco dei giganti|Cowboy Bebop
+In quale anime compare Shinichi Kudo?|Detective Conan|Doraemon|Inuyasha|My Hero Academia
+In quale anime compare Jigen e Goemon?|Lupin III|Digimon|Inuyasha|Cowboy Bebop
+In quale anime compare l'ispettore Zenigata?|Lupin III|Spy x Family|One-Punch Man|Hunter x Hunter
+In quale anime compare Fujiko?|Lupin III|Holly e Benji|Death Note|Goldrake
+In quale anime compare Mark Lenders?|Holly e Benji|Neon Genesis Evangelion|Heidi|Hunter x Hunter
+In quale anime compare Julian Ross?|Holly e Benji|Lupin III|Slam Dunk|Sailor Moon
+In quale anime compare Kagome?|Inuyasha|Candy Candy|Goldrake|Spy x Family
+In quale anime compare Akane Tendo?|Ranma ½|One-Punch Man|Digimon|Spy x Family
+In quale anime compare Ataru Moroboshi?|Lamù|One-Punch Man|Jujutsu Kaisen|Pokémon
+In quale anime compare Saitama?|One-Punch Man|Holly e Benji|Hunter x Hunter|Ken il guerriero
+In quale anime compare Ken Kaneki?|Tokyo Ghoul|Spy x Family|Le bizzarre avventure di JoJo|Naruto
+In quale anime compare Lelouch?|Code Geass|Fairy Tail|Le bizzarre avventure di JoJo|Tokyo Ghoul
+In quale anime compare Terence?|Candy Candy|Bleach|Sailor Moon|One-Punch Man
+In quale anime compare Seto Kaiba?|Yu-Gi-Oh!|Lamù|Fairy Tail|Demon Slayer
+In quale anime compare Actarus?|Goldrake|Ken il guerriero|Berserk|L'attacco dei giganti
+In quale anime compare Hiroshi Shiba?|Jeeg robot d'acciaio|Neon Genesis Evangelion|Kiss me Licia|Candy Candy
+In quale anime compare Sheila, Kelly e Tati?|Occhi di gatto|Death Note|Bleach|Kiss me Licia
+In quale anime compare Mirko, il cantante dei Bee Hive?|Kiss me Licia|One Piece|Le bizzarre avventure di JoJo|Digimon
+In quale anime compare Denji?|Chainsaw Man|My Hero Academia|Yu-Gi-Oh!|Hunter x Hunter
+In quale anime compare Motoko Kusanagi?|Ghost in the Shell|Sailor Moon|Slam Dunk|Lady Oscar
+In quale anime compare André Grandier?|Lady Oscar|Inuyasha|Code Geass|Ghost in the Shell
+In quale anime compare Guts?|Berserk|Heidi|Neon Genesis Evangelion|Dragon Ball
+In quale anime compare Jotaro Kujo?|Le bizzarre avventure di JoJo|Fullmetal Alchemist|Ken il guerriero|Sailor Moon
+In quale anime compare Natsu Dragneel?|Fairy Tail|Kiss me Licia|Berserk|Fullmetal Alchemist
+*In quale anime compare Nobita?|Doraemon|I Cavalieri dello zodiaco|Tokyo Ghoul|Jujutsu Kaisen
+*In quale anime compare la capretta Fiocco di Neve?|Heidi|Code Geass|Chainsaw Man|Cowboy Bebop
+*In quale anime compare Ash Ketchum?|Pokémon|Fullmetal Alchemist|Code Geass|Detective Conan
+*In quale anime compare Jessie e James del Team Rocket?|Pokémon|L'attacco dei giganti|One Piece|Jeeg robot d'acciaio
+*In quale anime compare Agumon?|Digimon|Inuyasha|Neon Genesis Evangelion|Dragon Ball`,
+"Chi l'ha creato?":`
+Chi è l'autore del manga "Dragon Ball"?|Akira Toriyama|Tsukasa Hojo|Eiichiro Oda|Hirohiko Araki
+Chi è l'autore del manga "Dr. Slump e Arale"?|Akira Toriyama|Tite Kubo|Katsuhiro Otomo|Go Nagai
+Chi è l'autore del manga "One Piece"?|Eiichiro Oda|Yoichi Takahashi|Masami Kurumada|Leiji Matsumoto
+Chi è l'autore del manga "Naruto"?|Masashi Kishimoto|Tatsuki Fujimoto|Leiji Matsumoto|Katsuhiro Otomo
+Chi è l'autore del manga "Sailor Moon"?|Naoko Takeuchi|Yoichi Takahashi|Hiromu Arakawa|Rumiko Takahashi
+Chi è l'autore del manga "Ranma ½"?|Rumiko Takahashi|Fujiko F. Fujio|Gosho Aoyama|Yoshihiro Togashi
+Chi è l'autore del manga "Inuyasha"?|Rumiko Takahashi|Kentaro Miura|Masami Kurumada|Gosho Aoyama
+Chi è l'autore del manga "Lamù"?|Rumiko Takahashi|Kohei Horikoshi|Katsuhiro Otomo|Takehiko Inoue
+Chi è l'autore del manga "L'attacco dei giganti"?|Hajime Isayama|Tatsuki Fujimoto|Gege Akutami|Leiji Matsumoto
+Chi è l'autore del manga "Fullmetal Alchemist"?|Hiromu Arakawa|Gosho Aoyama|Tatsuki Fujimoto|Kentaro Miura
+Chi è l'autore del manga "Demon Slayer"?|Koyoharu Gotouge|Katsuhiro Otomo|Kohei Horikoshi|Leiji Matsumoto
+Chi è l'autore del manga "My Hero Academia"?|Kohei Horikoshi|Yoshihiro Togashi|Tite Kubo|Akira Toriyama
+Chi è l'autore del manga "Bleach"?|Tite Kubo|Akira Toriyama|Hiro Mashima|Fujiko F. Fujio
+Chi è l'autore del manga "Hunter x Hunter"?|Yoshihiro Togashi|Masashi Kishimoto|Yoichi Takahashi|Koyoharu Gotouge
+Chi è l'autore del manga "I Cavalieri dello zodiaco"?|Masami Kurumada|Leiji Matsumoto|Tite Kubo|Yoshihiro Togashi
+Chi è l'autore del manga "Detective Conan"?|Gosho Aoyama|Tite Kubo|Naoko Takeuchi|Rumiko Takahashi
+Chi è l'autore del manga "Astro Boy"?|Osamu Tezuka|Yoshihiro Togashi|Kentaro Miura|Koyoharu Gotouge
+Chi è l'autore del manga "Kimba il leone bianco"?|Osamu Tezuka|Hirohiko Araki|Gosho Aoyama|Riyoko Ikeda
+Chi è l'autore del manga "Mazinga Z"?|Go Nagai|Kazuki Takahashi|Masami Kurumada|Gosho Aoyama
+Chi è l'autore del manga "Devilman"?|Go Nagai|Yoichi Takahashi|Rumiko Takahashi|Naoko Takeuchi
+Chi è l'autore del manga "Capitan Harlock"?|Leiji Matsumoto|Rumiko Takahashi|Hiromu Arakawa|Kentaro Miura
+Chi è l'autore del manga "Galaxy Express 999"?|Leiji Matsumoto|Eiichiro Oda|Tsukasa Hojo|Katsuhiro Otomo
+Chi è l'autore del manga "Holly e Benji"?|Yoichi Takahashi|Eiichiro Oda|Hiromu Arakawa|Gosho Aoyama
+Chi è l'autore del manga "City Hunter"?|Tsukasa Hojo|Koyoharu Gotouge|Eiichiro Oda|Takehiko Inoue
+Chi è l'autore del manga "Occhi di gatto"?|Tsukasa Hojo|Masashi Kishimoto|Masami Kurumada|Kazuki Takahashi
+Chi è l'autore del manga "Lady Oscar"?|Riyoko Ikeda|Hirohiko Araki|Hajime Isayama|Hiromu Arakawa
+Chi è l'autore del manga "Doraemon"?|Fujiko F. Fujio|Go Nagai|Naoko Takeuchi|Kohei Horikoshi
+Chi è l'autore del manga "Akira"?|Katsuhiro Otomo|Hirohiko Araki|Tatsuki Fujimoto|Akira Toriyama
+Chi è l'autore del manga "Berserk"?|Kentaro Miura|Kazuki Takahashi|Koyoharu Gotouge|Katsuhiro Otomo
+Chi è l'autore del manga "Slam Dunk"?|Takehiko Inoue|Leiji Matsumoto|Tatsuki Fujimoto|Kazuki Takahashi
+Chi è l'autore del manga "Le bizzarre avventure di JoJo"?|Hirohiko Araki|Tatsuya Endo|Riyoko Ikeda|Tsukasa Hojo
+Chi è l'autore del manga "Jujutsu Kaisen"?|Gege Akutami|Hiromu Arakawa|Gosho Aoyama|Tatsuya Endo
+Chi è l'autore del manga "Chainsaw Man"?|Tatsuki Fujimoto|Kohei Horikoshi|Yoshihiro Togashi|Hiro Mashima
+Chi è l'autore del manga "Spy x Family"?|Tatsuya Endo|Masami Kurumada|Hajime Isayama|Kohei Horikoshi
+Chi è l'autore del manga "Yu-Gi-Oh!"?|Kazuki Takahashi|Eiichiro Oda|Koyoharu Gotouge|Katsuhiro Otomo
+Chi è l'autore del manga "Fairy Tail"?|Hiro Mashima|Rumiko Takahashi|Hajime Isayama|Gosho Aoyama`,
+"Cartoni: chi c'è?":`
+In quale serie animata compare Bart?|I Simpson|Bluey|American Dad!|I Griffin
+In quale serie animata compare il signor Burns?|I Simpson|SpongeBob|L'orso Yoghi|American Dad!
+In quale serie animata compare Ned Flanders?|I Simpson|Futurama|Bluey|South Park
+In quale serie animata compare Peter?|I Griffin|Paw Patrol|Miraculous|Futurama
+In quale serie animata compare Stewie?|I Griffin|I Puffi|Peppa Pig|Bluey
+In quale serie animata compare Brian, il cane parlante?|I Griffin|Phineas e Ferb|South Park|Braccio di Ferro
+In quale serie animata compare Eric Cartman?|South Park|Lupo Alberto|Miraculous|L'orso Yoghi
+In quale serie animata compare Kenny McCormick?|South Park|I Puffi|Braccio di Ferro|I Simpson
+In quale serie animata compare Bender?|Futurama|American Dad!|Scooby-Doo|Paw Patrol
+In quale serie animata compare Philip J. Fry?|Futurama|SpongeBob|He-Man|I Puffi
+In quale serie animata compare Fred e Wilma?|Gli antenati (I Flintstones)|I Simpson|American Dad!|Avatar - La leggenda di Aang
+In quale serie animata compare Barney Rubble?|Gli antenati (I Flintstones)|Transformers|I Rugrats|Scooby-Doo
+In quale serie animata compare Velma?|Scooby-Doo|Braccio di Ferro|Avatar - La leggenda di Aang|La Pimpa
+In quale serie animata compare Tecna e Musa?|Winx Club|Bluey|Futurama|He-Man
+In quale serie animata compare il maestro Splinter?|Tartarughe Ninja|PJ Masks - Super pigiamini|Braccio di Ferro|I Simpson
+In quale serie animata compare Shredder?|Tartarughe Ninja|Braccio di Ferro|La Pimpa|I Puffi
+In quale serie animata compare Skeletor?|He-Man|PJ Masks - Super pigiamini|Scooby-Doo|I Simpson
+In quale serie animata compare Optimus Prime?|Transformers|South Park|I Barbapapà|Scooby-Doo
+In quale serie animata compare il dottor Doofenshmirtz?|Phineas e Ferb|Winx Club|Tartarughe Ninja|Futurama
+In quale serie animata compare Candace?|Phineas e Ferb|I Simpson|Adventure Time|Bluey
+In quale serie animata compare Finn e Jake?|Adventure Time|Gli antenati (I Flintstones)|Avatar - La leggenda di Aang|Futurama
+In quale serie animata compare Marceline?|Adventure Time|Avatar - La leggenda di Aang|Paw Patrol|I Barbapapà
+In quale serie animata compare Mojo Jojo?|Le Superchicche|Il laboratorio di Dexter|Paw Patrol|Bluey
+In quale serie animata compare Dee Dee?|Il laboratorio di Dexter|Adventure Time|I Puffi|Phineas e Ferb
+In quale serie animata compare Olivia?|Braccio di Ferro|Avatar - La leggenda di Aang|Il laboratorio di Dexter|South Park
+In quale serie animata compare la gallina Marta?|Lupo Alberto|I Griffin|I Rugrats|Transformers
+In quale serie animata compare Aang?|Avatar - La leggenda di Aang|Phineas e Ferb|L'orso Yoghi|SpongeBob
+In quale serie animata compare il principe Zuko?|Avatar - La leggenda di Aang|I Rugrats|Braccio di Ferro|Adventure Time
+In quale serie animata compare Roger l'alieno?|American Dad!|Lupo Alberto|Miraculous|Tartarughe Ninja
+In quale serie animata compare Stan Smith?|American Dad!|South Park|Futurama|Gli antenati (I Flintstones)
+In quale serie animata compare Bubu?|L'orso Yoghi|He-Man|Le Superchicche|Phineas e Ferb
+In quale serie animata compare Jet McQuack?|DuckTales|Adventure Time|SpongeBob|L'orso Yoghi
+In quale serie animata compare Tommy Pickles?|I Rugrats|I Puffi|Gli antenati (I Flintstones)|American Dad!
+*In quale serie animata compare Patrick Stella?|SpongeBob|Winx Club|Braccio di Ferro|I Simpson
+*In quale serie animata compare Squiddi?|SpongeBob|Scooby-Doo|Peppa Pig|Adventure Time
+*In quale serie animata compare Mr. Krab?|SpongeBob|Bluey|Transformers|Adventure Time
+*In quale serie animata compare Shaggy?|Scooby-Doo|Avatar - La leggenda di Aang|Braccio di Ferro|I Simpson
+*In quale serie animata compare Gargamella?|I Puffi|Bluey|Miraculous|Lupo Alberto
+*In quale serie animata compare Birba il gatto?|I Puffi|Gli antenati (I Flintstones)|Adventure Time|Peppa Pig
+*In quale serie animata compare Pedro Pony?|Peppa Pig|I Simpson|Scooby-Doo|Phineas e Ferb
+*In quale serie animata compare Papà Pig?|Peppa Pig|L'orso Yoghi|DuckTales|SpongeBob
+*In quale serie animata compare Bingo, la sorellina?|Bluey|Futurama|Le Superchicche|He-Man
+*In quale serie animata compare Chase?|Paw Patrol|L'orso Yoghi|Lupo Alberto|Adventure Time
+*In quale serie animata compare Marshall?|Paw Patrol|I Rugrats|I Simpson|Bluey
+*In quale serie animata compare Ryder?|Paw Patrol|Avatar - La leggenda di Aang|I Griffin|Phineas e Ferb
+*In quale serie animata compare Bloom?|Winx Club|I Puffi|DuckTales|Miraculous
+*In quale serie animata compare Lolly, Dolly e Molly?|Le Superchicche|Adventure Time|American Dad!|Paw Patrol
+*In quale serie animata compare Marinette?|Miraculous|L'orso Yoghi|He-Man|Winx Club
+*In quale serie animata compare Chat Noir?|Miraculous|Lupo Alberto|Bluey|Peppa Pig
+*In quale serie animata compare Gattoboy?|PJ Masks - Super pigiamini|I Simpson|Winx Club|I Barbapapà
+*In quale serie animata compare Armando?|La Pimpa|Avatar - La leggenda di Aang|Peppa Pig|PJ Masks - Super pigiamini
+*In quale serie animata compare Barbabella?|I Barbapapà|Winx Club|Le Superchicche|Avatar - La leggenda di Aang`,
+"Film d'animazione: chi c'è?":`
+In quale film d'animazione compare Semola?|La spada nella roccia|Cattivissimo me|Monsters & Co.|Luca
+In quale film d'animazione compare il gufo Anacleto?|La spada nella roccia|Mulan|A Bug's Life|WALL•E
+In quale film d'animazione compare Maga Magò?|La spada nella roccia|L'era glaciale|Gli Aristogatti|Up
+In quale film d'animazione compare Gas Gas?|Cenerentola|La bella addormentata nel bosco|Peter Pan|Cattivissimo me
+In quale film d'animazione compare Anastasia e Genoveffa?|Cenerentola|Ralph Spaccatutto|Zootropolis|Il castello errante di Howl
+In quale film d'animazione compare Malefica?|La bella addormentata nel bosco|Madagascar|Gli Incredibili|Inside Out
+In quale film d'animazione compare Romeo, er mejo der Colosseo?|Gli Aristogatti|Mulan|Lilo & Stitch|Il gobbo di Notre Dame
+In quale film d'animazione compare Sir Biss?|Robin Hood|Kiki - Consegne a domicilio|Principessa Mononoke|La città incantata
+In quale film d'animazione compare Meeko il procione?|Pocahontas|Gli Aristogatti|Encanto|Big Hero 6
+In quale film d'animazione compare Judy Hopps?|Zootropolis|Cenerentola|Gli Incredibili|Robin Hood
+In quale film d'animazione compare Nick Wilde?|Zootropolis|Biancaneve e i sette nani|L'era glaciale|Kiki - Consegne a domicilio
+In quale film d'animazione compare Vanellope?|Ralph Spaccatutto|Robin Hood|Biancaneve e i sette nani|Big Hero 6
+In quale film d'animazione compare Tiana?|La principessa e il ranocchio|Soul|L'era glaciale|Big Hero 6
+In quale film d'animazione compare Joe Gardner?|Soul|Ratatouille|Il castello errante di Howl|La città incantata
+In quale film d'animazione compare Alberto Scorfano?|Luca|Gli Incredibili|Il re leone|Big Hero 6
+In quale film d'animazione compare Flik la formica?|A Bug's Life|Il mio vicino Totoro|Zootropolis|Cars
+In quale film d'animazione compare Merida?|Ribelle - The Brave|Kiki - Consegne a domicilio|Dumbo|WALL•E
+In quale film d'animazione compare Quasimodo?|Il gobbo di Notre Dame|Luca|Monsters & Co.|La bella addormentata nel bosco
+In quale film d'animazione compare Esmeralda?|Il gobbo di Notre Dame|Inside Out|Ribelle - The Brave|Zootropolis
+In quale film d'animazione compare il topo Timoteo?|Dumbo|Gli Incredibili|La bella addormentata nel bosco|Robin Hood
+In quale film d'animazione compare Spugna?|Peter Pan|Dragon Trainer|Lilo & Stitch|Il re leone
+In quale film d'animazione compare lo Stregatto?|Alice nel Paese delle Meraviglie|L'era glaciale|Gli Incredibili|Kung Fu Panda
+In quale film d'animazione compare Megara?|Hercules|Mulan|Ratatouille|Coco
+In quale film d'animazione compare Filottete?|Hercules|Ribelle - The Brave|WALL•E|La principessa e il ranocchio
+In quale film d'animazione compare Li Shang?|Mulan|Soul|Zootropolis|A Bug's Life
+In quale film d'animazione compare Ernesto de la Cruz?|Coco|Kiki - Consegne a domicilio|Il re leone|Monsters & Co.
+In quale film d'animazione compare Mirabel?|Encanto|Kiki - Consegne a domicilio|Peter Pan|Cars
+In quale film d'animazione compare Maui?|Oceania|Principessa Mononoke|La spada nella roccia|Mulan
+In quale film d'animazione compare Russell il boy scout?|Up|Pocahontas|Oceania|Cars
+In quale film d'animazione compare Linguini?|Ratatouille|Principessa Mononoke|La spada nella roccia|Oceania
+In quale film d'animazione compare Edna Mode?|Gli Incredibili|L'era glaciale|Il gobbo di Notre Dame|La principessa e il ranocchio
+In quale film d'animazione compare Bing Bong?|Inside Out|Ribelle - The Brave|Up|L'era glaciale
+In quale film d'animazione compare Re Julien?|Madagascar|La bella addormentata nel bosco|Il castello errante di Howl|Zootropolis
+In quale film d'animazione compare il maestro Shifu?|Kung Fu Panda|Kiki - Consegne a domicilio|Lilo & Stitch|Ribelle - The Brave
+In quale film d'animazione compare Kiki e il gatto nero Jiji?|Kiki - Consegne a domicilio|Shrek|Ralph Spaccatutto|La bella addormentata nel bosco
+In quale film d'animazione compare San, allevata dai lupi?|Principessa Mononoke|Il castello errante di Howl|Ralph Spaccatutto|Il mio vicino Totoro
+In quale film d'animazione compare Haku e Chihiro?|La città incantata|La spada nella roccia|Il mio vicino Totoro|Kung Fu Panda
+In quale film d'animazione compare Mei e Satsuki?|Il mio vicino Totoro|Il re leone|Big Hero 6|Gli Aristogatti
+In quale film d'animazione compare Sophie, trasformata in un'anziana?|Il castello errante di Howl|Ratatouille|Shrek|Soul
+In quale film d'animazione compare Jack Skeletron?|Nightmare Before Christmas|La principessa e il ranocchio|Alice nel Paese delle Meraviglie|Il gobbo di Notre Dame
+*In quale film d'animazione compare Brontolo?|Biancaneve e i sette nani|La principessa e il ranocchio|Il re leone|La città incantata
+*In quale film d'animazione compare Cucciolo, il nano senza barba?|Biancaneve e i sette nani|WALL•E|Kiki - Consegne a domicilio|Soul
+*In quale film d'animazione compare Stitch?|Lilo & Stitch|Ribelle - The Brave|Soul|Il castello errante di Howl
+*In quale film d'animazione compare Baymax?|Big Hero 6|Inside Out|Dumbo|Cars
+*In quale film d'animazione compare Eve?|WALL•E|Kiki - Consegne a domicilio|Alice nel Paese delle Meraviglie|Il re leone
+*In quale film d'animazione compare Capitan Uncino?|Peter Pan|Soul|Alice nel Paese delle Meraviglie|Il gobbo di Notre Dame
+*In quale film d'animazione compare il Bianconiglio?|Alice nel Paese delle Meraviglie|Cenerentola|Ralph Spaccatutto|L'era glaciale
+*In quale film d'animazione compare Mike Wazowski?|Monsters & Co.|La bella addormentata nel bosco|Hercules|Biancaneve e i sette nani
+*In quale film d'animazione compare Boo?|Monsters & Co.|Oceania|Dumbo|Pocahontas
+*In quale film d'animazione compare Cricchetto?|Cars|Biancaneve e i sette nani|Peter Pan|Monsters & Co.
+*In quale film d'animazione compare Fiona?|Shrek|A Bug's Life|Principessa Mononoke|Hercules
+*In quale film d'animazione compare Lord Farquaad?|Shrek|Coco|Up|Dragon Trainer
+*In quale film d'animazione compare Sid il bradipo?|L'era glaciale|Coco|Kiki - Consegne a domicilio|Up
+*In quale film d'animazione compare Scrat con la sua ghianda?|L'era glaciale|Dragon Trainer|La bella addormentata nel bosco|Dumbo
+*In quale film d'animazione compare Gru?|Cattivissimo me|WALL•E|Robin Hood|Ralph Spaccatutto
+*In quale film d'animazione compare Hiccup?|Dragon Trainer|WALL•E|Cenerentola|Madagascar
+*In quale film d'animazione compare Pumbaa?|Il re leone|Coco|Encanto|La città incantata`,
+"Che animale è?":`
+Che animale è Wile E.?|Coyote|Pecora|Scoiattolo|Coniglio
+Che animale è Ih-Oh, l'amico di Winnie?|Asino|Bucero|Suricato|Cane
+Che animale è Shere Khan?|Tigre|Granchio|Ippopotamo|Talpa
+Che animale è Bagheera?|Pantera|Serpente|Canarino|Stella marina
+Che animale è Kaa del Libro della giungla?|Serpente|Topo|Gatto|Cane
+Che animale è Timon?|Suricato|Orso|Tigre dai denti a sciabola|Tartaruga
+Che animale è Pumbaa?|Facocero|Gatto|Suricato|Canarino
+Che animale è Zazu?|Bucero|Asino|Zebra|Bradipo
+Che animale è Perry di "Phineas e Ferb"?|Ornitorinco|Giraffa|Pantera|Tigre
+Che animale è il maestro Splinter?|Topo|Gatto|Coyote|Pinguino
+Che animale è Dory?|Pesce chirurgo|Giraffa|Pulcino|Maialino
+Che animale è Sid dell'"Era glaciale"?|Bradipo|Pecora|Pantera|Talpa
+Che animale è Diego dell'"Era glaciale"?|Tigre dai denti a sciabola|Leone|Ornitorinco|Canarino
+Che animale è Judy Hopps?|Coniglio|Tartaruga|Pesce pagliaccio|Bucero
+Che animale è Nick Wilde?|Volpe|Coyote|Pesce chirurgo|Renna
+Che animale è Robin Hood nel film Disney?|Volpe|Coniglio|Ornitorinco|Talpa
+Che animale è Little John nel film Disney?|Orso|Suricato|Giraffa|Ippopotamo
+Che animale è Enrico, l'amico di Lupo Alberto?|Talpa|Maialino|Suricato|Facocero
+Che animale è Sandy di "SpongeBob"?|Scoiattolo|Cane|Giraffa|Pecora
+Che animale è Tony Tony Chopper di "One Piece"?|Renna|Zebra|Topo|Facocero
+*Che animale è Bugs Bunny?|Coniglio|Bucero|Talpa|Pinguino
+*Che animale è Titti?|Canarino|Orso|Scoiattolo|Bucero
+*Che animale è Silvestro?|Gatto|Tartaruga|Suricato|Bradipo
+*Che animale è Pippo della Disney?|Cane|Pinguino|Coniglio|Maialino
+*Che animale è Topolino?|Topo|Tartaruga|Suricato|Stella marina
+*Che animale è Speedy Gonzales?|Topo|Tigre|Talpa|Granchio
+*Che animale è Winnie the Pooh?|Orso|Asino|Bradipo|Pinguino
+*Che animale è Tigro?|Tigre|Granchio|Canarino|Topo
+*Che animale è Pimpi, l'amico di Winnie?|Maialino|Tigre|Canarino|Renna
+*Che animale è Baloo?|Orso|Zebra|Facocero|Coniglio
+*Che animale è Simba?|Leone|Gatto|Asino|Coyote
+*Che animale è Donatello delle Ninja?|Tartaruga|Renna|Coniglio|Stella marina
+*Che animale è Nemo?|Pesce pagliaccio|Ippopotamo|Asino|Zebra
+*Che animale è Remy di "Ratatouille"?|Topo|Leone|Coyote|Tigre dai denti a sciabola
+*Che animale è Melman di "Madagascar"?|Giraffa|Maialino|Pecora|Pantera
+*Che animale è Marty di "Madagascar"?|Zebra|Coniglio|Cane|Talpa
+*Che animale è Gloria di "Madagascar"?|Ippopotamo|Coyote|Tartaruga|Pesce chirurgo
+*Che animale è Bluey?|Cane|Granchio|Stella marina|Topo
+*Che animale è Garfield?|Gatto|Pecora|Volpe|Tigre dai denti a sciabola
+*Che animale è Snoopy?|Cane|Tigre|Ippopotamo|Granchio
+*Che animale è Calimero?|Pulcino|Stella marina|Facocero|Talpa
+*Che animale è Pingu?|Pinguino|Pantera|Tartaruga|Pulcino
+*Che animale è Patrick di "SpongeBob"?|Stella marina|Pinguino|Zebra|Pesce pagliaccio
+*Che animale è Mr. Krab?|Granchio|Gatto|Pecora|Suricato
+*Che animale è Shaun?|Pecora|Gatto|Pesce chirurgo|Pesce pagliaccio
+*Che animale è Doraemon?|Gatto|Asino|Facocero|Ornitorinco`,
+"Quale studio?":`
+Quale studio di animazione ha realizzato "Shrek"?|DreamWorks|Studio Ghibli|Sony Pictures Animation|Illumination
+Quale studio di animazione ha realizzato "Madagascar"?|DreamWorks|Studio Ghibli|Sony Pictures Animation|Walt Disney Animation Studios
+Quale studio di animazione ha realizzato "Kung Fu Panda"?|DreamWorks|Studio Ghibli|Laika|Blue Sky Studios
+Quale studio di animazione ha realizzato "Dragon Trainer"?|DreamWorks|Pixar|Aardman|Walt Disney Animation Studios
+Quale studio di animazione ha realizzato "Alla ricerca di Nemo"?|Pixar|DreamWorks|Laika|Aardman
+Quale studio di animazione ha realizzato "Up"?|Pixar|DreamWorks|Sony Pictures Animation|Illumination
+Quale studio di animazione ha realizzato "Cars"?|Pixar|Walt Disney Animation Studios|Sony Pictures Animation|Blue Sky Studios
+Quale studio di animazione ha realizzato "Coco"?|Pixar|Studio Ghibli|Walt Disney Animation Studios|Blue Sky Studios
+Quale studio di animazione ha realizzato "Cattivissimo me"?|Illumination|Laika|Walt Disney Animation Studios|DreamWorks
+Quale studio di animazione ha realizzato "Sing"?|Illumination|Pixar|Studio Ghibli|DreamWorks
+Quale studio di animazione ha realizzato "Minions"?|Illumination|Laika|Sony Pictures Animation|Studio Ghibli
+Quale studio di animazione ha realizzato "L'era glaciale"?|Blue Sky Studios|Laika|Walt Disney Animation Studios|Studio Ghibli
+Quale studio di animazione ha realizzato "Rio"?|Blue Sky Studios|Aardman|Walt Disney Animation Studios|Studio Ghibli
+Quale studio di animazione ha realizzato "Il mio vicino Totoro"?|Studio Ghibli|DreamWorks|Illumination|Aardman
+Quale studio di animazione ha realizzato "Il castello errante di Howl"?|Studio Ghibli|Aardman|DreamWorks|Illumination
+Quale studio di animazione ha realizzato "Principessa Mononoke"?|Studio Ghibli|Walt Disney Animation Studios|Illumination|DreamWorks
+Quale studio di animazione ha realizzato "Ponyo sulla scogliera"?|Studio Ghibli|Illumination|Sony Pictures Animation|Blue Sky Studios
+Quale studio di animazione ha realizzato "Frozen"?|Walt Disney Animation Studios|Illumination|DreamWorks|Laika
+Quale studio di animazione ha realizzato "Encanto"?|Walt Disney Animation Studios|DreamWorks|Aardman|Laika
+Quale studio di animazione ha realizzato "Zootropolis"?|Walt Disney Animation Studios|Aardman|Studio Ghibli|Sony Pictures Animation
+Quale studio di animazione ha realizzato "Shaun, vita da pecora"?|Aardman|Blue Sky Studios|Pixar|DreamWorks
+Quale studio di animazione ha realizzato "Hotel Transylvania"?|Sony Pictures Animation|Laika|Pixar|Walt Disney Animation Studios
+Quale studio di animazione ha realizzato "Piovono polpette"?|Sony Pictures Animation|Pixar|Blue Sky Studios|DreamWorks
+Quale studio di animazione ha realizzato "Coraline e la porta magica"?|Laika|Blue Sky Studios|DreamWorks|Studio Ghibli
+Quale studio di animazione ha realizzato "Kubo e la spada magica"?|Laika|Walt Disney Animation Studios|Blue Sky Studios|DreamWorks`,
+"Da dove viene?":`
+In quale Paese è nato questo cartone o personaggio: Masha e Orso?|Russia|Svizzera|Finlandia|Italia
+In quale Paese è nato questo cartone o personaggio: Peppa Pig?|Regno Unito|Giappone|Canada|Italia
+In quale Paese è nato questo cartone o personaggio: Winx Club?|Italia|Russia|Finlandia|Canada
+In quale Paese è nato questo cartone o personaggio: Miraculous?|Francia|Canada|Stati Uniti|Svizzera
+In quale Paese è nato questo cartone o personaggio: I Barbapapà?|Francia|Russia|Svizzera|Finlandia
+In quale Paese è nato questo cartone o personaggio: Bluey?|Australia|Belgio|Regno Unito|Svizzera
+In quale Paese è nato questo cartone o personaggio: I Puffi?|Belgio|Russia|Australia|Finlandia
+In quale Paese è nato questo cartone o personaggio: Pingu?|Svizzera|Stati Uniti|Belgio|Italia
+In quale Paese è nato questo cartone o personaggio: Paw Patrol?|Canada|Belgio|Francia|Finlandia
+In quale Paese è nato questo cartone o personaggio: La Pimpa?|Italia|Stati Uniti|Finlandia|Giappone
+In quale Paese è nato questo cartone o personaggio: SpongeBob?|Stati Uniti|Giappone|Regno Unito|Russia
+In quale Paese è nato questo cartone o personaggio: Asterix?|Francia|Finlandia|Canada|Svizzera
+In quale Paese è nato questo cartone o personaggio: Tintin?|Belgio|Russia|Finlandia|Giappone
+In quale Paese è nato questo cartone o personaggio: Shaun, vita da pecora?|Regno Unito|Francia|Svizzera|Finlandia
+In quale Paese è nato questo cartone o personaggio: Lupo Alberto?|Italia|Belgio|Russia|Finlandia
+In quale Paese è nato questo cartone o personaggio: i Mumin?|Finlandia|Francia|Svizzera|Regno Unito
+In quale Paese è nato questo cartone o personaggio: Calimero?|Italia|Canada|Australia|Regno Unito
+In quale Paese è nato questo cartone o personaggio: Totally Spies!?|Francia|Australia|Regno Unito|Svizzera
+*In quale Paese è nato questo cartone o personaggio: i Pokémon?|Giappone|Russia|Stati Uniti|Regno Unito
+*In quale Paese è nato questo cartone o personaggio: Doraemon?|Giappone|Stati Uniti|Svizzera|Canada`,
+"Anime: lo sai?":`
+Quante sfere del drago bisogna radunare?|Sette|Cinque|Nove|Dodici
+Come si chiama il drago dei desideri di "Dragon Ball"?|Shenron|Ryuk|Kurama|Kaido
+Di che colore diventano i capelli di Goku la prima volta che è Super Saiyan?|Biondi|Rossi|Blu|Verdi
+Come si chiama il colpo di energia più famoso di Goku?|Onda energetica|Rasengan|Fulmine di Pegasus|Pugno a razzo
+Che cosa cerca Luffy in "One Piece"?|Il tesoro One Piece|Le sfere del drago|Il quaderno della morte|L'arco di Artemis
+Che cosa indossa sempre Luffy in testa?|Un cappello di paglia|Un elmo|Una bandana rossa|Una corona
+Di che materiale sembra fatto il corpo di Luffy?|Gomma|Acciaio|Legno|Vetro
+Che animale leggendario è sigillato dentro Naruto?|Una volpe a nove code|Un drago|Una tigre bianca|Una fenice
+Che cosa sogna di diventare Naruto?|Hokage|Re dei pirati|Campione di calcio|Maestro di Pokémon
+Come si chiama il villaggio di Naruto?|Villaggio della Foglia|Villaggio della Sabbia|Villaggio del Suono|Villaggio della Nebbia
+Che cosa succede a chi ha il nome scritto nel "Death Note"?|Muore|Vola|Diventa invisibile|Torna bambino
+Quale frutta ama Ryuk in "Death Note"?|Le mele|Le banane|L'uva|Le fragole
+Quale Pokémon accompagna sempre Ash?|Pikachu|Charizard|Squirtle|Bulbasaur
+In quale sport gioca Holly?|Calcio|Pallavolo|Tennis|Baseball
+In quale sport gioca Mila di "Mila e Shiro"?|Pallavolo|Calcio|Nuoto|Basket
+In quale sport giocano i ragazzi di "Slam Dunk"?|Basket|Calcio|Baseball|Rugby
+In che ruolo gioca Benji?|Portiere|Attaccante|Difensore|Arbitro
+Che cosa ha sul petto Kenshiro?|Sette cicatrici|Un drago tatuato|Una stella|Una spada
+In quale periodo storico è ambientato "Lady Oscar"?|Attorno alla Rivoluzione francese|Nell'antica Roma|Nel Medioevo|Nella Seconda guerra mondiale
+Su quali montagne vive Heidi?|Alpi|Ande|Pirenei|Himalaya
+In che città vive Clara, l'amica di Heidi?|Francoforte|Parigi|Vienna|Milano
+Quale robot pilota Actarus?|Goldrake|Mazinga Z|Gundam|Daitarn 3
+Chi è l'ideatore della serie "Mobile Suit Gundam"?|Yoshiyuki Tomino|Hayao Miyazaki|Go Nagai|Isao Takahata
+Quale film di Miyazaki vinse l'Oscar nel 2003?|La città incantata|Il mio vicino Totoro|Porco Rosso|Ponyo sulla scogliera
+Quale altro film di Miyazaki vinse l'Oscar nel 2024?|Il ragazzo e l'airone|Si alza il vento|Ponyo sulla scogliera|Kiki - Consegne a domicilio
+Chi ha diretto "Una tomba per le lucciole"?|Isao Takahata|Hayao Miyazaki|Makoto Shinkai|Satoshi Kon
+Chi ha diretto "Your Name."?|Makoto Shinkai|Hayao Miyazaki|Mamoru Hosoda|Satoshi Kon
+Chi ha diretto "Perfect Blue" e "Paprika"?|Satoshi Kon|Makoto Shinkai|Katsuhiro Otomo|Mamoru Oshii
+Come si chiamano i fumetti giapponesi?|Manga|Manhwa|Comics|Fumetti d'arte
+Come si chiama chi si veste da personaggio?|Cosplayer|Otaku|Mangaka|Sensei
+Come si chiama chi disegna manga?|Mangaka|Cosplayer|Senpai|Samurai
+In che verso si leggono di solito i manga originali?|Da destra a sinistra|Da sinistra a destra|Dal basso in alto|A spirale
+Che cosa diventa Ranma se si bagna con acqua fredda?|Una ragazza|Un gatto|Un panda|Un pesce
+Che cosa diventa il papà di Ranma se si bagna con acqua fredda?|Un panda|Un maialino|Un'anatra|Un gatto
+Di che cosa fu vittima Shinichi per diventare il piccolo Conan?|Di un veleno|Di un fulmine|Di un incantesimo|Di un ragno
+Che cosa gestiscono di giorno le tre sorelle di "Occhi di gatto"?|Un caffè|Una palestra|Un ospedale|Una scuola
+*In quale palla si catturano i Pokémon?|Poké Ball|Palla da calcio|Palla di neve|Palla magica
+*Di che colore è Doraemon?|Blu|Rosso|Verde|Rosa
+*Che cosa piace da matti a Doraemon?|I dorayaki|La pizza|Le carote|Il sushi
+*Da dove tira fuori gli attrezzi Doraemon?|Dalla tasca sulla pancia|Dal cappello|Dallo zaino|Dalle scarpe
+*Con chi vive Heidi sulle montagne?|Con il nonno|Con una zia pirata|Con un mago|Da sola`,
+"Cartoni: lo sai?":`
+Come si chiama la moglie di Homer Simpson?|Marge|Lisa|Selma|Patty
+Dove lavora Homer Simpson?|In una centrale nucleare|In un ufficio postale|In una scuola|In una pizzeria
+Quale strumento suona Lisa Simpson?|Il sassofono|Il violino|La batteria|L'arpa
+Come si chiama la birra dei Simpson?|Duff|Pawtucket|Moe|Buzz
+Chi ha creato "I Simpson"?|Matt Groening|Seth MacFarlane|Trey Parker|Walt Disney
+Chi ha creato "I Griffin"?|Seth MacFarlane|Matt Groening|Mike Judge|Trey Parker
+Chi ha creato i Puffi?|Peyo|Hergé|Uderzo|Goscinny
+Chi ha creato la Pimpa?|Altan|Silver|Bonvi|Osvaldo Cavandoli
+Chi ha creato Lupo Alberto?|Silver|Altan|Bonvi|Benito Jacovitti
+Chi ha creato "La Linea"?|Osvaldo Cavandoli|Bruno Bozzetto|Altan|Silver
+Chi ha creato il signor Rossi, protagonista di "Il signor Rossi cerca la felicità"?|Bruno Bozzetto|Osvaldo Cavandoli|Silver|Bonvi
+Chi ha creato le Winx?|Iginio Straffi|Altan|Bruno Bozzetto|Enzo D'Alò
+Chi ha diretto "La gabbianella e il gatto"?|Enzo D'Alò|Bruno Bozzetto|Iginio Straffi|Osvaldo Cavandoli
+Che cosa mangia Braccio di Ferro per diventare forte?|Spinaci|Carote|Pasta|Fagioli
+Che cosa dice Bugs Bunny quando arriva?|Che succede, amico?|Yabba dabba doo!|Cowabunga!|Per tutti i fulmini!
+Chi grida "Yabba dabba doo!"?|Fred Flintstone|Homer Simpson|Scooby-Doo|Braccio di Ferro
+Quale marca immaginaria usa Wile E. Coyote per i suoi marchingegni?|ACME|DUFF|GIZMO|ZAP
+Di quale colore è la maschera di Leonardo delle Tartarughe Ninja?|Blu|Rossa|Arancione|Viola
+Di quale colore è la maschera di Raffaello delle Tartarughe Ninja?|Rossa|Blu|Arancione|Viola
+Da quali artisti prendono il nome le Tartarughe Ninja?|Pittori e scultori del Rinascimento|Musicisti jazz|Poeti romantici|Attori del cinema muto
+Come si chiama la città di SpongeBob?|Bikini Bottom|Springfield|Atlantide|Paperopoli
+Che lavoro fa SpongeBob?|Il cuoco|Il pescatore|Il postino|Il maestro
+In quale città vive Paperino?|Paperopoli|Topolinia|Gotham|Springfield
+Chi è lo zio ricchissimo di Paperino?|Paperon de' Paperoni|Gastone|Archimede|Rockerduck
+Come si chiamano i tre nipoti di Paperino?|Qui, Quo, Qua|Cip e Ciop|Tip e Tap|Ely, Emy, Evy
+Come si chiama la fidanzata di Topolino?|Minni|Paperina|Clarabella|Nonna Papera
+In quale cortometraggio del 1928 Topolino debuttò al cinema con il sonoro?|Steamboat Willie|Fantasia|Biancaneve|La danza degli scheletri
+In quale anno uscì "Biancaneve e i sette nani" di Disney?|1937|1928|1950|1961
+In quale film Topolino fa l'apprendista stregone?|Fantasia|Dumbo|Bambi|Pinocchio
+In quale anno uscì "Toy Story", primo lungometraggio tutto al computer?|1995|1985|2001|2005
+Che cosa canta Elsa in "Frozen"?|All'alba sorgerò|Hakuna Matata|In fondo al mar|Il mondo è mio
+Che cosa significa "Hakuna Matata"?|Senza pensieri|Buona notte|Lunga vita al re|Andiamo a caccia
+*Che cosa rosicchia sempre Bugs Bunny?|Una carota|Una mela|Un osso|Un gelato
+*Che cosa insegue sempre Tom?|Il topo Jerry|Una palla|Un canarino|Un cane
+*Che cosa amano mangiare le Tartarughe Ninja?|La pizza|Il gelato|L'insalata|Il pesce
+*Di che forma è SpongeBob?|Quadrata|Rotonda|A stella|A cuore
+*Come si chiama il fratellino di Peppa Pig?|George|Pedro|Freddy|Danny
+*Come si chiama la bambina amica dell'Orso?|Masha|Heidi|Dora|Bloom
+*Che cosa amano fare Peppa e George nelle pozzanghere?|Saltare|Pescare|Dormire|Cucinare
+*Chi vive in una lampada in "Aladdin"?|Il Genio|Il Grillo|Una fata|Un drago
+*Quale frutto avvelena Biancaneve?|La mela|La pera|La ciliegia|La fragola
+*In che cosa si trasforma la zucca di Cenerentola?|In una carrozza|In un castello|In una barca|In un cavallo
+*Di che cosa è fatto Olaf?|Di neve|Di legno|Di gomma|Di cioccolato
+*Quale animale è Bambi?|Un cerbiatto|Un coniglio|Un cavallo|Un lupo
+*Che cosa usa Dumbo per volare?|Le orecchie|Un razzo|Le zampe|Una scopa`}}
 ];
+
 
 /* Difficoltà delle domande per adulti, nell'ordine in cui sono scritte: 1 facile, 2 media, 3 difficile.
    Gli argomenti "per esperti" valgono sempre 3, quelli non elencati 2. */
@@ -3776,5 +4184,14 @@ Object.assign(window.LIVELLI, {
  "In cucina: lo sai?": "111111111122222222233333",
  "Giochi e numeri": "111111122",
  "Come funziona?": "111111111122222",
- "Mondiale 2026": "111223"
+ "Mondiale 2026": "111223",
+ "Anime: chi c'è?": "111111221122121221312222222322322232222121212211112222233121311231332",
+ "Chi l'ha creato?": "121112222333323212122222222333333333",
+ "Cartoni: chi c'è?": "112112121212111121112312111312132",
+ "Film d'animazione: chi c'è?": "1121211131111223112111122211111111232221",
+ "Che animale è?": "11111113113111111112",
+ "Quale studio?": "1111111112212112211222333",
+ "Da dove viene?": "111122132111221322",
+ "Anime: lo sai?": "111111111211111111111132232311122211",
+ "Cartoni: lo sai?": "11111211232121111111111111222111"
 });
