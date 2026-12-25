@@ -3807,14 +3807,14 @@ Che animale è Perry di "Phineas e Ferb"?|Ornitorinco|Pulcino|Tigre dai denti a 
 Che animale è il maestro Splinter?|Topo|Bradipo|Scoiattolo|Granchio
 Che animale è Dory?|Pesce chirurgo|Tartaruga|Asino|Pecora
 Che animale è Sid dell'"Era glaciale"?|Bradipo|Tartaruga|Coniglio|Tigre dai denti a sciabola
-Che animale è Diego dell'"Era glaciale"?|Tigre dai denti a sciabola|Tigre|Orso|Bucero
-Che animale è Judy Hopps?|Coniglio|Renna|Asino|Zebra
-Che animale è Nick Wilde?|Volpe|Orso|Coniglio|Tigre dai denti a sciabola
-Che animale è Robin Hood nel film Disney?|Volpe|Serpente|Pulcino|Canarino
-Che animale è Little John nel film Disney?|Orso|Maialino|Serpente|Talpa
-Che animale è Enrico, l'amico di Lupo Alberto?|Talpa|Volpe|Maialino|Asino
-Che animale è Sandy di "SpongeBob"?|Scoiattolo|Facocero|Volpe|Giraffa
-Che animale è Tony Tony Chopper di "One Piece"?|Renna|Pinguino|Pantera|Pesce pagliaccio
+Che animale è Diego dell'"Era glaciale"?|Tigre dai denti a sciabola|Mammut|Bradipo|Leone
+Che animale è Judy Hopps?|Coniglio|Stella marina|Topo|Cane
+Che animale è Nick Wilde?|Volpe|Renna|Maialino|Giraffa
+Che animale è Robin Hood nel film Disney?|Volpe|Orso|Coniglio|Tigre dai denti a sciabola
+Che animale è Little John nel film Disney?|Orso|Leone|Pulcino|Canarino
+Che animale è Enrico, l'amico di Lupo Alberto?|Talpa|Tartaruga|Scoiattolo|Pantera
+Che animale è Sandy di "SpongeBob"?|Scoiattolo|Zebra|Maialino|Pesce pagliaccio
+Che animale è Tony Tony Chopper di "One Piece"?|Renna|Bucero|Leone|Pesce pagliaccio
 *Che animale è Bugs Bunny?|Coniglio|Gatto|Suricato|Pesce chirurgo
 *Che animale è Titti?|Canarino|Talpa|Stella marina|Giraffa
 *Che animale è Silvestro?|Gatto|Volpe|Pesce pagliaccio|Renna
@@ -3829,65 +3829,65 @@ Che animale è Tony Tony Chopper di "One Piece"?|Renna|Pinguino|Pantera|Pesce pa
 *Che animale è Donatello delle Ninja?|Tartaruga|Giraffa|Canarino|Maialino
 *Che animale è Nemo?|Pesce pagliaccio|Coniglio|Tartaruga|Suricato
 *Che animale è Remy di "Ratatouille"?|Topo|Gatto|Volpe|Pesce pagliaccio
-*Che animale è Melman di "Madagascar"?|Giraffa|Ippopotamo|Ornitorinco|Talpa
-*Che animale è Marty di "Madagascar"?|Zebra|Tigre|Suricato|Bucero
-*Che animale è Gloria di "Madagascar"?|Ippopotamo|Stella marina|Cane|Gatto
-*Che animale è Bluey?|Cane|Pesce chirurgo|Orso|Stella marina
-*Che animale è Garfield?|Gatto|Pesce chirurgo|Giraffa|Canarino
-*Che animale è Snoopy?|Cane|Pesce pagliaccio|Scoiattolo|Serpente
-*Che animale è Calimero?|Pulcino|Talpa|Renna|Gatto
-*Che animale è Pingu?|Pinguino|Pulcino|Pesce chirurgo|Ippopotamo
-*Che animale è Patrick di "SpongeBob"?|Stella marina|Tigre|Maialino|Pantera
-*Che animale è Mr. Krab?|Granchio|Zebra|Maialino|Pesce pagliaccio
-*Che animale è Shaun?|Pecora|Bucero|Leone|Pesce pagliaccio
-*Che animale è Doraemon?|Gatto|Topo|Talpa|Renna`,
+*Che animale è Melman di "Madagascar"?|Giraffa|Tigre|Orso|Bucero
+*Che animale è Marty di "Madagascar"?|Zebra|Ippopotamo|Ornitorinco|Talpa
+*Che animale è Gloria di "Madagascar"?|Ippopotamo|Tigre|Suricato|Bucero
+*Che animale è Bluey?|Cane|Maialino|Serpente|Talpa
+*Che animale è Garfield?|Gatto|Pesce chirurgo|Orso|Stella marina
+*Che animale è Snoopy?|Cane|Pesce chirurgo|Giraffa|Canarino
+*Che animale è Calimero?|Pulcino|Volpe|Maialino|Asino
+*Che animale è Pingu?|Pinguino|Talpa|Renna|Gatto
+*Che animale è Patrick di "SpongeBob"?|Stella marina|Pulcino|Pesce chirurgo|Ippopotamo
+*Che animale è Mr. Krab?|Granchio|Tigre|Maialino|Pantera
+*Che animale è Shaun?|Pecora|Facocero|Volpe|Giraffa
+*Che animale è Doraemon?|Gatto|Stella marina|Serpente|Pesce chirurgo`,
 "Quale studio?":`
-Quale studio di animazione ha realizzato "Shrek"?|DreamWorks|Walt Disney Animation Studios|Laika|Aardman
-Quale studio di animazione ha realizzato "Madagascar"?|DreamWorks|Pixar|Illumination|Aardman
-Quale studio di animazione ha realizzato "Kung Fu Panda"?|DreamWorks|Aardman|Walt Disney Animation Studios|Illumination
-Quale studio di animazione ha realizzato "Dragon Trainer"?|DreamWorks|Illumination|Walt Disney Animation Studios|Pixar
-Quale studio di animazione ha realizzato "Alla ricerca di Nemo"?|Pixar|DreamWorks|Walt Disney Animation Studios|Studio Ghibli
-Quale studio di animazione ha realizzato "Up"?|Pixar|Aardman|Illumination|Studio Ghibli
-Quale studio di animazione ha realizzato "Cars"?|Pixar|Laika|Blue Sky Studios|Studio Ghibli
-Quale studio di animazione ha realizzato "Coco"?|Pixar|Studio Ghibli|Aardman|Sony Pictures Animation
-Quale studio di animazione ha realizzato "Cattivissimo me"?|Illumination|DreamWorks|Aardman|Blue Sky Studios
-Quale studio di animazione ha realizzato "Sing"?|Illumination|Laika|Studio Ghibli|Sony Pictures Animation
-Quale studio di animazione ha realizzato "Minions"?|Illumination|Sony Pictures Animation|Pixar|Studio Ghibli
-Quale studio di animazione ha realizzato "L'era glaciale"?|Blue Sky Studios|Aardman|DreamWorks|Walt Disney Animation Studios
-Quale studio di animazione ha realizzato "Rio"?|Blue Sky Studios|Aardman|Sony Pictures Animation|Studio Ghibli
-Quale studio di animazione ha realizzato "Il mio vicino Totoro"?|Studio Ghibli|Blue Sky Studios|Sony Pictures Animation|Walt Disney Animation Studios
-Quale studio di animazione ha realizzato "Il castello errante di Howl"?|Studio Ghibli|Walt Disney Animation Studios|Pixar|Illumination
-Quale studio di animazione ha realizzato "Principessa Mononoke"?|Studio Ghibli|Aardman|Blue Sky Studios|Sony Pictures Animation
-Quale studio di animazione ha realizzato "Ponyo sulla scogliera"?|Studio Ghibli|Walt Disney Animation Studios|Blue Sky Studios|Illumination
-Quale studio di animazione ha realizzato "Frozen"?|Walt Disney Animation Studios|Aardman|Laika|Sony Pictures Animation
-Quale studio di animazione ha realizzato "Encanto"?|Walt Disney Animation Studios|Blue Sky Studios|Aardman|Sony Pictures Animation
-Quale studio di animazione ha realizzato "Zootropolis"?|Walt Disney Animation Studios|Aardman|DreamWorks|Laika
-Quale studio di animazione ha realizzato "Shaun, vita da pecora"?|Aardman|Walt Disney Animation Studios|Sony Pictures Animation|Blue Sky Studios
-Quale studio di animazione ha realizzato "Hotel Transylvania"?|Sony Pictures Animation|Aardman|Blue Sky Studios|Illumination
-Quale studio di animazione ha realizzato "Piovono polpette"?|Sony Pictures Animation|Walt Disney Animation Studios|DreamWorks|Laika
-Quale studio di animazione ha realizzato "Coraline e la porta magica"?|Laika|Studio Ghibli|Aardman|Illumination
-Quale studio di animazione ha realizzato "Kubo e la spada magica"?|Laika|Walt Disney Animation Studios|Studio Ghibli|Sony Pictures Animation`,
+Quale studio di animazione ha realizzato "Shrek"?|DreamWorks|Blue Sky Studios|Studio Ghibli|Laika
+Quale studio di animazione ha realizzato "Madagascar"?|DreamWorks|Laika|Pixar|Walt Disney Animation Studios
+Quale studio di animazione ha realizzato "Kung Fu Panda"?|DreamWorks|Sony Pictures Animation|Studio Ghibli|Blue Sky Studios
+Quale studio di animazione ha realizzato "Dragon Trainer"?|DreamWorks|Sony Pictures Animation|Studio Ghibli|Blue Sky Studios
+Quale studio di animazione ha realizzato "Alla ricerca di Nemo"?|Pixar|Aardman|Studio Ghibli|Sony Pictures Animation
+Quale studio di animazione ha realizzato "Up"?|Pixar|Sony Pictures Animation|Illumination|Laika
+Quale studio di animazione ha realizzato "Cars"?|Pixar|Blue Sky Studios|Sony Pictures Animation|DreamWorks
+Quale studio di animazione ha realizzato "Coco"?|Pixar|Laika|Sony Pictures Animation|Blue Sky Studios
+Quale studio di animazione ha realizzato "Cattivissimo me"?|Illumination|Sony Pictures Animation|Walt Disney Animation Studios|Laika
+Quale studio di animazione ha realizzato "Sing"?|Illumination|DreamWorks|Pixar|Aardman
+Quale studio di animazione ha realizzato "Minions"?|Illumination|DreamWorks|Laika|Sony Pictures Animation
+Quale studio di animazione ha realizzato "L'era glaciale"?|Blue Sky Studios|Sony Pictures Animation|Walt Disney Animation Studios|DreamWorks
+Quale studio di animazione ha realizzato "Rio"?|Blue Sky Studios|Aardman|Illumination|Sony Pictures Animation
+Quale studio di animazione ha realizzato "Il mio vicino Totoro"?|Studio Ghibli|Pixar|Aardman|Blue Sky Studios
+Quale studio di animazione ha realizzato "Il castello errante di Howl"?|Studio Ghibli|Blue Sky Studios|Pixar|DreamWorks
+Quale studio di animazione ha realizzato "Principessa Mononoke"?|Studio Ghibli|DreamWorks|Blue Sky Studios|Illumination
+Quale studio di animazione ha realizzato "Ponyo sulla scogliera"?|Studio Ghibli|Blue Sky Studios|Aardman|DreamWorks
+Quale studio di animazione ha realizzato "Frozen"?|Walt Disney Animation Studios|Studio Ghibli|Illumination|DreamWorks
+Quale studio di animazione ha realizzato "Encanto"?|Walt Disney Animation Studios|Sony Pictures Animation|DreamWorks|Illumination
+Quale studio di animazione ha realizzato "Zootropolis"?|Walt Disney Animation Studios|Sony Pictures Animation|Studio Ghibli|Pixar
+Quale studio di animazione ha realizzato "Shaun, vita da pecora"?|Aardman|Pixar|Laika|Sony Pictures Animation
+Quale studio di animazione ha realizzato "Hotel Transylvania"?|Sony Pictures Animation|Aardman|Illumination|Blue Sky Studios
+Quale studio di animazione ha realizzato "Piovono polpette"?|Sony Pictures Animation|Studio Ghibli|DreamWorks|Walt Disney Animation Studios
+Quale studio di animazione ha realizzato "Coraline e la porta magica"?|Laika|DreamWorks|Sony Pictures Animation|Illumination
+Quale studio di animazione ha realizzato "Kubo e la spada magica"?|Laika|Aardman|Blue Sky Studios|Studio Ghibli`,
 "Da dove viene?":`
-In quale Paese è nato questo cartone o personaggio: Masha e Orso?|Russia|Finlandia|Canada|Regno Unito
-In quale Paese è nato questo cartone o personaggio: Peppa Pig?|Regno Unito|Canada|Belgio|Russia
-In quale Paese è nato questo cartone o personaggio: Winx Club?|Italia|Russia|Giappone|Australia
-In quale Paese è nato questo cartone o personaggio: Miraculous?|Francia|Regno Unito|Giappone|Belgio
-In quale Paese è nato questo cartone o personaggio: I Barbapapà?|Francia|Italia|Stati Uniti|Svizzera
-In quale Paese è nato questo cartone o personaggio: Bluey?|Australia|Italia|Giappone|Belgio
-In quale Paese è nato questo cartone o personaggio: I Puffi?|Belgio|Italia|Finlandia|Canada
-In quale Paese è nato questo cartone o personaggio: Pingu?|Svizzera|Giappone|Stati Uniti|Russia
-In quale Paese è nato questo cartone o personaggio: Paw Patrol?|Canada|Regno Unito|Italia|Stati Uniti
-In quale Paese è nato questo cartone o personaggio: La Pimpa?|Italia|Giappone|Russia|Stati Uniti
+In quale Paese è nato questo cartone o personaggio: Masha e Orso?|Russia|Italia|Francia|Finlandia
+In quale Paese è nato questo cartone o personaggio: Peppa Pig?|Regno Unito|Svizzera|Russia|Giappone
+In quale Paese è nato questo cartone o personaggio: Winx Club?|Italia|Giappone|Canada|Svizzera
+In quale Paese è nato questo cartone o personaggio: Miraculous?|Francia|Stati Uniti|Svizzera|Belgio
+In quale Paese è nato questo cartone o personaggio: I Barbapapà?|Francia|Russia|Svizzera|Stati Uniti
+In quale Paese è nato questo cartone o personaggio: Bluey?|Australia|Canada|Stati Uniti|Francia
+In quale Paese è nato questo cartone o personaggio: I Puffi?|Belgio|Canada|Russia|Svizzera
+In quale Paese è nato questo cartone o personaggio: Pingu?|Svizzera|Francia|Italia|Australia
+In quale Paese è nato questo cartone o personaggio: Paw Patrol?|Canada|Italia|Svizzera|Regno Unito
+In quale Paese è nato questo cartone o personaggio: La Pimpa?|Italia|Canada|Belgio|Russia
 In quale Paese è nato questo cartone o personaggio: SpongeBob?|Stati Uniti|Svizzera|Australia|Giappone
 In quale Paese è nato questo cartone o personaggio: Asterix?|Francia|Finlandia|Belgio|Australia
-In quale Paese è nato questo cartone o personaggio: Tintin?|Belgio|Francia|Australia|Russia
-In quale Paese è nato questo cartone o personaggio: Shaun, vita da pecora?|Regno Unito|Russia|Stati Uniti|Francia
-In quale Paese è nato questo cartone o personaggio: Lupo Alberto?|Italia|Giappone|Russia|Francia
-In quale Paese è nato questo cartone o personaggio: i Mumin?|Finlandia|Belgio|Francia|Stati Uniti
-In quale Paese è nato questo cartone o personaggio: Calimero?|Italia|Giappone|Francia|Stati Uniti
-In quale Paese è nato questo cartone o personaggio: Totally Spies!?|Francia|Svizzera|Belgio|Regno Unito
-*In quale Paese è nato questo cartone o personaggio: i Pokémon?|Giappone|Stati Uniti|Regno Unito|Russia
-*In quale Paese è nato questo cartone o personaggio: Doraemon?|Giappone|Finlandia|Canada|Stati Uniti`,
+In quale Paese è nato questo cartone o personaggio: Tintin?|Belgio|Finlandia|Stati Uniti|Regno Unito
+In quale Paese è nato questo cartone o personaggio: Shaun, vita da pecora?|Regno Unito|Francia|Canada|Australia
+In quale Paese è nato questo cartone o personaggio: Lupo Alberto?|Italia|Australia|Finlandia|Giappone
+In quale Paese è nato questo cartone o personaggio: i Mumin?|Finlandia|Russia|Canada|Stati Uniti
+In quale Paese è nato questo cartone o personaggio: Calimero?|Italia|Canada|Giappone|Belgio
+In quale Paese è nato questo cartone o personaggio: Totally Spies!?|Francia|Russia|Finlandia|Stati Uniti
+*In quale Paese è nato questo cartone o personaggio: i Pokémon?|Giappone|Australia|Belgio|Stati Uniti
+*In quale Paese è nato questo cartone o personaggio: Doraemon?|Giappone|Australia|Stati Uniti|Regno Unito`,
 "Anime: lo sai?":`
 Quante sfere del drago bisogna radunare?|Sette|Cinque|Nove|Dodici
 Come si chiama il drago dei desideri di "Dragon Ball"?|Shenron|Ryuk|Kurama|Kaido
