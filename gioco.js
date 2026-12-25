@@ -56,9 +56,10 @@ function ricambio(id, q) {
   if (q.loc && mus?.id === id) { mus = null; suonaMusica({ ...q, aud: '', sint: true }); return disegna(); }
   if (mus?.id !== id || ruolo !== 'host' || H?.fase !== 'gioco') return; mus = null; const ora = D();
   if (!haMusica(ora)) { suonaMusica({ id: id + 'f', fondo: true }); return disegna(); }
-  if (!['aperta', 'letta'].includes(H.qf)) return disegna();
+  if (H.qf === 'tutti' && Object.keys(H.risposte).length) { suonaMusica({ id: id + 'f', fondo: true }); return disegna(); }
+  if (!['aperta', 'letta', 'tutti'].includes(H.qf)) return disegna();
   const no = new Set(H.qs.map(x => x.id)), n = mescola(Object.values(TEMI).flatMap(t => t.qs).filter(x => x.mel && x.kid === ora.kid && !no.has(x.id)))[0]; if (!n) return disegna();
-  H.qs[H.i] = { ...n, o: mescola([n.a, ...n.w]) }; suonaMusica(n); cambia();
+  H.qs[H.i] = { ...n, o: mescola([n.a, ...n.w]) }; suonaMusica(n); tempoTutti(); cambia();
 }
 // la base vera della canzone citata tra virgolette nella domanda
 const pulito = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\(.*?\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -91,7 +92,7 @@ function suonaMusica(q) {
     const id = q.id, da = ripresa?.id === id ? ripresa.t : q.da || 0; if (lettore.dataset.id !== id) { lettore.dataset.id = id; lettore.src = b ? URL.createObjectURL(b.blob) : CLIP[q.aud] || q.aud; }
     const vai = () => { try { lettore.currentTime = da; } catch {} }; if (lettore.readyState) vai(); else lettore.onloadedmetadata = vai;
     lettore.volume = q.vol || 1; mus = { id, carica: true }; const mio = mus;
-    lettore.onplaying = () => { if (mus === mio && mio.carica) { mio.carica = false; clearTimeout(mio.t); if (ruolo) disegna(); } };
+    lettore.onplaying = () => { if (mus === mio && mio.carica) { mio.carica = false; clearTimeout(mio.t); if (ruolo === 'host' && H?.qf === 'tutti' && haMusica(D()) && !Object.keys(H.risposte).length && Date.now() - H.aperta > 600) { tempoTutti(); return cambia(); } if (ruolo) disegna(); } };
     if (q.aud) mio.t = setTimeout(() => { if (mus === mio && mio.carica) { lettore.pause(); lettore.dataset.id = ''; ricambio(id, q); } }, 6000);
     lettore.onended = () => { if (q.aud && mus === mio) { lettore.currentTime = q.da || 0; lettore.play().catch(() => {}); return; } mus = null; ripresa = null; disegna(); };
     let fermo; lettore.onwaiting = lettore.onstalled = () => { clearTimeout(fermo); fermo = setTimeout(() => { if (mus !== mio || !q.aud || lettore.readyState > 2) return; const t = lettore.currentTime; if (CLIP[q.aud] && lettore.src !== CLIP[q.aud]) { lettore.src = CLIP[q.aud]; lettore.onloadedmetadata = () => { lettore.currentTime = t; lettore.play().catch(() => {}); }; } }, 700); };
@@ -163,8 +164,8 @@ const squadra = id => H.teams.find(t => t.id === id);
 const haBimbo = t => t.members.some(id => giocatore(id)?.kid);
 const D = () => H.qs[H.i];
 const tocco = () => H.risposta === 'tocco' || H.modo === 'tutti';
-const eTutti = () => (H.finale || (H.modo === 'tutti' && !H.spar && !haMusica(D()))) && D().o.length > 1; // rispondono tutti insieme
-const conOpz = () => (H.opzioni || tocco() || H.finale) && D().o.length > 1; // domanda con opzioni visibili
+const eTutti = () => (H.finale || (!H.spar && (H.modo === 'tutti' || haMusica(D())))) && D().o.length > 1; // rispondono tutti insieme
+const conOpz = () => (H.opzioni || tocco() || H.finale || haMusica(D())) && D().o.length > 1; // domanda con opzioni visibili
 const coperte = () => haMusica(D()) && ['letta', 'aperta'].includes(H.qf); // nella Sarabanda le opzioni si vedono solo dopo la prenotazione
 const premioOrecchio = () => haMusica(D()) && H.buzz ? (H.buzz.ms <= 5000 ? 5 : H.buzz.ms <= 10000 ? 3 : 0) : 0;
 const segreto = () => H.proietta || !!H.io;
@@ -433,9 +434,11 @@ function chiudiTutti() {
 function giocaJolly(t) { if (!puoJolly(t)) return; if (jollyVivo(t.id)) delete H.jolly[t.id]; else H.jolly[t.id] = H.i; cambia(); }
 function punta(t, n) { if (H.qf !== 'puntate' || !puo(t) || !Number.isInteger(n) || n < 0 || n > maxPuntata(t)) return; H.puntate[t.id] = n; if (H.sel === t.id || !H.sel) proponi(); cambia(); }
 function battezza(t, v) { v = String(v || '').trim().slice(0, 24); if (v && !H.teams.some(x => x !== t && x.name.toLowerCase() === v.toLowerCase())) t.name = v; }
+// il tempo per rispondere; nella Sarabanda riparte quando il brano comincia davvero
+function tempoTutti() { const q = D(); if (H.qf !== 'tutti') return; H.aperta = Date.now(); H.fine = H.aperta + (Math.max(H.secs, H.finale ? 20 : 0) + (haMusica(q) ? 5 : q.img || q.fh ? 4 : 0)) * 1000; }
 function apriOra() {
   const q = D(); scaduto = false; H.aperta = Date.now(); H.sel = null;
-  if (eTutti()) { H.qf = 'tutti'; H.risposte = {}; proponi(); H.fine = Date.now() + (Math.max(H.secs, H.finale ? 20 : 0) + (haMusica(q) ? 15 : q.img || q.fh ? 4 : 0)) * 1000; } else H.qf = 'aperta';
+  if (eTutti()) { H.qf = 'tutti'; H.risposte = {}; proponi(); tempoTutti(); } else H.qf = 'aperta';
   H.bat = null; cambia();
 }
 const conTelefono = () => { const on = new Set([...conns.values()].map(i => i.pid)); if (H.io) on.add(H.io); return t => t.members.some(id => on.has(id)); };
@@ -638,7 +641,7 @@ const pressa = (act, val, txt, on) => `<button class="chip" data-a="${act}" data
 const piede = (h) => `<div class="piede"><div class="row">${h}</div></div>`;
 const cartaDomanda = (q, risp, { act, sba = [], scelta } = {}) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${esc(q.tema)}${q.kid ? ', domanda per bambini' : ''}${q.et ? ' (' + esc(q.et) + ')' : ''}</div>
   ${imgDi(q) ? `<img class="foto" src="${esc(imgDi(q))}" alt="Immagine della domanda">` : q.fh ? '<p class="tenue picc">Arriva l\'immagine…</p>' : ''}
-  <div class="testo">${esc(q.t)}</div>${q.mus ? '<p class="ascolta">🎧 Sarabanda! La musica esce dal dispositivo di chi conduce.</p>' : ''}${q.o?.length ? `<ol class="opz">${q.o.map((o, i) => { const no = sba.includes(o), c = [risp && o === q.a && 'giusta', no && 'sba', act && !no && 'tocca', scelta === o && 'scelta'].filter(Boolean).join(' '), d = `<b>${LETT[i]}</b><span>${esc(o)}</span>`; return `<li class="${c}">${act && !no ? `<button data-a="${act}" data-v="${esc(o)}">${d}</button>` : d}</li>`; }).join('')}</ol>` : ''}
+  <div class="testo">${esc(q.t)}</div>${q.mus ? '<p class="ascolta">🎧 Sarabanda! Ascoltate la musica e toccate la risposta.</p>' : ''}${q.o?.length ? `<ol class="opz">${q.o.map((o, i) => { const no = sba.includes(o), c = [risp && o === q.a && 'giusta', no && 'sba', act && !no && 'tocca', scelta === o && 'scelta'].filter(Boolean).join(' '), d = `<b>${LETT[i]}</b><span>${esc(o)}</span>`; return `<li class="${c}">${act && !no ? `<button data-a="${act}" data-v="${esc(o)}">${d}</button>` : d}</li>`; }).join('')}</ol>` : ''}
   ${risp ? `<div class="risp">Risposta: ${esc(q.a)}</div>${q.cr || q.fh || [MIE, BASI, MEMI, 'Indovinelli', 'Proverbi', 'Matematica e logica'].includes(q.tema) ? '' : `<a class="cred" href="${esc('https://it.wikipedia.org/w/index.php?search=' + encodeURIComponent(q.t.replace(/[?:]/g, '').replace(/^(Chi|Che cosa|Qual è|Quale|Quali|In quale|Di quale|Da quale|A quale|In|Come si chiama)\s+/, '') + ' ' + q.a))}" target="_blank" rel="noopener">Controlla su Wikipedia</a>`}${q.cr ? `<div class="cred">${esc(q.cr)}${q.ap ? ` <a href="https://music.apple.com/it/song/${esc(q.ap)}" target="_blank" rel="noopener">Ascoltala su Apple Music</a>` : ''}</div>` : ''}` : ''}</div>`;
 const cartaTema = (q, finale) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${finale ? 'Domanda finale, si punta su' : 'Prossimo argomento' + (q.kid ? ', per bambini' : '')}${q.et ? ' (' + esc(q.et) + ')' : ''}</div><div class="testo">${esc(q.tema)}</div></div>`;
 const segno = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
@@ -737,7 +740,7 @@ function vDurata() {
   <section style="margin-top:14px"><label class="l">Formula</label><div class="chips">${pressa('formula', '0', 'Partita unica', !tor)}<button class="chip" data-a="formula" data-v="1" aria-pressed="${tor}" ${n < 3 || n > 32 ? 'disabled style="opacity:.45"' : ''}>Torneo</button></div>
   <p class="tenue picc" style="margin-top:10px">${n < 3 ? 'Per il torneo servono almeno tre squadre.' : tor ? `Sfide a due, chi perde esce. Con ${n} squadre si parte da: ${TURNI[k / 2].toLowerCase()}. ${k > n ? `Al primo turno ${k - n === 1 ? 'una squadra passa' : k - n + ' squadre passano'} senza giocare.` : ''} In tutto ${n - 1} sfide.` : 'Tutte le squadre giocano insieme fino alla classifica finale.'}</p></section>
   <section><label class="l">${tor ? 'Domande per ogni sfida' : 'Domande'}</label><div class="chips">${tor ? [3, 5, 7, 10, 15].map(x => pressa('nSfida', x, x, H.nSfida === x)).join('') : [10, 15, 20, 30, 50, 100].map(x => pressa('n', x, x, H.n === x)).join('')}</div>${d < N ? `<p style="margin-top:10px">Con questi argomenti e livelli ci sono ${d} domande, ne servono ${N}. ${tor ? 'Alcune potrebbero ripetersi.' : 'Aggiungine altri per arrivarci.'}</p>` : ''}</section>
-  <section><label class="l">Sarabanda: domande musicali in più</label><div class="chips">${[[0, 'Nessuna'], [10, 'Ogni 10'], [5, 'Ogni 5'], [3, 'Ogni 3']].map(([v, t]) => pressa('sara', v, t, H.sara === v)).join('')}</div><p class="tenue picc" style="margin-top:10px">Parte un brano senza parole. Chi si prenota ferma la musica e risponde; se sbaglia, riparte per gli altri. Chi indovina entro 5 secondi prende 5 punti in più, entro 10 ne prende 3.</p></section>
+  <section><label class="l">Sarabanda: domande musicali in più</label><div class="chips">${[[0, 'Nessuna'], [10, 'Ogni 10'], [5, 'Ogni 5'], [3, 'Ogni 3']].map(([v, t]) => pressa('sara', v, t, H.sara === v)).join('')}</div><p class="tenue picc" style="margin-top:10px">Parte un brano senza parole e continua finché c'è tempo. Niente prenotazione: ognuno tocca la risposta dal suo telefono, e chi indovina prima prende più punti.</p></section>
   <section>${spunta('sotto', 'Musica nelle domande sulla musica', 'Accompagna anche le domande scritte che parlano di canzoni e musicisti. Si ferma quando qualcuno si prenota.')}
   ${spunta('battute', 'Battute del conduttore', 'Commenti su veloci, lenti ed errori clamorosi. Con i bambini sono sempre gentili.')}
   ${H.battute ? spunta('voce', 'Battute ad alta voce', 'Una voce italiana le legge a ogni risposta.') + (H.voce ? `<div class="chips" style="margin:2px 0 10px">${[['auto', 'Automatico'], ['host', 'Da questo telefono'], ['tv', 'Dalla TV'], ['tutti', 'Da tutti']].map(([v, t]) => pressa('dove', v, t, doveVoce() === v)).join('')}</div><div class="chips" style="margin:2px 0 10px">${[['reg', 'Voce registrata'], ['tel', 'Voce del telefono']].map(([v, t]) => pressa('tipovoce', v, t, (H.voceTipo || 'reg') === v)).join('')}</div><p class="tenue picc">La voce registrata funziona su tutti i telefoni. Quella del telefono dice anche i nomi, ma su alcuni modelli resta muta.</p><button class="btn" data-a="provavoce">Prova la voce</button>` : '') : ''}
