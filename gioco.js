@@ -400,7 +400,8 @@ function giudica(ok, scelta, tempo) {
   H.out.push(t.id); H.buzz = null; if (scelta) H.sba.push(scelta);
   const ultima = conOpz() && H.sba.length >= D().o.length - 1; // è rimasta solo quella giusta
   if (H.teams.some(puo) && !ultima && !H.vista) H.qf = 'aperta'; else { H.qf = 'svelata'; H.esito = { ok: false }; segnaUsata(); }
-  if (H.qf === 'aperta' && haMusica(D())) { H.aperta = Date.now(); setTimeout(() => { if (H?.qf === 'aperta' && haMusica(D()) && !mus) { suonaMusica(D()); disegna(); } }, H.bat && H.voce ? 600 + durataVoce(H.bat) : 900); }
+  if (H.qf === 'aperta' && haMusica(D())) { H.aperta = Date.now(); 
+    const i = H.i, riparti = () => { clearTimeout(tm); dopoVoce = null; if (H?.i === i && H.qf === 'aperta' && haMusica(D()) && !mus) { suonaMusica(D()); disegna(); } }, tm = setTimeout(riparti, H.bat && H.voce && H.voceDove !== 'tv' ? (H.voceTipo === 'tel' ? 600 + durataVoce(H.bat) : 9000) : 900); if (H.bat && H.voce && H.voceDove !== 'tv') dopoVoce = riparti; }
   cambia('no');
 }
 function segnaUsata() { mem.set('usate', [...new Set([...mem.get('usate', []), D().id])].slice(-3000)); }
@@ -416,11 +417,13 @@ function rispostaTutti(t, v, tel) {
   H.risposte[t.id] = { v, ms: Date.now() - H.aperta }; if (H.sel === t.id || !H.sel) proponi();
   if (H.teams.filter(puo).every(x => H.risposte[x.id])) chiudiTutti(); else cambia();
 }
+// il primo che indovina prende tutto, poi si scende in parti uguali fino a 3 punti per l'ultimo posto
+const scala = (v, posto, squadre) => squadre < 2 ? v : Math.max(3, Math.round(v - (v - 3) * posto / (squadre - 1)));
 function chiudiTutti() {
   if (H.qf !== 'tutti') return; const q = D(), g = H.teams.filter(puo);
   const giuste = g.filter(t => H.risposte[t.id]?.v === q.a).sort((a, b) => H.risposte[a.id].ms - H.risposte[b.id].ms);
   const ris = g.map(t => { const x = H.risposte[t.id], ok = x?.v === q.a, posto = giuste.indexOf(t);
-    const pt = H.finale ? (ok ? 1 : -1) * (H.puntate[t.id] || 0) : ok ? (valore(q) + ([5, 3, 1][posto] || 0)) * (jollyVivo(t.id) ? 2 : 1) : x && H.malus ? -5 : 0;
+    const pt = H.finale ? (ok ? 1 : -1) * (H.puntate[t.id] || 0) : ok ? scala(valore(q), posto, g.length) * (jollyVivo(t.id) ? 2 : 1) : x && H.malus ? -5 : 0;
     t.pt += pt; H.dati.push([t.id, pt]); if (x) { st(t.id)[ok ? 'ok' : 'no']++; }
     return { team: t.id, ok, pt, v: x?.v || null, ms: x?.ms || null }; });
   H.esito = { tutti: ris.sort((a, b) => b.pt - a.pt) }; commentaTutti([...ris].sort((a, b) => (a.ms || 1e9) - (b.ms || 1e9))); H.qf = 'svelata'; H.sel = null; fermaMusica(); segnaUsata(); cambia(giuste.length ? 'ok' : 'no');
@@ -488,25 +491,30 @@ function premiFinali() {
 function di(cat, chi, muto) {
   H.bat = null; const b = window.BATTUTE?.[cat]; if (!H.battute || !b) return;
   let l = b.filter(x => !H.dette.includes(x)); if (!l.length) { H.dette = H.dette.filter(x => !b.includes(x)); l = b; }
-  const x = l[Math.floor(Math.random() * l.length)]; H.dette.push(x); H.bat = x.replaceAll('{n}', chi || ''); H.bk = cat + '-' + b.indexOf(x); if (!muto) parla(H.bat, 600, H.bk);
+  const x = l[Math.floor(Math.random() * l.length)]; H.dette.push(x); H.bat = x.replaceAll('{n}', chi || ''); H.bk = cat + '-' + b.indexOf(x); if (!muto) parla(H.bat, 250, H.bk);
 }
-const parla2 = x => { if (H?.voce && H.voceDove !== 'tv') pronuncia(x, 4200, H.bk); };
+const parla2 = x => { if (H?.voce && H.voceDove !== 'tv') racconta(x, 4200, H.bk, H.voceTipo); };
 let detto = 0, frase = null, voceMuta = false;
 const durataVoce = x => 900 + x.length * 78;
-function parla(x, attesa = 600, clip) { if (H?.voce && H.voceDove !== 'tv') racconta(x, attesa, clip, H.voceTipo); }
+function parla(x, attesa = 250, clip) { if (H?.voce && H.voceDove !== 'tv') racconta(x, attesa, clip, H.voceTipo); }
 // Le battute registrate (cartella voci) funzionano ovunque come la musica; la voce del telefono dice anche i nomi, ma non tutti i telefoni la fanno partire.
 const oratore = new Audio(); let oratoreOk = false;
-document.addEventListener('click', () => { if (oratoreOk || !oratore.paused) return; oratore.src = 'voci/zitto.mp3'; oratore.play().then(() => { oratoreOk = true; }).catch(() => {}); if (!mus && !lettore.dataset.id) { lettore.src = 'voci/zitto.mp3'; lettore.play().catch(() => {}); } }, true);
+document.addEventListener('click', () => { if (vocePersa) { const c = vocePersa; vocePersa = null; return registrata(c); } if (oratoreOk || !oratore.paused) return; oratore.src = 'voci/zitto.mp3'; oratore.play().then(() => { oratoreOk = true; }).catch(() => {}); if (!mus && !lettore.dataset.id) { lettore.src = 'voci/zitto.mp3'; lettore.play().catch(() => {}); } }, true);
 function abbassa(si) { try { if (mus && !mus.g) lettore.volume = (D()?.vol || 1) * (si ? .3 : 1); } catch {} }
+const VOCI = {}; let vocePersa = null; // battute già scaricate; quella rimasta muta riparte al primo tocco
+async function scaricaVoci() { for (const c in window.BATTUTE || {}) for (let i = 0; i < window.BATTUTE[c].length; i++) { const k = c + '-' + i; if (VOCI[k]) continue; try { const r = await fetch(`voci/${k}.mp3`); if (r.ok) VOCI[k] = URL.createObjectURL(await r.blob()); } catch {} } }
 function registrata(clip) {
-  oratore.onended = () => abbassa(false); oratore.src = `voci/${clip}.mp3`; abbassa(true);
-  oratore.play().then(() => { oratoreOk = true; }).catch(e => { abbassa(false); if (e.name === 'NotAllowedError') toast('Tocca lo schermo una volta per attivare la voce delle battute.'); });
+  const fine = () => { abbassa(false); const f = dopoVoce; dopoVoce = null; f?.(); };
+  oratore.onended = fine; oratore.onerror = () => { if (VOCI[clip] && oratore.src === VOCI[clip]) { delete VOCI[clip]; return registrata(clip); } fine(); };
+  oratore.src = VOCI[clip] || `voci/${clip}.mp3`; oratore.volume = 1; abbassa(true);
+  oratore.play().then(() => { oratoreOk = true; vocePersa = null; }).catch(e => { if (e.name === 'AbortError') return; abbassa(false); if (e.name === 'NotAllowedError') { oratoreOk = false; vocePersa = clip; toast('Tocca lo schermo per sentire la voce delle battute.'); } });
 }
+let dopoVoce = null; // cosa fare quando la battuta è finita
 function racconta(x, attesa, clip, tipo) {
   if (tipo === 'tel' || !clip) return pronuncia(x, attesa, clip);
   const n = ++detto; setTimeout(() => { if (n === detto) registrata(clip); }, attesa);
 }
-function taci() { detto++; try { oratore.pause(); } catch {} abbassa(false); window.speechSynthesis?.cancel(); }
+function taci() { detto++; dopoVoce = null; try { oratore.pause(); } catch {} abbassa(false); window.speechSynthesis?.cancel(); }
 // alcune voci sono in elenco ma non funzionano: si provano una dopo l'altra e si ricorda quella buona
 function vociItaliane() { const v = window.speechSynthesis?.getVoices().filter(v => /^it/i.test(v.lang)) || [], buona = mem.get('voce'); return [...v.filter(x => x.voiceURI === buona), ...v.filter(x => x.voiceURI !== buona), null]; }
 try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); } catch {}
@@ -541,6 +549,9 @@ function commentaTutti(ris) {
   const v = ris.filter(x => x.v), si = ris.filter(x => x.ok), sq = x => squadra(x.team); ris.forEach(x => x.v && serie(sq(x), x.ok));
   if (D().kid) return si.length ? di('bimboSi', nomi(si.map(sq))) : di('bimboNo', nomi(ris.map(sq)));
   if (!v.length || !si.length) return di('nessuno'); if (si.length === ris.length && ris.length > 1) return di('tutti'); if (si.length === 1 && ris.length > 2) return di('solo', sq(si[0]).name);
+  // risultati misti: una volta si loda il più veloce, una volta si prende in giro chi ha sbagliato
+  const no = v.filter(x => !x.ok); if (no.length && forse(.5)) return di(D().d === 1 ? 'clamoroso' : 'sbagliato', sq(no[Math.floor(Math.random() * no.length)]).name);
+  return di('giusto', sq(si[0]).name);
   const gaffe = v.filter(x => !x.ok && !soloBimbi(sq(x))), lenti = si.filter(x => x.ms > 9000 && !soloBimbi(sq(x)));
   if (D().d === 1 && gaffe.length) return di('clamoroso', sq(gaffe[Math.floor(Math.random() * gaffe.length)]).name);
   if (si[0].ms < 2000 && forse(.5)) return di('veloce', sq(si[0]).name); if (lenti.length && forse(.7)) return di('lento', sq(lenti[0]).name);
@@ -550,12 +561,13 @@ function commentaTutti(ris) {
 let scaduto = false;
 // chi risponde toccando e lascia scadere il tempo, sbaglia
 setInterval(() => { if (ruolo === 'host' && H.fase === 'gioco' && H.qf === 'prenotata' && H.buzz.pid && aTocco() && Date.now() > H.buzz.fine + 800) giudica(false, null, true); }, 300);
-setInterval(() => {
+function batti() {
   const el = document.querySelector('[data-tempo]'); if (!el) return;
   const fine = ruolo === 'host' ? (H?.qf === 'tutti' ? H.fine : H?.buzz?.fine) : C?.fine; if (!fine) return;
-  const s = Math.max(0, Math.ceil((fine - Date.now()) / 1000)); el.textContent = s || 'Tempo!';
+  const s = Math.max(0, Math.ceil((fine - Date.now()) / 1000)), x = String(s || 'Tempo!'); if (el.textContent !== x) el.textContent = x;
   if (!s && !scaduto) { scaduto = true; suona('tempo'); }
-}, 200);
+}
+setInterval(batti, 200);
 
 /* ---------- rete: partecipante ---------- */
 let cp = null, cf = [], cc = null, cr, cgiro = 0;
@@ -590,10 +602,10 @@ function collega() {
 function riceviStato(m) {
   if (m.n && C.s?.n === m.n && C.vista === cc) return; C.vista = cc;
   if (m.pk && m.pk !== C.pk) { C.pk = m.pk; C.key = accordo(m.pk); C.key.catch(() => {}); }
-  const prima = C.s; C.s = m; chiediFoto(); C.fine = m.buzz ? Date.now() + m.buzz.ms : m.ms !== undefined ? Date.now() + m.ms : null; if (m.qf !== prima?.qf) scaduto = false;
+  const prima = C.s; C.s = m; chiediFoto(); { const f = m.buzz ? Date.now() + m.buzz.ms : m.ms !== undefined ? Date.now() + m.ms : null, uguale = prima && prima.i === m.i && prima.qf === m.qf && prima.buzz?.team === m.buzz?.team; C.fine = uguale && f && C.fine && Math.abs(f - C.fine) < 1500 ? C.fine : f; } if (m.qf !== prima?.qf) scaduto = false;
   if (C.pid && !m.teams.some(t => t.members.some(x => x.id === C.pid))) C.pid = null;
   if (m.ev) { if (m.ev === 'buzz') scaduto = false; if (C.tv) suona(m.ev); else if (m.ev === 'buzz' && navigator.vibrate) navigator.vibrate(120); }
-  if (m.voce && m.voce !== 'host' && (m.voce === 'tutti' || C.tv)) { if (m.fase === 'fine' && prima && prima.fase !== 'fine') pronuncia(m.annuncio, 4200, m.bk); else if (m.fase === 'gioco' && m.bat && m.bat !== prima?.bat) racconta(m.bat, 600, m.bk, m.vt); }
+  if (m.voce && m.voce !== 'host' && (m.voce === 'tutti' || C.tv)) { if (m.fase === 'fine' && prima && prima.fase !== 'fine') racconta(m.annuncio, 4200, m.bk, m.vt); else if (m.fase === 'gioco' && m.bat && m.bat !== prima?.bat) racconta(m.bat, 250, m.bk, m.vt); }
   if (!prima || m.i !== prima.i || m.qf !== prima.qf) { C.premuto = C.scelta = false; if (m.qf !== 'puntate') C.punt = null; }
   disegna();
 }
@@ -614,7 +626,7 @@ const piede = (h) => `<div class="piede"><div class="row">${h}</div></div>`;
 const cartaDomanda = (q, risp, { act, sba = [], scelta } = {}) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${esc(q.tema)}${q.kid ? ', domanda per bambini' : ''}${q.et ? ' (' + esc(q.et) + ')' : ''}</div>
   ${imgDi(q) ? `<img class="foto" src="${esc(imgDi(q))}" alt="Immagine della domanda">` : q.fh ? '<p class="tenue picc">Arriva l\'immagine…</p>' : ''}
   <div class="testo">${esc(q.t)}</div>${q.mus ? '<p class="ascolta">🎧 Sarabanda! La musica esce dal dispositivo di chi conduce.</p>' : ''}${q.o?.length ? `<ol class="opz">${q.o.map((o, i) => { const no = sba.includes(o), c = [risp && o === q.a && 'giusta', no && 'sba', act && !no && 'tocca', scelta === o && 'scelta'].filter(Boolean).join(' '), d = `<b>${LETT[i]}</b><span>${esc(o)}</span>`; return `<li class="${c}">${act && !no ? `<button data-a="${act}" data-v="${esc(o)}">${d}</button>` : d}</li>`; }).join('')}</ol>` : ''}
-  ${risp ? `<div class="risp">Risposta: ${esc(q.a)}</div>${q.cr ? `<div class="cred">${esc(q.cr)}${q.ap ? ` <a href="https://music.apple.com/it/song/${esc(q.ap)}" target="_blank" rel="noopener">Ascoltala su Apple Music</a>` : ''}</div>` : ''}` : ''}</div>`;
+  ${risp ? `<div class="risp">Risposta: ${esc(q.a)}</div>${q.cr || q.fh || [MIE, BASI, MEMI, 'Indovinelli', 'Proverbi', 'Matematica e logica'].includes(q.tema) ? '' : `<a class="cred" href="${esc('https://it.wikipedia.org/w/index.php?search=' + encodeURIComponent(q.t.replace(/[?:]/g, '').replace(/^(Chi|Che cosa|Qual è|Quale|Quali|In quale|Di quale|Da quale|A quale|In|Come si chiama)\s+/, '') + ' ' + q.a))}" target="_blank" rel="noopener">Controlla su Wikipedia</a>`}${q.cr ? `<div class="cred">${esc(q.cr)}${q.ap ? ` <a href="https://music.apple.com/it/song/${esc(q.ap)}" target="_blank" rel="noopener">Ascoltala su Apple Music</a>` : ''}</div>` : ''}` : ''}</div>`;
 const cartaTema = (q, finale) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${finale ? 'Domanda finale, si punta su' : 'Prossimo argomento' + (q.kid ? ', per bambini' : '')}${q.et ? ' (' + esc(q.et) + ')' : ''}</div><div class="testo">${esc(q.tema)}</div></div>`;
 const segno = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n);
 const vEsito = (e, teams) => { const n = id => { const t = teams.find(t => t.id === id); return t ? (e?.tutti ? nomeAv(t) : esc(t.name)) : ''; };
@@ -693,7 +705,7 @@ function vRegole() {
   const bimbi = H.players.some(p => p.kid), senza = H.teams.filter(t => t.members.length && !haBimbo(t)), tutti = H.modo === 'tutti';
   return `${passi(4)}<h2>Come si gioca</h2>
   <section style="margin-top:14px"><label class="l">Chi conduce gioca?</label><div class="chips">${pressa('io', '', 'No, conduco e basta', !H.io)}${H.players.map(p => pressa('io', p.id, 'Sì, sono ' + p.name, H.io === p.id)).join('')}</div>${H.io ? '<p class="tenue picc" style="margin-top:10px">Non vedrai le risposte in anticipo e avrai il tuo pulsante. Il gioco corregge da solo: se rispondono a voce, tocca l\'opzione che dicono.</p>' : ''}</section>
-  <section><label class="l">Chi risponde</label><div class="chips">${pressa('modo', 'prenota', 'Chi si prenota', !tutti)}${pressa('modo', 'tutti', 'Tutti insieme', tutti)}</div><p class="tenue picc" style="margin-top:10px">${tutti ? 'Ogni squadra sceglie dal telefono entro il tempo. Chi indovina prende i punti, più un premio ai tre più veloci: 5, 3 e 1.' : 'Il primo che preme il pulsante risponde. Se sbaglia, tocca agli altri.'}</p></section>
+  <section><label class="l">Chi risponde</label><div class="chips">${pressa('modo', 'prenota', 'Chi si prenota', !tutti)}${pressa('modo', 'tutti', 'Tutti insieme', tutti)}</div><p class="tenue picc" style="margin-top:10px">${tutti ? 'Ogni squadra sceglie dal telefono entro il tempo. Il primo che indovina prende il punteggio pieno, gli altri a scalare fino a 3 punti per l\'ultimo.' : 'Il primo che preme il pulsante risponde. Se sbaglia, tocca agli altri.'}</p></section>
   ${tutti ? '' : `<section><label class="l">Come si risponde</label><div class="chips">${pressa('risposta', 'voce', 'A voce', H.risposta === 'voce')}${pressa('risposta', 'tocco', 'Toccando la risposta', H.risposta === 'tocco')}</div><p class="tenue picc" style="margin-top:10px">${H.risposta === 'tocco' ? 'Chi si prenota tocca una delle quattro opzioni sul suo telefono e il gioco corregge da solo. Se scade il tempo, è sbagliato.' : 'Chi si prenota risponde a voce e decidi tu.'}</p></section>`}
   <section><label class="l">Secondi per rispondere</label><div class="chips">${[5, 10, 15, 20, 30].map(n => pressa('secs', n, n, H.secs === n)).join('')}</div></section>
   <section><label class="l">Difficoltà delle domande</label><div class="chips">${[[1, 'Facili'], [2, 'Medie'], [3, 'Difficili']].map(([n, t]) => pressa('livello', n, t, H.livelli.includes(n))).join('')}</div>
@@ -759,7 +771,7 @@ function vConduci() {
   if (H.qf === 'aperta') h += `${mia ? `<button class="buzz" data-a="miobuzz" ${puo(mia) ? '' : 'disabled'}>${puo(mia) ? 'Mi prenoto!' : H.out.includes(mia.id) ? 'Hai già risposto' : 'Tocca agli altri'}</button>` : '<p><b>Prenotazioni aperte.</b> Aspetto il primo.</p>'}<section><h3>Ha alzato la mano?</h3><p class="tenue picc">Tocca chi si è prenotato a voce.</p><div class="chips">${inGara().map(t => `<button class="chip" data-a="mano" data-v="${t.id}" ${puo(t) ? '' : 'disabled style="opacity:.4"'}>${esc(t.name)}</button>`).join('')}</div></section><button class="btn" data-a="svela">Nessuno la sa: mostra la risposta</button>`;
   if (H.qf === 'prenotata') {
     const t = squadra(H.buzz.team), daTel = aTocco() && H.buzz.pid;
-    chi = `<div class="chi pop" style="--c:${t.c}"><div>Risponde${q.kid ? ' un bambino di' : ''}</div><div class="disp">${nomeAv(t)}</div>${H.buzz.chi && H.buzz.chi !== t.name ? `<div>Ha premuto ${esc(H.buzz.chi)}</div>` : ''}<div class="tempo" data-tempo>${H.secs}</div></div>`;
+    chi = `<div class="chi pop" data-chi="${H.i}-${t.id}" style="--c:${t.c}"><div>Risponde${q.kid ? ' un bambino di' : ''}</div><div class="disp">${nomeAv(t)}</div>${H.buzz.chi && H.buzz.chi !== t.name ? `<div>Ha premuto ${esc(H.buzz.chi)}</div>` : ''}<div class="tempo" data-tempo></div></div>`;
     if (opz) h += `<p>${H.buzz.pid && H.buzz.pid === H.io ? '<b>Tocca la tua risposta qui sopra.</b>' : daTel ? 'Sceglie dal suo telefono. Se serve, puoi toccare tu l\'opzione.' : 'Tocca l\'opzione che dicono: il gioco corregge.'}</p>`;
     if (vedo && !daTel) h += `<div class="row"><button class="btn ok" data-a="giusto">Giusto</button><button class="btn no" data-a="sbagliato">Sbagliato</button></div>`;
     else if (!opz) h += `<button class="btn pri" data-a="scopri">Scopri la risposta</button>`;
@@ -795,7 +807,7 @@ function vPartecipa() {
     <div class="stack">${s.teams.map(t => `<div class="squadra" style="--c:${t.c}"><b>${nomeAv(t)}</b><div class="chips" style="margin-top:8px">${t.members.map(m => `<button class="chip" data-a="sono" data-v="${m.id}">${esc(m.name)}${m.on ? ' ✓' : ''}</button>`).join('')}</div></div>`).join('')}</div>
     <section><button class="btn" data-a="tv">Usa questo schermo come tabellone (TV)</button></section><button class="link" data-a="lascia">Torna all'inizio</button>`;
   const mia = s.teams.find(t => t.members.some(m => m.id === C.pid)), pren = s.buzz && s.teams.find(t => t.id === s.buzz.team);
-  const box = pren ? `<div class="chi pop" style="--c:${pren.c}"><div>${mia && pren.id === mia.id ? (s.tocco ? (s.buzz.pid === C.pid ? 'Tocca la risposta qui sopra!' : 'Tocca a voi!') : 'Tocca a voi, rispondete a voce!') : 'Si è prenotato per primo'}</div><div class="disp">${nomeAv(pren)}</div>${s.buzz.chi && s.buzz.chi !== pren.name ? `<div>${esc(s.buzz.chi)}</div>` : ''}<div class="tempo" data-tempo></div></div>` : '';
+  const box = pren ? `<div class="chi pop" data-chi="${s.i}-${pren.id}" style="--c:${pren.c}"><div>${mia && pren.id === mia.id ? (s.tocco ? (s.buzz.pid === C.pid ? 'Tocca la risposta qui sopra!' : 'Tocca a voi!') : 'Tocca a voi, rispondete a voce!') : 'Si è prenotato per primo'}</div><div class="disp">${nomeAv(pren)}</div>${s.buzz.chi && s.buzz.chi !== pren.name ? `<div>${esc(s.buzz.chi)}</div>` : ''}<div class="tempo" data-tempo></div></div>` : '';
   const vinc = s.esito ? vEsito(s.esito, s.teams) : '';
   const testa = `${giu}<div class="top"><h3>${mia ? nomeAv(mia) + ', ' + mia.pt + ' punti' : 'Il quizzone di Natale'}</h3>${s.fase === 'gioco' ? `<span class="tenue">${s.sfida ? esc(s.sfida) + ', ' : ''}${s.spar ? 'spareggio' : s.finale ? 'domanda finale' : `${s.i + 1} di ${s.tot}`}</span>` : ''}</div>${s.fase === 'gioco' && s.annullata && s.qf === 'pronta' ? '<p><b>Domanda contestata e annullata.</b> Ne arriva un\'altra.</p>' : ''}${s.fase === 'gioco' && s.spar && s.qf === 'pronta' ? `<p><b>Spareggio</b> tra ${esc(nomi(s.teams.filter(t => s.spar.includes(t.id))))}.</p>` : ''}`;
   const prec = s.prec ? `<p class="tenue picc" style="margin:12px 0">Risposta di prima: <b>${esc(s.prec.a)}</b><br>${esc(s.prec.t)}</p>` : '';
@@ -840,7 +852,10 @@ function disegna() {
   const f = document.activeElement, tengo = f?.id && $app.contains(f) && /INPUT|TEXTAREA/.test(f.tagName) && chiave === ultimo ? { id: f.id, v: f.value, a: f.selectionStart, b: f.selectionEnd } : null;
   const vecchie = new Map(); document.querySelectorAll('.lista').forEach(l => { const y = l.getBoundingClientRect().top; l.querySelectorAll('[data-r]').forEach(e => vecchie.set(e.dataset.r, [e.getBoundingClientRect().top - y, e.querySelector('[data-b]').style.width, e.querySelector('.n').textContent])); });
   const ordine = [...vecchie.keys()].join();
-  $app.innerHTML = h;
+  const foto = $app.querySelector('img.foto'), chi = $app.querySelector('.chi.pop, .chi.fermo')?.dataset.chi;
+  $app.innerHTML = h; batti();
+  const f2 = $app.querySelector('img.foto'); if (foto && f2 && foto.getAttribute('src') === f2.getAttribute('src')) f2.replaceWith(foto); // la foto non si ricarica
+  const c2 = $app.querySelector('.chi.pop'); if (c2 && c2.dataset.chi === chi) c2.classList.replace('pop', 'fermo'); // il riquadro si anima una volta sola
   if (vecchie.size && !matchMedia('(prefers-reduced-motion:reduce)').matches) document.querySelectorAll('.lista').forEach(l => { const y = l.getBoundingClientRect().top, mossa = [...l.querySelectorAll('[data-r]')].map(e => e.dataset.r).join() !== ordine; l.querySelectorAll('[data-r]').forEach(e => {
     const v = vecchie.get(e.dataset.r); if (!v || !e.animate) return; const d = v[0] - (e.getBoundingClientRect().top - y), b = e.querySelector('[data-b]'), n = e.querySelector('.n'), opz = { duration: 700, easing: 'cubic-bezier(.2,.8,.2,1)' };
     if (mossa && Math.abs(d) > 2) e.animate([{ transform: `translateY(${d}px)`, zIndex: d > 0 ? 2 : 1 }, { transform: 'none' }], opz);
@@ -862,7 +877,7 @@ function comincia() {
   if (!H.torneo) return avvia();
   sorteggia(); H.spar = null; H.finale = false; H.fase = 'tabellone'; cambia();
 }
-function avvia() { H.qs = pesca(); if (!H.qs.length) return toast('Non ci sono domande con questi argomenti e questa difficoltà.'); H.i = 0; H.spar = null; H.finale = H.finaleFatta = false; H.jolly = {}; H.dette = H.dette || []; H.teams.forEach(t => t.pt = 0); H.fase = 'gioco'; pronta(); }
+function avvia() { H.qs = pesca(); if (!H.qs.length) return toast('Non ci sono domande con questi argomenti e questa difficoltà.'); H.i = 0; H.spar = null; H.finale = H.finaleFatta = false; H.jolly = {}; H.dette = H.dette || []; H.teams.forEach(t => t.pt = 0); H.fase = 'gioco'; pronta(); setTimeout(scaricaVoci, 4000); }
 function pronta(annullata = false) { fermaMusica(); ripresa = null; H.bat = null; detto++; H.annullata = annullata; H.dati = []; H.pos = Object.fromEntries(inGara().map(t => [t.id, posto(t, inGara())])); H.stPrima = JSON.stringify([H.st, H.best]); H.risposte = {}; H.sel = null; if (H.finale) H.puntate = {}; H.qf = H.finale ? 'puntate' : 'pronta'; H.out = []; H.sba = []; H.vista = false; H.buzz = null; H.esito = null; if (D().kid && (H.finale || !H.teams.some(puo))) D().kid = false; if (H.finale) proponi(); cambia(); if (ruolo === 'host' && H.fase === 'gioco') { preparaMusica(D()); scaricaProssimi(); } }
 function chiudi() { fermaMusica(); clearTimeout(retry); clearTimeout(cr); giro++; cgiro++; fili.forEach(f => f.chiudi()); fili = []; if (peer) { const p = peer; peer = null; p.destroy(); } staccaTutto(); conns.clear(); cc = null; ruolo = null; H = C = null; if (location.search) history.replaceState(null, '', location.pathname); disegna(); }
 let installabile = null;
