@@ -119,17 +119,21 @@ function leggi(testo, tema) {
     return p.length < 2 ? null : { id: tema + '#' + p[0], tema, kid, d: kid ? 1 : esp ? 3 : +lv?.[n++] || 2, t: p[0], a: p[1], w: p.slice(2, 5) };
   }).filter(Boolean);
 }
-const MIE = 'Le nostre domande', BASI = 'Le nostre basi';
+const MIE = 'Le nostre domande', BASI = 'Le nostre basi', MEMI = 'I nostri meme';
+let memi = []; // immagini caricate dal conduttore: restano sul suo dispositivo e arrivano agli altri cifrate
+const ALTRI_MEME = ['Doge', 'Grumpy Cat', 'Nyan Cat', 'Il fidanzato distratto', 'La donna che urla al gatto', 'This Is Fine', 'Rickroll', 'Moo Deng'];
+const imgDi = q => q.fh ? memi.find(m => m.fh === q.fh)?.img || FOTO[q.fh] : q.img;
 const ALTRI_TITOLI = ['Azzurro', 'Volare', 'Albachiara', 'Certe notti', 'Gloria', 'Felicità', 'Caruso', 'Ti amo', 'Il cielo in una stanza', 'Vita spericolata', "L'italiano", 'Sapore di sale'];
 let basi = []; // tracce audio caricate dal conduttore: restano solo su questo dispositivo
 const titolo = f => f.replace(/\.[^.]+$/, '').replace(/[_]+/g, ' ').replace(/[([](?:[^)\]]*)(karaoke|strumentale|instrumental|base)[^)\]]*[)\]]/gi, '').replace(/\b(karaoke|strumentale|instrumental)\b/gi, '').replace(/^\d+[\s.-]+/, '').replace(/\s+/g, ' ').replace(/[\s-]+$/, '').trim();
 const db = modo => new Promise((ok, no) => { const q = indexedDB.open(MEM + 'basi', 1); q.onupgradeneeded = () => q.result.createObjectStore('b', { keyPath: 'id' }); q.onerror = no; q.onsuccess = () => ok(q.result.transaction('b', modo).objectStore('b')); });
 const fatto = q => new Promise((ok, no) => { q.onsuccess = () => ok(q.result); q.onerror = no; });
-async function caricaBasi() { try { basi = await fatto((await db('readonly')).getAll()); } catch { basi = []; } caricaTemi(); }
+async function caricaBasi() { let v = []; try { v = await fatto((await db('readonly')).getAll()); } catch {} basi = v.filter(x => !x.img); memi = v.filter(x => x.img); memi.forEach(m => FOTO[m.fh] = m.img); caricaTemi(); }
 function caricaTemi() {
   for (const k in TEMI) delete TEMI[k];
   for (const c of window.DOMANDE) for (const n in c.temi) TEMI[n] = { cat: c.cat, qs: leggi(c.temi[n], n) };
   const mie = leggi(mem.get('mie', ''), MIE); if (mie.length) TEMI[MIE] = { cat: MIE, qs: mie };
+  if (memi.length) TEMI[MEMI] = { cat: MEMI, qs: memi.map(m => ({ id: MEMI + '#' + m.id, tema: MEMI, kid: false, d: 1, t: 'Che meme è?', a: m.nome, fh: m.fh, w: mescola([...new Set([...memi.map(x => x.nome), ...(memi.length < 4 ? ALTRI_MEME : [])])].filter(x => x !== m.nome)).slice(0, 3) })) };
   if (basi.length) TEMI[BASI] = { cat: BASI, qs: basi.map(b => ({ id: BASI + '#' + b.id, tema: BASI, kid: false, d: 2, t: 'Che canzone è?', a: b.nome, base: b.id,
     w: mescola([...new Set([...basi.map(x => x.nome), ...(basi.length < 4 ? ALTRI_TITOLI : [])])].filter(x => x !== b.nome)).slice(0, 3) })) };
   mettiHit();
@@ -177,7 +181,7 @@ const puo = t => (!H.campo || H.campo.includes(t.id)) && (!H.spar || H.spar.incl
 
 /* ---------- foto delle squadre: rimpicciolite, cifrate in viaggio, mai salvate online ---------- */
 const FOTO = {}; // impronta -> immagine
-const buonaFoto = d => typeof d === 'string' && d.length < 24000 && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(d);
+const buonaFoto = (d, max = 24000) => typeof d === 'string' && d.length < max && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(d);
 const impronta = d => { let h = 5381; for (let i = 0; i < d.length; i++) h = (h * 33 ^ d.charCodeAt(i)) >>> 0; return h.toString(36) + d.length; };
 const avv = t => t.ft && FOTO[t.ft] ? `<img class="avf" src="${FOTO[t.ft]}" alt="">` : t.av || '';
 const b64 = u => { let x = ''; for (const c of new Uint8Array(u)) x += String.fromCharCode(c); return btoa(x); }, unb64 = x => Uint8Array.from(atob(x), c => c.charCodeAt(0));
@@ -189,6 +193,11 @@ async function decifra(k, m) { return new TextDecoder().decode(await crypto.subt
 function mettiFoto(t, d) { if (!t || !buonaFoto(d)) return false; const h = impronta(d); FOTO[h] = d; t.ft = h; H.foto = H.foto || {}; H.foto[h] = d; for (const k in H.foto) if (!H.teams.some(x => x.ft === k)) delete H.foto[k]; return true; }
 const fotoIn = document.createElement('input'); fotoIn.type = 'file'; fotoIn.accept = 'image/*'; fotoIn.hidden = true; document.body.append(fotoIn); let fotoPer = null;
 fotoIn.addEventListener('change', () => usaFoto(fotoIn.files[0]));
+async function riduci(f, lato, peso) {
+  const u = URL.createObjectURL(f), im = new Image(); await new Promise((ok, no) => { im.onload = ok; im.onerror = no; im.src = u; });
+  const k = Math.min(1, lato / Math.max(im.naturalWidth, im.naturalHeight)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(im.naturalWidth * k)); c.height = Math.max(1, Math.round(im.naturalHeight * k)); const x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height); URL.revokeObjectURL(u);
+  let q = .8, d; do { d = c.toDataURL('image/jpeg', q); q -= .12; } while (d.length > peso && q > .2); return d;
+}
 async function usaFoto(f) {
   if (!f) return;
   try {
@@ -201,7 +210,7 @@ async function usaFoto(f) {
   } catch { toast('Non riesco a usare questa foto. Provane un\'altra.'); }
 }
 const scattaIn = fotoIn.cloneNode(); scattaIn.setAttribute('capture', 'user'); document.body.append(scattaIn); scattaIn.addEventListener('change', () => usaFoto(scattaIn.files[0]));
-function chiediFoto() { if (!C?.s || !cc) return; for (const t of C.s.teams) if (t.ft && !FOTO[t.ft] && Date.now() - (chieste[t.ft] || 0) > 4000) { chieste[t.ft] = Date.now(); try { cc.send({ k: 'vfoto', h: t.ft }); } catch {} } }
+function chiediFoto() { if (!C?.s || !cc) return; for (const h of [C.s.q?.fh, ...C.s.teams.map(t => t.ft)]) if (h && !FOTO[h] && Date.now() - (chieste[h] || 0) > 2400) { chieste[h] = Date.now(); try { cc.send({ k: 'vfoto', h }); } catch {} } }
 const chieste = {}; setInterval(() => ruolo === 'client' && chiediFoto(), 2500);
 
 /* ---------- squadre ---------- */
@@ -239,7 +248,7 @@ function pesca() {
   const temi = H.topics.filter(t => TEMI[t]);
   const grandi = alterna(temi, false), soli = H.bimbi && gara.every(t => t.members.every(id => giocatore(id)?.kid)), conBimbi = H.bimbi && (H.torneo ? gara.every(haBimbo) : gara.some(haBimbo));
   let piccoli = conBimbi ? alterna(temi, true) : [];
-  if (conBimbi) piccoli = piccoli.concat(alterna(Object.keys(TEMI).filter(t => !temi.includes(t) && ![MIE, BASI].includes(t) && !soloMusica(t)), true));
+  if (conBimbi) piccoli = piccoli.concat(alterna(Object.keys(TEMI).filter(t => !temi.includes(t) && ![MIE, BASI, MEMI].includes(t) && !soloMusica(t)), true));
   const out = [];
   while (out.length < N && (grandi.length || piccoli.length)) {
     const vuoleBimbo = conBimbi && (soli || out.length % 2 === 1);
@@ -339,7 +348,7 @@ function daGiocatore(c, m) {
   else if (m.k === 'buzz' && info?.pid && H.fase === 'gioco' && m.i === H.i) {
     const t = H.teams.find(t => t.members.includes(info.pid)); if (t) prenota(t.id, info.pid);
   }
-  else if (m.k === 'vfoto') { const d = H.teams.some(t => t.ft === m.h) && FOTO[m.h]; if (d && info?.key) info.key.then(async k => k && c.send({ k: 'foto', h: m.h, ...await cifra(k, d) })).catch(() => {}); }
+  else if (m.k === 'vfoto') { const d = (H.teams.some(t => t.ft === m.h) || (H.fase === 'gioco' && D()?.fh === m.h && !['pronta', 'puntate'].includes(H.qf))) && FOTO[m.h]; if (d && info?.key) info.key.then(async k => k && c.send({ k: 'foto', h: m.h, ...await cifra(k, d) })).catch(() => {}); }
   else if (m.k === 'foto' && info?.key && info.pid) { const pid = info.pid; info.key.then(k => decifra(k, m)).then(d => { if (H && mettiFoto(H.teams.find(t => t.members.includes(pid)), d)) cambia(); }).catch(() => {}); }
   else if (['jolly', 'punta', 'tutti', 'nome', 'avatar'].includes(m.k) && info?.pid) {
     const t = H.teams.find(t => t.members.includes(info.pid)); if (!t) return;
@@ -362,7 +371,7 @@ function pubblico() {
     if (H.qf === 'puntate') s.puntate = Object.keys(H.puntate);
     if (['pronta', 'puntate'].includes(H.qf) && H.i > 0 && !H.annullata) { const p = H.qs[H.i - 1]; s.prec = { t: p.t, a: p.a }; }
     if (H.qf === 'tutti') { s.risposto = Object.keys(H.risposte); s.ms = Math.max(0, H.fine - Date.now()); }
-    if (!['pronta', 'puntate'].includes(H.qf)) { s.q.t = q.t; s.q.img = q.img; s.q.mus = haMusica(q); if (conOpz() && !coperte()) s.q.o = q.o; s.tocco = aTocco(); s.sba = H.sba; }
+    if (!['pronta', 'puntate'].includes(H.qf)) { s.q.t = q.t; s.q.img = q.fh ? undefined : q.img; s.q.fh = q.fh; s.q.mus = haMusica(q); if (conOpz() && !coperte()) s.q.o = q.o; s.tocco = aTocco(); s.sba = H.sba; }
     if (H.qf === 'svelata') { s.q.a = q.a; s.q.cr = q.cr; s.q.ap = q.ap; s.esito = H.esito; }
     if (H.buzz) s.buzz = { team: H.buzz.team, chi: H.buzz.chi, pid: H.buzz.pid, ms: Math.max(0, H.buzz.fine - Date.now()) };
   }
@@ -421,7 +430,7 @@ function punta(t, n) { if (H.qf !== 'puntate' || !puo(t) || !Number.isInteger(n)
 function battezza(t, v) { v = String(v || '').trim().slice(0, 24); if (v && !H.teams.some(x => x !== t && x.name.toLowerCase() === v.toLowerCase())) t.name = v; }
 function apriOra() {
   const q = D(); scaduto = false; H.aperta = Date.now(); H.sel = null;
-  if (eTutti()) { H.qf = 'tutti'; H.risposte = {}; proponi(); H.fine = Date.now() + (Math.max(H.secs, H.finale ? 20 : 0) + (haMusica(q) ? 15 : q.img ? 3 : 0)) * 1000; } else H.qf = 'aperta';
+  if (eTutti()) { H.qf = 'tutti'; H.risposte = {}; proponi(); H.fine = Date.now() + (Math.max(H.secs, H.finale ? 20 : 0) + (haMusica(q) ? 15 : q.img || q.fh ? 4 : 0)) * 1000; } else H.qf = 'aperta';
   H.bat = null; cambia();
 }
 const conTelefono = () => { const on = new Set([...conns.values()].map(i => i.pid)); if (H.io) on.add(H.io); return t => t.members.some(id => on.has(id)); };
@@ -564,7 +573,7 @@ function collega() {
     if (g !== cgiro || !C || !m || (cc && cc !== canale)) return;
     if (!cc) { if (m.k !== 'stato') return; cc = canale; clearTimeout(cr); C.rete = 'su'; C.err = null; staccaTutto(tronco); saluta(); }
     C.visto = Date.now(); if (m.k === 'chi') return saluta(); if (m.k === 'stato') riceviStato(m);
-    if (m.k === 'foto' && C.key) C.key.then(k => decifra(k, m)).then(d => { if (buonaFoto(d) && impronta(d) === m.h) { FOTO[m.h] = d; disegna(); } }).catch(() => {});
+    if (m.k === 'foto' && C.key) C.key.then(k => decifra(k, m)).then(d => { if (buonaFoto(d, 120000) && impronta(d) === m.h) { FOTO[m.h] = d; disegna(); } }).catch(() => {});
   };
   const caduto = canale => { if (g === cgiro && cc === canale && C) { C.rete = 'giu'; disegna(); cr = setTimeout(() => g === cgiro && collega(), 700); } };
   FILI.forEach(url => { let canale; const f = new Filo(url, BASE(C.code) + 'c/' + IO, () => { if (g !== cgiro) return; aperti++; canale.send(ciao); }, m => arriva(canale, f)(m), () => caduto(canale)); canale = { send: m => f.pub(BASE(C.code) + 'h', { d: IO, m }) }; cf.push(f); });
@@ -603,7 +612,7 @@ document.addEventListener('visibilitychange', () => {
 const pressa = (act, val, txt, on) => `<button class="chip" data-a="${act}" data-v="${esc(val)}" aria-pressed="${!!on}">${esc(txt)}</button>`;
 const piede = (h) => `<div class="piede"><div class="row">${h}</div></div>`;
 const cartaDomanda = (q, risp, { act, sba = [], scelta } = {}) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${esc(q.tema)}${q.kid ? ', domanda per bambini' : ''}${q.et ? ' (' + esc(q.et) + ')' : ''}</div>
-  ${q.img ? `<img class="foto" src="${esc(q.img)}" alt="Immagine della domanda">` : ''}
+  ${imgDi(q) ? `<img class="foto" src="${esc(imgDi(q))}" alt="Immagine della domanda">` : q.fh ? '<p class="tenue picc">Arriva l\'immagine…</p>' : ''}
   <div class="testo">${esc(q.t)}</div>${q.mus ? '<p class="ascolta">🎧 Sarabanda! La musica esce dal dispositivo di chi conduce.</p>' : ''}${q.o?.length ? `<ol class="opz">${q.o.map((o, i) => { const no = sba.includes(o), c = [risp && o === q.a && 'giusta', no && 'sba', act && !no && 'tocca', scelta === o && 'scelta'].filter(Boolean).join(' '), d = `<b>${LETT[i]}</b><span>${esc(o)}</span>`; return `<li class="${c}">${act && !no ? `<button data-a="${act}" data-v="${esc(o)}">${d}</button>` : d}</li>`; }).join('')}</ol>` : ''}
   ${risp ? `<div class="risp">Risposta: ${esc(q.a)}</div>${q.cr ? `<div class="cred">${esc(q.cr)}${q.ap ? ` <a href="https://music.apple.com/it/song/${esc(q.ap)}" target="_blank" rel="noopener">Ascoltala su Apple Music</a>` : ''}</div>` : ''}` : ''}</div>`;
 const cartaTema = (q, finale) => `<div class="carta ${q.kid ? 'kid' : ''}"><div class="tema">${finale ? 'Domanda finale, si punta su' : 'Prossimo argomento' + (q.kid ? ', per bambini' : '')}${q.et ? ' (' + esc(q.et) + ')' : ''}</div><div class="testo">${esc(q.tema)}</div></div>`;
@@ -667,7 +676,7 @@ function vSquadre() {
 const squadreOk = () => H.teams.filter(t => t.members.length).length >= 2 && H.players.every(p => H.teams.some(t => t.members.includes(p.id)));
 let aperte = new Set();
 function vTemi() {
-  const cats = [...window.DOMANDE.map(c => [c.cat, c.ico, Object.keys(c.temi)]), ...(TEMI[MIE] ? [[MIE, '✍️', [MIE]]] : []), ...(TEMI[BASI] ? [[BASI, '🎤', [BASI]]] : [])];
+  const cats = [...window.DOMANDE.map(c => [c.cat, c.ico, Object.keys(c.temi)]), ...(TEMI[MIE] ? [[MIE, '✍️', [MIE]]] : []), ...(TEMI[BASI] ? [[BASI, '🎤', [BASI]]] : []), ...(TEMI[MEMI] ? [[MEMI, '😂', [MEMI]]] : [])];
   return `${passi(3)}<h2>Di che cosa si parla?</h2><p class="tenue">Tocca una categoria per prenderla tutta. Con la freccia vedi gli argomenti e togli quelli che non vuoi.</p><p><b>${H.topics.length} argomenti scelti, ${H.topics.reduce((x, t) => x + TEMI[t].qs.length, 0)} domande</b> su ${Object.values(TEMI).reduce((x, t) => x + t.qs.length, 0)}.</p>
   <div class="chips">${pressa('tutti', '1', 'Tutti', false)}${pressa('tutti', '0', 'Nessuno', false)}${pressa('sorpresa', '1', 'Sorprendimi', false)}</div>
   <section>${cats.map(([c, ico, temi]) => {
@@ -675,7 +684,8 @@ function vTemi() {
     return `<div class="cat"><div class="cat-r"><button class="cat-b" role="checkbox" data-a="cat" data-v="${esc(c)}" aria-checked="${k === temi.length ? 'true' : k ? 'mixed' : 'false'}"><i>${k === temi.length ? '✓' : k ? '–' : ''}</i><span><b>${ico} ${esc(c)}</b><small>${k && k < temi.length ? `${k} argomenti su ${temi.length}` : `${temi.length === 1 ? '1 argomento' : temi.length + ' argomenti'}, ${nq} domande`}</small></span></button>${temi.length > 1 ? `<button class="mini freccia" data-a="apricat" data-v="${esc(c)}" aria-expanded="${giu}" aria-label="Argomenti di ${esc(c)}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button>` : ''}</div>${giu && temi.length > 1 ? `<div class="chips">${temi.map(t => pressa('tema', t, t, H.topics.includes(t))).join('')}</div>` : ''}</div>`; }).join('')}
   <details data-cat="_mie" ${aperte.has('_mie') ? 'open' : ''}><summary><h3>Aggiungi domande vostre</h3></summary><p class="tenue picc">Una per riga: Domanda|Giusta|Sbagliata|Sbagliata|Sbagliata. Con * davanti è per bambini. Le sbagliate sono facoltative.</p><textarea id="mie" aria-label="Domande vostre" placeholder="In che anno si sono sposati i nonni?|1968|1971|1965|1970">${esc(mem.get('mie', ''))}</textarea><button class="btn" data-a="mie" style="margin:10px 0 18px">Salva le nostre domande</button></details>
   <details data-cat="_basi" ${aperte.has('_basi') ? 'open' : ''}><summary><h3>Carica le vostre basi musicali</h3></summary><p class="tenue picc">Scegli file audio senza voce che hai già sul dispositivo. Il nome del file è la risposta, per esempio "Azzurro.mp3". Restano solo qui e si sentono da questo dispositivo.</p>
-  <label class="btn" style="cursor:pointer">Scegli i file audio<input type="file" accept="audio/*" multiple data-c="basi" hidden></label>${basi.map(b => `<div class="voce"><span class="nome">${esc(b.nome)}</span><button class="mini" data-a="provabase" data-v="${b.id}" aria-label="Ascolta ${esc(b.nome)}">▶</button><button class="mini" data-a="togliBase" data-v="${b.id}" aria-label="Togli ${esc(b.nome)}">✕</button></div>`).join('')}<div style="height:14px"></div></details></section>
+  <label class="btn" style="cursor:pointer">Scegli i file audio<input type="file" accept="audio/*" multiple data-c="basi" hidden></label>${basi.map(b => `<div class="voce"><span class="nome">${esc(b.nome)}</span><button class="mini" data-a="provabase" data-v="${b.id}" aria-label="Ascolta ${esc(b.nome)}">▶</button><button class="mini" data-a="togliBase" data-v="${b.id}" aria-label="Togli ${esc(b.nome)}">✕</button></div>`).join('')}<div style="height:14px"></div></details>
+  <details data-cat="_memi" ${aperte.has('_memi') ? 'open' : ''}><summary><h3>Carica i vostri meme</h3></summary><p class="tenue picc">Scegli le immagini dalla galleria, poi scrivi il nome di ciascuna: è la risposta giusta. Restano su questo telefono e arrivano cifrate solo a chi gioca. Al gioco si aggiunge la categoria "I nostri meme".</p><label class="btn" style="cursor:pointer">Scegli le immagini<input type="file" accept="image/*" multiple data-c="memi" hidden></label>${memi.map(m => `<div class="voce"><img src="${m.img}" alt="" style="width:52px;height:52px;object-fit:cover;border-radius:8px;flex:none"><input id="m${m.id}" type="text" maxlength="60" data-c="nomememe" data-v="${m.id}" value="${esc(m.nome)}" aria-label="Nome del meme"><button class="mini" data-a="togliBase" data-v="${m.id}" aria-label="Togli ${esc(m.nome)}">✕</button></div>`).join('')}<div style="height:14px"></div></details></section>
   ${piede(`<button class="btn fix" data-a="passo" data-v="2">Indietro</button><button class="btn pri" data-a="passo" data-v="4" ${H.topics.length ? '' : 'disabled'}>Regole</button>`)}`;
 }
 const spunta = (k, t, s) => `<label class="check"><input type="checkbox" data-c="opz" data-v="${k}" ${H[k] ? 'checked' : ''}><span><b>${t}</b><br><span class="tenue picc">${s}</span></span></label>`;
@@ -963,6 +973,8 @@ $app.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id ===
 $app.addEventListener('change', e => {
   const { c, v } = e.target.dataset;
   if (c === 'nomesq') { battezza(squadra(v), e.target.value); if (squadra(v).name !== e.target.value.trim()) toast('Nome vuoto o già usato.'); }
+  if (c === 'memi') { (async () => { let n = 0; for (const f of e.target.files) { try { const img = await riduci(f, 560, 70000); await fatto((await db('readwrite')).put({ id: uid(), nome: titolo(f.name).slice(0, 60) || 'Meme', img, fh: impronta(img) })); n++; } catch {} } await caricaBasi(); if (TEMI[MEMI] && !H.topics.includes(MEMI)) H.topics.push(MEMI); aperte.add('_memi'); disegna(); toast(n ? 'Meme caricati: ' + n + '. Ora scrivi i nomi.' : 'Non riesco a usare queste immagini.'); })(); }
+  if (c === 'nomememe') { const m = memi.find(x => x.id === v), t = e.target.value.trim(); if (m && t) { m.nome = t; (async () => { try { await fatto((await db('readwrite')).put(m)); } catch {} caricaTemi(); })(); } }
   if (c === 'basi') { (async () => { let n = 0; for (const f of e.target.files) { try { await fatto((await db('readwrite')).put({ id: uid(), nome: titolo(f.name) || f.name, blob: f })); n++; } catch {} } await caricaBasi(); if (TEMI[BASI] && !H.topics.includes(BASI)) H.topics.push(BASI); disegna(); toast(n ? 'Basi caricate: ' + n : 'Non riesco a salvare questi file.'); })(); }
   if (c === 'opz') { H[v] = e.target.checked; disegna(); }
   if (c === 'assegna') { H.teams.forEach(t => t.members = t.members.filter(id => id !== v)); if (e.target.value) squadra(e.target.value).members.push(v); disegna(); }
