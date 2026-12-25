@@ -126,181 +126,169 @@ In quale anno ci fu la celebre tregua di Natale nelle trincee?|1914|1916|1918|19
 In quale anno uscì "Canto di Natale" di Dickens?|1843|1812|1867|1890
 A quale Paese appartiene l'isola Christmas, nell'Oceano Indiano?|Australia|Regno Unito|Indonesia|India`,
 "Buon Natale nel mondo":`
-In quale lingua si dice "Merry Christmas"?|Inglese|Giapponese|Turco|Spagnolo
-In quale lingua si dice "Feliz Navidad"?|Spagnolo|Giapponese|Greco|Ceco
-In quale lingua si dice "Joyeux Noël"?|Francese|Tedesco|Svedese|Turco
-In quale lingua si dice "Frohe Weihnachten"?|Tedesco|Lituano|Irlandese|Albanese
-In quale lingua si dice "Feliz Natal"?|Portoghese|Irlandese|Estone|Francese
-In quale lingua si dice "God jul"?|Svedese|Polacco|Lettone|Irlandese
-In quale lingua si dice "Glædelig jul"?|Danese|Inglese|Catalano|Turco
-In quale lingua si dice "Hyvää joulua"?|Finlandese|Greco|Francese|Filippino
-In quale lingua si dice "Gleðileg jól"?|Islandese|Greco|Lituano|Spagnolo
-In quale lingua si dice "Prettige kerstdagen"?|Olandese|Turco|Svedese|Lettone
-In quale lingua si dice "Wesołych Świąt"?|Polacco|Sloveno|Ceco|Filippino
-In quale lingua si dice "Veselé Vánoce"?|Ceco|Inglese|Olandese|Croato
-In quale lingua si dice "Boldog karácsonyt"?|Ungherese|Svedese|Swahili|Lettone
-In quale lingua si dice "Crăciun fericit"?|Rumeno|Giapponese|Catalano|Basco
-In quale lingua si dice "Sretan Božić"?|Croato|Olandese|Sloveno|Spagnolo
-In quale lingua si dice "Kala Christougenna"?|Greco|Estone|Svedese|Olandese
-In quale lingua si dice "Bon Nadal"?|Catalano|Greco|Ungherese|Islandese
-In quale lingua si dice "Mutlu Noeller"?|Turco|Gallese|Islandese|Lettone
-In quale lingua si dice "Meri Kurisumasu"?|Giapponese|Polacco|Catalano|Filippino
-In quale lingua si dice "Vesel božič"?|Sloveno|Irlandese|Croato|Spagnolo
-In quale lingua si dice "Häid jõule"?|Estone|Filippino|Turco|Catalano
-In quale lingua si dice "Linksmų Kalėdų"?|Lituano|Ceco|Ungherese|Finlandese
-In quale lingua si dice "Priecīgus Ziemassvētkus"?|Lettone|Croato|Swahili|Ceco
-In quale lingua si dice "Nollaig shona"?|Irlandese|Sloveno|Danese|Filippino
-In quale lingua si dice "Nadolig Llawen"?|Gallese|Basco|Islandese|Danese
-In quale lingua si dice "Eguberri on"?|Basco|Albanese|Lettone|Lituano
-In quale lingua si dice "Gëzuar Krishtlindjet"?|Albanese|Giapponese|Estone|Polacco
-In quale lingua si dice "Krismasi njema"?|Swahili|Francese|Rumeno|Irlandese
-In quale lingua si dice "Mele Kalikimaka"?|Hawaiano|Catalano|Greco|Swahili
-In quale lingua si dice "Maligayang Pasko"?|Filippino|Swahili|Tedesco|Catalano`,
+In quale lingua si dice "Merry Christmas"?|Inglese|Svedese|Tedesco|Albanese
+In quale lingua si dice "Feliz Navidad"?|Spagnolo|Greco|Tedesco|Polacco
+In quale lingua si dice "Joyeux Noël"?|Francese|Sloveno|Giapponese|Basco
+In quale lingua si dice "Frohe Weihnachten"?|Tedesco|Finlandese|Ceco|Greco
+In quale lingua si dice "Feliz Natal"?|Portoghese|Islandese|Croato|Swahili
+In quale lingua si dice "God jul"?|Svedese|Islandese|Lituano|Hawaiano
+In quale lingua si dice "Glædelig jul"?|Danese|Francese|Hawaiano|Giapponese
+In quale lingua si dice "Hyvää joulua"?|Finlandese|Giapponese|Inglese|Islandese
+In quale lingua si dice "Gleðileg jól"?|Islandese|Spagnolo|Inglese|Turco
+In quale lingua si dice "Prettige kerstdagen"?|Olandese|Danese|Irlandese|Croato
+In quale lingua si dice "Wesołych Świąt"?|Polacco|Irlandese|Hawaiano|Catalano
+In quale lingua si dice "Veselé Vánoce"?|Ceco|Francese|Irlandese|Hawaiano
+In quale lingua si dice "Boldog karácsonyt"?|Ungherese|Albanese|Polacco|Rumeno
+In quale lingua si dice "Crăciun fericit"?|Rumeno|Gallese|Giapponese|Lettone
+In quale lingua si dice "Sretan Božić"?|Croato|Finlandese|Lettone|Lituano
+In quale lingua si dice "Kala Christougenna"?|Greco|Catalano|Polacco|Sloveno
+In quale lingua si dice "Bon Nadal"?|Catalano|Estone|Lituano|Albanese
+In quale lingua si dice "Mutlu Noeller"?|Turco|Croato|Irlandese|Francese
+In quale lingua si dice "Meri Kurisumasu"?|Giapponese|Sloveno|Lettone|Irlandese
+In quale lingua si dice "Vesel božič"?|Sloveno|Islandese|Olandese|Ungherese
+In quale lingua si dice "Häid jõule"?|Estone|Lettone|Greco|Basco
+In quale lingua si dice "Linksmų Kalėdų"?|Lituano|Finlandese|Albanese|Tedesco
+In quale lingua si dice "Priecīgus Ziemassvētkus"?|Lettone|Estone|Islandese|Tedesco
+In quale lingua si dice "Nollaig shona"?|Irlandese|Lettone|Francese|Olandese
+In quale lingua si dice "Nadolig Llawen"?|Gallese|Francese|Turco|Tedesco
+In quale lingua si dice "Eguberri on"?|Basco|Estone|Ceco|Tedesco
+In quale lingua si dice "Gëzuar Krishtlindjet"?|Albanese|Croato|Giapponese|Spagnolo
+In quale lingua si dice "Krismasi njema"?|Swahili|Gallese|Basco|Lettone
+In quale lingua si dice "Mele Kalikimaka"?|Hawaiano|Olandese|Rumeno|Finlandese
+In quale lingua si dice "Maligayang Pasko"?|Filippino|Lituano|Spagnolo|Danese`,
 "Dolci di Natale: da dove vengono?":`
-Di dove è tipico questo dolce delle feste: il panettone?|Milano|Bologna|Cremona|Brescia
-Di dove è tipico questo dolce delle feste: il pandoro?|Verona|Valtellina|Siena|Reggio Emilia
-Di dove è tipico questo dolce delle feste: gli struffoli?|Napoli|Genova|Trento|Verona
-Di dove è tipico questo dolce delle feste: il panforte?|Siena|Valtellina|Brescia|Perugia
-Di dove è tipico questo dolce delle feste: il torrone classico?|Cremona|Siena|Reggio Emilia|Brescia
-Di dove è tipico questo dolce delle feste: il pandolce?|Genova|Pescara|Valtellina|Reggio Emilia
-Di dove è tipico questo dolce delle feste: i ricciarelli?|Siena|Cremona|Bologna|Sicilia
-Di dove è tipico questo dolce delle feste: il panpepato?|Ferrara|Perugia|Brescia|Genova
-Di dove è tipico questo dolce delle feste: la spongata?|Reggio Emilia|Napoli|Brescia|Ferrara
-Di dove è tipico questo dolce delle feste: lo zelten?|Trento|Reggio Emilia|Ferrara|Napoli
-Di dove è tipico questo dolce delle feste: i roccocò?|Napoli|Genova|Pescara|Ferrara
-Di dove è tipico questo dolce delle feste: i mustaccioli napoletani?|Napoli|Valtellina|Friuli|Calabria
-Di dove è tipico questo dolce delle feste: la cubaita?|Sicilia|Milano|Calabria|Napoli
-Di dove è tipico questo dolce delle feste: il buccellato di fichi?|Sicilia|Puglia|Trento|Reggio Emilia
-Di dove è tipico questo dolce delle feste: le cartellate?|Puglia|Pescara|Friuli|Bologna
-Di dove è tipico questo dolce delle feste: i purceddhruzzi?|Puglia|Reggio Emilia|Perugia|Trento
-Di dove è tipico questo dolce delle feste: il parrozzo?|Pescara|Brescia|Genova|Siena
-Di dove è tipico questo dolce delle feste: il pangiallo?|Roma|Trento|Valtellina|Ferrara
-Di dove è tipico questo dolce delle feste: la bisciola?|Valtellina|Ferrara|Reggio Emilia|Verona
-Di dove è tipico questo dolce delle feste: il nadalin?|Verona|Cremona|Friuli|Perugia
-Di dove è tipico questo dolce delle feste: il certosino?|Bologna|Sicilia|Perugia|Puglia
-Di dove è tipico questo dolce delle feste: la gubana?|Friuli|Pescara|Sicilia|Valtellina
-Di dove è tipico questo dolce delle feste: il bossolà?|Brescia|Trento|Cremona|Verona
-Di dove è tipico questo dolce delle feste: il torciglione?|Perugia|Milano|Napoli|Verona
-Di dove è tipico questo dolce delle feste: la pitta 'mpigliata?|Calabria|Milano|Genova|Valtellina`,
+Di dove è tipico questo dolce delle feste: il panettone?|Milano|Napoli|Cremona|Sicilia
+Di dove è tipico questo dolce delle feste: il pandoro?|Verona|Trento|Milano|Roma
+Di dove è tipico questo dolce delle feste: gli struffoli?|Napoli|Sicilia|Friuli|Cremona
+Di dove è tipico questo dolce delle feste: il panforte?|Siena|Bologna|Puglia|Genova
+Di dove è tipico questo dolce delle feste: il torrone classico?|Cremona|Valtellina|Trento|Calabria
+Di dove è tipico questo dolce delle feste: il pandolce?|Genova|Puglia|Napoli|Bologna
+Di dove è tipico questo dolce delle feste: i ricciarelli?|Siena|Puglia|Genova|Trento
+Di dove è tipico questo dolce delle feste: lo zelten?|Trento|Napoli|Siena|Puglia
+Di dove è tipico questo dolce delle feste: i roccocò?|Napoli|Perugia|Roma|Brescia
+Di dove è tipico questo dolce delle feste: i mustaccioli napoletani?|Napoli|Trento|Genova|Pescara
+Di dove è tipico questo dolce delle feste: il buccellato di fichi?|Sicilia|Verona|Friuli|Milano
+Di dove è tipico questo dolce delle feste: le cartellate?|Puglia|Sicilia|Napoli|Friuli
+Di dove è tipico questo dolce delle feste: i purceddhruzzi?|Puglia|Cremona|Calabria|Milano
+Di dove è tipico questo dolce delle feste: il parrozzo?|Pescara|Roma|Siena|Valtellina
+Di dove è tipico questo dolce delle feste: il pangiallo?|Roma|Cremona|Sicilia|Puglia
+Di dove è tipico questo dolce delle feste: la bisciola?|Valtellina|Roma|Milano|Pescara
+Di dove è tipico questo dolce delle feste: il nadalin?|Verona|Cremona|Valtellina|Brescia
+Di dove è tipico questo dolce delle feste: il certosino?|Bologna|Puglia|Verona|Perugia
+Di dove è tipico questo dolce delle feste: la gubana?|Friuli|Cremona|Siena|Calabria
+Di dove è tipico questo dolce delle feste: il bossolà?|Brescia|Roma|Perugia|Puglia
+Di dove è tipico questo dolce delle feste: il torciglione?|Perugia|Cremona|Friuli|Puglia
+Di dove è tipico questo dolce delle feste: la pitta 'mpigliata?|Calabria|Genova|Napoli|Brescia`,
 "Tavole di Natale nel mondo":`
-In quale Paese è tradizione natalizia il pudding flambé?|Regno Unito|Giappone|Filippine|Venezuela
-In quale Paese è tradizione natalizia lo Stollen?|Germania|Giappone|Regno Unito|Ungheria
-In quale Paese è tradizione natalizia la bûche de Noël?|Francia|Filippine|Venezuela|Giappone
-In quale Paese è tradizione natalizia il turrón?|Spagna|Ucraina|Messico|Filippine
-In quale Paese è tradizione natalizia il secchiello di pollo fritto?|Giappone|Norvegia|Polonia|Ucraina
-In quale Paese è tradizione natalizia il roscón de Reyes?|Spagna|Islanda|Messico|Belgio
-In quale Paese è tradizione natalizia il bacalhau con patate della Vigilia?|Portogallo|Grecia|Ucraina|Polonia
-In quale Paese è tradizione natalizia il barszcz con i ravioli uszka?|Polonia|Regno Unito|Messico|Svezia
-In quale Paese è tradizione natalizia le tredici portate dolci della Provenza?|Francia|Polonia|Ucraina|Filippine
-In quale Paese è tradizione natalizia il lutefisk?|Norvegia|Danimarca|Spagna|Venezuela
-In quale Paese è tradizione natalizia i pepparkakor e la festa di Santa Lucia?|Svezia|Messico|Grecia|Germania
-In quale Paese è tradizione natalizia le melomakarona?|Grecia|Giappone|Venezuela|Romania
-In quale Paese è tradizione natalizia le hallacas?|Venezuela|Polonia|Svezia|Romania
-In quale Paese è tradizione natalizia le posadas?|Messico|Francia|Belgio|Regno Unito
-In quale Paese è tradizione natalizia il lechón e le lanterne parol?|Filippine|Ungheria|Portogallo|Messico
-In quale Paese è tradizione natalizia il risalamande, riso dolce con una mandorla nascosta?|Danimarca|Filippine|Regno Unito|Ungheria
-In quale Paese è tradizione natalizia il cougnou a forma di Gesù Bambino?|Belgio|Islanda|Ungheria|Norvegia
-In quale Paese è tradizione natalizia i dodici piatti senza carne della Vigilia, con la kutia?|Ucraina|Portogallo|Francia|Belgio
-In quale Paese è tradizione natalizia il hangikjöt, agnello affumicato?|Islanda|Grecia|Germania|Giamaica
-In quale Paese è tradizione natalizia il cozonac?|Romania|Germania|Ungheria|Islanda
-In quale Paese è tradizione natalizia il beigli ai semi di papavero?|Ungheria|Germania|Islanda|Romania
-In quale Paese è tradizione natalizia la black cake al rum?|Giamaica|Ungheria|Spagna|Ucraina
-In quale Paese è tradizione natalizia la barca di Natale illuminata?|Grecia|Ucraina|Germania|Venezuela
-In quale Paese è tradizione natalizia la capra di paglia di Gävle?|Svezia|Venezuela|Portogallo|Islanda
-In quale Paese è tradizione natalizia il ceppo che si bastona, Tió de Nadal?|Spagna|Giappone|Islanda|Portogallo`,
+In quale Paese è tradizione natalizia il pudding flambé?|Regno Unito|Spagna|Svezia|Grecia
+In quale Paese è tradizione natalizia lo Stollen?|Germania|Portogallo|Venezuela|Spagna
+In quale Paese è tradizione natalizia la bûche de Noël?|Francia|Giappone|Messico|Norvegia
+In quale Paese è tradizione natalizia il turrón?|Spagna|Portogallo|Romania|Regno Unito
+In quale Paese è tradizione natalizia il secchiello di pollo fritto?|Giappone|Polonia|Ungheria|Messico
+In quale Paese è tradizione natalizia il roscón de Reyes?|Spagna|Svezia|Polonia|Islanda
+In quale Paese è tradizione natalizia il bacalhau con patate della Vigilia?|Portogallo|Regno Unito|Danimarca|Venezuela
+In quale Paese è tradizione natalizia il barszcz con i ravioli uszka?|Polonia|Germania|Messico|Regno Unito
+In quale Paese è tradizione natalizia le tredici portate dolci della Provenza?|Francia|Venezuela|Giappone|Grecia
+In quale Paese è tradizione natalizia i pepparkakor e la festa di Santa Lucia?|Svezia|Filippine|Grecia|Portogallo
+In quale Paese è tradizione natalizia le melomakarona?|Grecia|Francia|Regno Unito|Ungheria
+In quale Paese è tradizione natalizia le hallacas?|Venezuela|Messico|Svezia|Filippine
+In quale Paese è tradizione natalizia le posadas?|Messico|Filippine|Francia|Germania
+In quale Paese è tradizione natalizia il lechón e le lanterne parol?|Filippine|Belgio|Messico|Polonia
+In quale Paese è tradizione natalizia il risalamande, riso dolce con una mandorla nascosta?|Danimarca|Islanda|Filippine|Germania
+In quale Paese è tradizione natalizia il cougnou a forma di Gesù Bambino?|Belgio|Ungheria|Svezia|Portogallo
+In quale Paese è tradizione natalizia il hangikjöt, agnello affumicato?|Islanda|Portogallo|Danimarca|Grecia
+In quale Paese è tradizione natalizia il cozonac?|Romania|Spagna|Francia|Regno Unito
+In quale Paese è tradizione natalizia il beigli ai semi di papavero?|Ungheria|Romania|Giamaica|Portogallo
+In quale Paese è tradizione natalizia la black cake al rum?|Giamaica|Grecia|Belgio|Portogallo
+In quale Paese è tradizione natalizia la barca di Natale illuminata?|Grecia|Danimarca|Portogallo|Germania
+In quale Paese è tradizione natalizia la capra di paglia di Gävle?|Svezia|Filippine|Grecia|Venezuela
+In quale Paese è tradizione natalizia il ceppo che si bastona, Tió de Nadal?|Spagna|Venezuela|Islanda|Danimarca`,
 "Film di Natale: di che film si parla?":`
-Di quale film di Natale si tratta: un poliziotto affronta i terroristi in un grattacielo la Vigilia?|Die Hard - Trappola di cristallo|Santa Clause|Una poltrona per due|Klaus
-Di quale film di Natale si tratta: dieci storie d'amore a Londra sotto Natale?|Love Actually|Gremlins|Batman - Il ritorno|A Christmas Story
-Di quale film di Natale si tratta: un angelo mostra a George come sarebbe il mondo senza di lui?|La vita è meravigliosa|A Christmas Story|Nightmare Before Christmas|Il Grinch
-Di quale film di Natale si tratta: un ricco e un mendicante si scambiano la vita?|Una poltrona per due|Nightmare Before Christmas|Polar Express|Frozen
-Di quale film di Natale si tratta: dei mostriciattoli da non bagnare mai?|Gremlins|Parenti serpenti|Elf|Natale in casa Cupiello
-Di quale film di Natale si tratta: un uomo indossa il vestito e diventa Babbo Natale?|Santa Clause|Batman - Il ritorno|Polar Express|Miracolo nella 34ª strada
-Di quale film di Natale si tratta: Luca Cupiello e il presepe?|Natale in casa Cupiello|Mamma, ho perso l'aereo|Love Actually|Una poltrona per due
-Di quale film di Natale si tratta: Ralphie sogna un fucile ad aria compressa?|A Christmas Story|Natale in casa Cupiello|Gremlins|Miracolo nella 34ª strada
-Di quale film di Natale si tratta: due donne si scambiano casa per le feste?|L'amore non va in vacanza|Polar Express|Elf|La vita è meravigliosa
-Di quale film di Natale si tratta: un padre cerca disperatamente il pupazzo Turbo Man?|Una promessa è una promessa|Mamma, ho perso l'aereo|Polar Express|Die Hard - Trappola di cristallo
-Di quale film di Natale si tratta: un postino e un falegname solitario inventano Babbo Natale?|Klaus|L'amore non va in vacanza|Santa Clause|Die Hard - Trappola di cristallo
-Di quale film di Natale si tratta: tre orfani e un pinguino rubato nel Natale di Gotham?|Batman - Il ritorno|Parenti serpenti|Die Hard - Trappola di cristallo|Una promessa è una promessa
-Di quale film di Natale si tratta: un giorno di processo per dimostrare che Kris Kringle è vero?|Miracolo nella 34ª strada|La vita è meravigliosa|Natale in casa Cupiello|Parenti serpenti
-Di quale film di Natale si tratta: un pranzo di famiglia finisce con il gas in Abruzzo?|Parenti serpenti|Gremlins|Frozen|Die Hard - Trappola di cristallo
-Di quale film di Natale si tratta: poker e partite truccate tra amici la notte di Natale?|Regalo di Natale|Natale in casa Cupiello|Klaus|Batman - Il ritorno
-*Di quale film di Natale si tratta: un bambino resta solo e mette trappole ai ladri?|Mamma, ho perso l'aereo|Miracolo nella 34ª strada|Una promessa è una promessa|Una poltrona per due
-*Di quale film di Natale si tratta: un mostro verde ruba i regali?|Il Grinch|Nightmare Before Christmas|Una poltrona per due|Una promessa è una promessa
-*Di quale film di Natale si tratta: un treno porta i bambini al Polo Nord?|Polar Express|Parenti serpenti|Regalo di Natale|La vita è meravigliosa
-*Di quale film di Natale si tratta: Jack Skeletron scopre il Natale?|Nightmare Before Christmas|Una promessa è una promessa|Mamma, ho perso l'aereo|Il Grinch
-*Di quale film di Natale si tratta: due sorelle e un pupazzo di neve in un regno ghiacciato?|Frozen|Santa Clause|Mamma, ho perso l'aereo|Elf
-*Di quale film di Natale si tratta: un uomo cresciuto tra gli elfi va a New York?|Elf|Santa Clause|Una poltrona per due|Die Hard - Trappola di cristallo`,
+Di quale film di Natale si tratta: un poliziotto affronta i terroristi in un grattacielo la Vigilia?|Die Hard - Trappola di cristallo|Miracolo nella 34ª strada|A Christmas Story|Love Actually
+Di quale film di Natale si tratta: tante storie d'amore intrecciate a Londra sotto Natale?|Love Actually|Frozen|Miracolo nella 34ª strada|Il Grinch
+Di quale film di Natale si tratta: un angelo mostra a George come sarebbe il mondo senza di lui?|La vita è meravigliosa|Parenti serpenti|Regalo di Natale|Una promessa è una promessa
+Di quale film di Natale si tratta: un ricco e un mendicante si scambiano la vita?|Una poltrona per due|Parenti serpenti|Frozen|Love Actually
+Di quale film di Natale si tratta: dei mostriciattoli da non bagnare mai?|Gremlins|Die Hard - Trappola di cristallo|L'amore non va in vacanza|La vita è meravigliosa
+Di quale film di Natale si tratta: un uomo indossa il vestito e diventa Babbo Natale?|Santa Clause|Mamma, ho perso l'aereo|Una promessa è una promessa|Elf
+Di quale film di Natale si tratta: Ralphie sogna un fucile ad aria compressa?|A Christmas Story|Elf|Il Grinch|Klaus
+Di quale film di Natale si tratta: due donne si scambiano casa per le feste?|L'amore non va in vacanza|Die Hard - Trappola di cristallo|Elf|Una promessa è una promessa
+Di quale film di Natale si tratta: un padre cerca disperatamente il pupazzo Turbo Man?|Una promessa è una promessa|Elf|Frozen|Die Hard - Trappola di cristallo
+Di quale film di Natale si tratta: un postino e un falegname solitario inventano Babbo Natale?|Klaus|Nightmare Before Christmas|Il Grinch|Parenti serpenti
+Di quale film di Natale si tratta: un giorno di processo per dimostrare che Kris Kringle è vero?|Miracolo nella 34ª strada|Polar Express|La vita è meravigliosa|Santa Clause
+Di quale film di Natale si tratta: un pranzo di famiglia finisce con il gas in Abruzzo?|Parenti serpenti|Elf|Love Actually|Mamma, ho perso l'aereo
+Di quale film di Natale si tratta: poker e partite truccate tra amici la notte di Natale?|Regalo di Natale|Polar Express|Parenti serpenti|A Christmas Story
+*Di quale film di Natale si tratta: un bambino resta solo e mette trappole ai ladri?|Mamma, ho perso l'aereo|Die Hard - Trappola di cristallo|A Christmas Story|Regalo di Natale
+*Di quale film di Natale si tratta: un mostro verde ruba i regali?|Il Grinch|Gremlins|Elf|Santa Clause
+*Di quale film di Natale si tratta: un treno porta i bambini al Polo Nord?|Polar Express|Nightmare Before Christmas|Una poltrona per due|Gremlins
+*Di quale film di Natale si tratta: Jack Skeletron scopre il Natale?|Nightmare Before Christmas|Klaus|Una promessa è una promessa|Elf
+*Di quale film di Natale si tratta: due sorelle e un pupazzo di neve in un regno ghiacciato?|Frozen|A Christmas Story|Una poltrona per due|Il Grinch
+*Di quale film di Natale si tratta: un uomo cresciuto tra gli elfi va a New York?|Elf|Love Actually|Parenti serpenti|Una promessa è una promessa`,
 "Canzoni di Natale: chi le canta?":`
-Chi ha portato al successo "White Christmas"?|Bing Crosby|Paul McCartney|Mariah Carey|Bobby Helms
-Chi ha portato al successo "Feliz Navidad"?|José Feliciano|Bobby Helms|Kelly Clarkson|Wham!
-Chi ha portato al successo "A Natale puoi"?|Alicia|Slade|Queen|Chris Rea
-Chi ha portato al successo "Santa Tell Me"?|Ariana Grande|Kelly Clarkson|Chris Rea|José Feliciano
-Chi ha portato al successo "Rockin' Around the Christmas Tree"?|Brenda Lee|John Lennon|Ariana Grande|Slade
-Chi ha portato al successo "Driving Home for Christmas"?|Chris Rea|Bobby Helms|José Feliciano|Band Aid
-Chi ha portato al successo "Jingle Bell Rock"?|Bobby Helms|Alicia|Chris Rea|Ariana Grande
-Chi ha portato al successo "Underneath the Tree"?|Kelly Clarkson|John Lennon|Bobby Helms|Queen
-Chi ha portato al successo "Wonderful Christmastime"?|Paul McCartney|Alicia|Wham!|Bobby Helms
-Chi ha portato al successo "Blue Christmas"?|Elvis Presley|Paul McCartney|Kelly Clarkson|Alicia
-Chi ha portato al successo "Santa Baby"?|Eartha Kitt|Queen|Bing Crosby|Bobby Helms
-Chi ha portato al successo "Fairytale of New York"?|The Pogues|Eartha Kitt|Band Aid|Bobby Helms
-Chi ha portato al successo "Merry Xmas Everybody"?|Slade|Mariah Carey|Kelly Clarkson|The Pretenders
-Chi ha portato al successo "Thank God It's Christmas"?|Queen|Alicia|Eartha Kitt|Elvis Presley
-Chi ha portato al successo "Do They Know It's Christmas?"?|Band Aid|Brenda Lee|Wham!|Chris Rea
-Chi ha portato al successo "2000 Miles"?|The Pretenders|Brenda Lee|Bobby Helms|Chris Rea
-Chi ha portato al successo "Step into Christmas"?|Elton John|Chris Rea|Brenda Lee|Band Aid`,
+Chi ha portato al successo "White Christmas"?|Bing Crosby|José Feliciano|Paul McCartney|Mariah Carey
+Chi ha portato al successo "Feliz Navidad"?|José Feliciano|Brenda Lee|John Lennon|Queen
+Chi ha portato al successo "Santa Tell Me"?|Ariana Grande|José Feliciano|The Pretenders|Wham!
+Chi ha portato al successo "Rockin' Around the Christmas Tree"?|Brenda Lee|The Pogues|Wham!|José Feliciano
+Chi ha portato al successo "Driving Home for Christmas"?|Chris Rea|Paul McCartney|Ariana Grande|Queen
+Chi ha portato al successo "Jingle Bell Rock"?|Bobby Helms|Ariana Grande|Paul McCartney|John Lennon
+Chi ha portato al successo "Underneath the Tree"?|Kelly Clarkson|The Pogues|Chris Rea|The Pretenders
+Chi ha portato al successo "Wonderful Christmastime"?|Paul McCartney|Queen|The Pogues|Bing Crosby
+Chi ha portato al successo "Blue Christmas"?|Elvis Presley|Kelly Clarkson|Slade|Bobby Helms
+Chi ha portato al successo "Santa Baby"?|Eartha Kitt|John Lennon|Wham!|Paul McCartney
+Chi ha portato al successo "Fairytale of New York"?|The Pogues|Ariana Grande|The Pretenders|Queen
+Chi ha portato al successo "Merry Xmas Everybody"?|Slade|Bing Crosby|José Feliciano|Mariah Carey
+Chi ha portato al successo "Thank God It's Christmas"?|Queen|Elvis Presley|Mariah Carey|Kelly Clarkson
+Chi ha portato al successo "Do They Know It's Christmas?"?|Band Aid|Mariah Carey|Bing Crosby|The Pretenders
+Chi ha portato al successo "2000 Miles"?|The Pretenders|Band Aid|Eartha Kitt|Bobby Helms
+Chi ha portato al successo "Step into Christmas"?|Elton John|Paul McCartney|The Pogues|Kelly Clarkson`,
 "Date delle feste":`
-In quale giorno cade l'Immacolata Concezione?|8 dicembre|6 dicembre|13 dicembre|24 dicembre
-In quale giorno cade Santa Lucia?|13 dicembre|6 gennaio|15 febbraio|8 dicembre
-In quale giorno cade San Nicola?|6 dicembre|17 gennaio|6 gennaio|31 dicembre
-In quale giorno cade Sant'Ambrogio?|7 dicembre|13 dicembre|25 dicembre|1 gennaio
-In quale giorno cade Sant'Antonio Abate, che chiude le feste in molti paesi?|17 gennaio|25 dicembre|13 dicembre|1 gennaio
-In quale giorno cade la Candelora?|2 febbraio|31 dicembre|25 dicembre|6 gennaio
-In quale giorno cade i Santi Innocenti?|28 dicembre|15 febbraio|1 gennaio|17 gennaio
-In quale giorno cade Santa Barbara?|4 dicembre|24 dicembre|17 gennaio|26 dicembre
-In quale giorno cade i Santi Faustino e Giovita, patroni di Brescia?|15 febbraio|25 dicembre|7 dicembre|17 gennaio
-*In quale giorno cade Natale?|25 dicembre|31 dicembre|26 dicembre|17 gennaio
-*In quale giorno cade la Vigilia di Natale?|24 dicembre|15 febbraio|26 dicembre|6 dicembre
-*In quale giorno cade Capodanno?|1 gennaio|26 dicembre|17 gennaio|24 dicembre
-*In quale giorno cade l'Epifania?|6 gennaio|26 dicembre|7 dicembre|31 dicembre
-*In quale giorno cade San Silvestro?|31 dicembre|15 febbraio|17 gennaio|1 gennaio
-*In quale giorno cade Santo Stefano, il giorno dopo Natale?|26 dicembre|31 dicembre|13 dicembre|15 febbraio`,
+In quale giorno cade l'Immacolata Concezione?|8 dicembre|24 dicembre|2 febbraio|17 gennaio
+In quale giorno cade Santa Lucia?|13 dicembre|6 dicembre|25 dicembre|17 gennaio
+In quale giorno cade San Nicola?|6 dicembre|31 dicembre|15 febbraio|24 dicembre
+In quale giorno cade Sant'Ambrogio?|7 dicembre|2 febbraio|28 dicembre|31 dicembre
+In quale giorno cade Sant'Antonio Abate, che chiude le feste in molti paesi?|17 gennaio|25 dicembre|8 dicembre|28 dicembre
+In quale giorno cade la Candelora?|2 febbraio|25 dicembre|1 gennaio|31 dicembre
+In quale giorno cade i Santi Innocenti?|28 dicembre|17 gennaio|4 dicembre|26 dicembre
+In quale giorno cade Santa Barbara?|4 dicembre|6 gennaio|8 dicembre|17 gennaio
+In quale giorno cade i Santi Faustino e Giovita, patroni di Brescia?|15 febbraio|25 dicembre|6 gennaio|26 dicembre
+*In quale giorno cade Natale?|25 dicembre|15 febbraio|24 dicembre|6 dicembre
+*In quale giorno cade la Vigilia di Natale?|24 dicembre|25 dicembre|7 dicembre|1 gennaio
+*In quale giorno cade Capodanno?|1 gennaio|15 febbraio|4 dicembre|31 dicembre
+*In quale giorno cade l'Epifania?|6 gennaio|17 gennaio|2 febbraio|4 dicembre
+*In quale giorno cade San Silvestro?|31 dicembre|25 dicembre|24 dicembre|6 gennaio
+*In quale giorno cade Santo Stefano, il giorno dopo Natale?|26 dicembre|24 dicembre|8 dicembre|28 dicembre`,
 "Natale per i più piccoli":`
-*Che cosa si appende all'albero di Natale?|Le palline|Le lucine|Un berretto rosso|Latte e biscotti
-*Dove si mettono i regali la notte di Natale?|Sotto l'albero|Le palline|I campanelli|Latte e biscotti
-*Che cosa lasci a Babbo Natale vicino al camino?|Latte e biscotti|L'abete|La barba bianca|Una finestrella
-*Che forma ha il bastoncino di zucchero di Natale?|Quella di un uncino|Le palline|In una capanna|Le lucine
-*Che verso fa Babbo Natale quando ride?|Oh oh oh|Un berretto rosso|Sotto l'albero|Quella di un uncino
-*Quale animale tira la slitta?|La renna|I pacchetti|L'abete|Un berretto rosso
-*Che cosa indossa Babbo Natale sulla testa?|Un berretto rosso|Con la neve|L'abete|Le lucine
-*Con che cosa si fa il pupazzo di neve?|Con la neve|I pacchetti|La renna|La barba bianca
-*Che cosa apri ogni giorno di dicembre nel calendario dell'Avvento?|Una finestrella|Le palline|Latte e biscotti|Quella di un uncino
-*Dove nasce Gesù nel presepe?|In una capanna|Le lucine|L'abete|I campanelli
-*Che cosa si accende sull'albero la sera?|Le lucine|I campanelli|Un berretto rosso|I pacchetti
-*Che cosa suona sulla slitta di Babbo Natale?|I campanelli|In una capanna|Le palline|Con la neve
-*Quale pianta diventa albero di Natale?|L'abete|I campanelli|I pacchetti|Con la neve
-*Che cosa ha Babbo Natale sul viso?|La barba bianca|Con la neve|Oh oh oh|Le lucine
-*Che cosa si scarta la mattina di Natale?|I pacchetti|In una capanna|Con la neve|Sotto l'albero`,
+*Dove si mettono i regali la notte di Natale?|Sotto l'albero|Nel frigorifero|Nella lavatrice|Sul tetto
+*Che cosa si lascia a Babbo Natale vicino al camino?|Latte e biscotti|Una bicicletta|I compiti|Un ombrello
+*Che cosa dice Babbo Natale quando ride?|Oh oh oh|Ih ih ih|Bau bau|Coccodè
+*Che cosa indossa Babbo Natale sulla testa?|Un berretto rosso|Un casco da moto|Una corona|Un cappello di paglia
+*Con che cosa si fa il pupazzo di neve?|Con la neve|Con la sabbia|Con il pane|Con la carta
+*Che cosa si apre ogni giorno di dicembre nel calendario dell'Avvento?|Una finestrella|Un ombrello|Un rubinetto|Una valigia
+*Che cosa si accende sull'albero la sera?|Le lucine|Il forno|La televisione|Il motore
+*Quale pianta si usa di solito come albero di Natale?|L'abete|La palma|Il cactus|Il melo
+*Che cosa ha Babbo Natale sul viso?|La barba bianca|Gli occhiali da sole|I baffi verdi|Una maschera
+*Quanti giorni passano dalla Vigilia a Natale?|Uno|Cinque|Dieci|Trenta
+*In quale mese è Natale?|Dicembre|Agosto|Maggio|Ottobre
+*Da dove scende Babbo Natale per entrare in casa?|Dal camino|Dal rubinetto|Dal frigorifero|Dalla cassetta della posta`,
 "Tradizioni d'Italia":`
-Dove si svolge questa tradizione: i mercatini in Piazza Walther?|Bolzano|Napoli|Agnone|Matera
-Dove si svolge questa tradizione: l'albero di Natale luminoso più grande del mondo sul monte Ingino?|Gubbio|Salerno|Torino|Greccio
-Dove si svolge questa tradizione: la via dei presepi, San Gregorio Armeno?|Napoli|Salerno|Torino|Verona e Brescia
-Dove si svolge questa tradizione: i Krampus che sfilano per le strade?|Alto Adige|Gubbio|Roma|Verona e Brescia
-Dove si svolge questa tradizione: la festa di Santa Lucia che porta i doni?|Verona e Brescia|Fara Filiorum Petri|Monte Amiata|Urbania
-Dove si svolge questa tradizione: la fiera "Oh bej! Oh bej!"?|Milano|Agnone|Matera|Urbania
-Dove si svolge questa tradizione: il corteo storico dei Re Magi in piazza Duomo da Sant'Eustorgio?|Milano|Torino|Urbania|Fara Filiorum Petri
-Dove si svolge questa tradizione: il presepe vivente nei Sassi?|Matera|Roma|Venezia|Gubbio
-Dove si svolge questa tradizione: il presepe vivente nato con San Francesco?|Greccio|Roma|Napoli|Venezia
-Dove si svolge questa tradizione: la Befana di Piazza Navona?|Roma|Novoli|Matera|Fara Filiorum Petri
-Dove si svolge questa tradizione: la Befana ufficiale con la sua casa?|Urbania|Fara Filiorum Petri|Napoli|Verona e Brescia
-Dove si svolge questa tradizione: i pignarûl, i grandi falò dell'Epifania?|Friuli|Laveno Mombello|Torino|Bolzano
-Dove si svolge questa tradizione: la regata delle Befane sul Canal Grande?|Venezia|Alto Adige|Torino|Napoli
-Dove si svolge questa tradizione: le Luci d'Artista sul mare della Campania?|Salerno|Roma|Torino|Bolzano
-Dove si svolge questa tradizione: le Luci d'Artista sotto la Mole?|Torino|Matera|Laveno Mombello|Urbania
-Dove si svolge questa tradizione: la 'Ndocciata, sfilata di torce?|Agnone|Alto Adige|Napoli|Laveno Mombello
-Dove si svolge questa tradizione: le Farchie?|Fara Filiorum Petri|Napoli|Milano|Torino
-Dove si svolge questa tradizione: la Focara, il falò gigante?|Novoli|Napoli|Laveno Mombello|Verona e Brescia
-Dove si svolge questa tradizione: le fiaccole di Abbadia San Salvatore?|Monte Amiata|Fara Filiorum Petri|Roma|Venezia
-Dove si svolge questa tradizione: il presepe sommerso nel lago davanti al paese?|Laveno Mombello|Venezia|Greccio|Matera`,
+Dove si svolge questa tradizione: i mercatini in Piazza Walther?|Bolzano|Torino|Monte Amiata|Agnone
+Dove si svolge questa tradizione: l'albero di Natale luminoso più grande del mondo sul monte Ingino?|Gubbio|Monte Amiata|Verona e Brescia|Novoli
+Dove si svolge questa tradizione: la via dei presepi, San Gregorio Armeno?|Napoli|Gubbio|Torino|Novoli
+Dove si svolge questa tradizione: la festa di Santa Lucia che porta i doni?|Verona e Brescia|Roma|Matera|Bolzano
+Dove si svolge questa tradizione: la fiera "Oh bej! Oh bej!"?|Milano|Torino|Verona e Brescia|Gubbio
+Dove si svolge questa tradizione: il corteo storico dei Re Magi in piazza Duomo da Sant'Eustorgio?|Milano|Monte Amiata|Laveno Mombello|Bolzano
+Dove si svolge questa tradizione: il presepe vivente nei Sassi?|Matera|Urbania|Fara Filiorum Petri|Salerno
+Dove si svolge questa tradizione: il presepe vivente nato con San Francesco?|Greccio|Agnone|Fara Filiorum Petri|Friuli
+Dove si svolge questa tradizione: la Befana di Piazza Navona?|Roma|Gubbio|Novoli|Torino
+Dove si svolge questa tradizione: la Befana ufficiale con la sua casa?|Urbania|Bolzano|Torino|Roma
+Dove si svolge questa tradizione: i pignarûl, i grandi falò dell'Epifania?|Friuli|Urbania|Monte Amiata|Roma
+Dove si svolge questa tradizione: la regata delle Befane sul Canal Grande?|Venezia|Verona e Brescia|Urbania|Novoli
+Dove si svolge questa tradizione: le Luci d'Artista sul mare della Campania?|Salerno|Novoli|Agnone|Venezia
+Dove si svolge questa tradizione: le Luci d'Artista sotto la Mole?|Torino|Roma|Matera|Agnone
+Dove si svolge questa tradizione: la 'Ndocciata, sfilata di torce?|Agnone|Venezia|Gubbio|Greccio
+Dove si svolge questa tradizione: le Farchie?|Fara Filiorum Petri|Monte Amiata|Laveno Mombello|Urbania
+Dove si svolge questa tradizione: la Focara, il falò gigante?|Novoli|Matera|Torino|Monte Amiata
+Dove si svolge questa tradizione: le fiaccole di Abbadia San Salvatore?|Monte Amiata|Agnone|Friuli|Milano
+Dove si svolge questa tradizione: il presepe sommerso nel lago davanti al paese?|Laveno Mombello|Venezia|Roma|Agnone`,
 "Santi, simboli e curiosità":`
 Chi, secondo il Vangelo, annunciò a Maria la nascita di Gesù?|L'arcangelo Gabriele|San Giuseppe|Re Erode|San Pietro
 Quali tre doni portarono i Magi?|Oro, incenso e mirra|Oro, argento e bronzo|Pane, vino e olio|Seta, spezie e miele
@@ -323,8 +311,26 @@ Che cosa dice chi stappa lo spumante a mezzanotte del 31 dicembre?|Buon anno|Buo
 Quale notte arriva la Befana?|Tra il 5 e il 6 gennaio|Tra il 24 e il 25 dicembre|Tra il 31 dicembre e il 1 gennaio|Tra il 12 e il 13 dicembre
 *Con quale verdura si fa spesso il naso del pupazzo di neve?|Una carota|Una zucchina|Una cipolla|Un pomodoro
 *Di che colore è il naso della renna Rudolph?|Rosso|Blu|Verde|Giallo
-*In quale stagione comincia l'anno nuovo in Italia?|Inverno|Estate|Primavera|Autunno
-*Quante punte ha di solito la stella che si disegna sull'albero?|Cinque|Due|Tre|Dieci`}},
+*In quale stagione comincia l'anno nuovo in Italia?|Inverno|Estate|Primavera|Autunno`,
+"Natale: lo sai?":`
+Quanti giorni ha il mese di dicembre?|31|30|28|29
+Come si chiama la notte del 31 dicembre?|San Silvestro|San Lorenzo|San Valentino|San Martino
+Quale festa si celebra il 1° gennaio?|Capodanno|Epifania|Santo Stefano|Immacolata
+In quale periodo si aprono le finestrelle del calendario?|Avvento|Quaresima|Carnevale|Ferragosto
+Con che cosa si vince il premio più grande alla tombola?|Tombola|Ambo|Terno|Quaterna
+Nella tombola, come si chiama la fila di due numeri?|Ambo|Terno|Quaterna|Cinquina
+Nella tombola, quanti numeri servono per fare cinquina?|Cinque|Quattro|Sei|Tre
+Nella smorfia napoletana, che cosa indica il 25?|Natale|La paura|Le gambe delle donne|La disgrazia
+Nella smorfia napoletana, che cosa indica il 90?|La paura|Natale|Il sangue|L'Italia
+Nella smorfia napoletana, che cosa indica il 77?|Le gambe delle donne|Il vino|La mamma|Il mare
+Nella smorfia napoletana, che cosa indica il 33?|Gli anni di Cristo|Il coltello|Il caffè|Il morto
+Nella smorfia napoletana, che cosa indica il 17?|La disgrazia|La fortuna|Il pane|La sposa
+Nella smorfia napoletana, che cosa indica il 48?|Il morto che parla|Il neonato|Il soldato|La candela
+Nella smorfia napoletana, che cosa indica il 71?|L'uomo di poco conto|La gatta|Il giardino|La cantina
+Dopo quanti giorni da Natale arriva l'Epifania?|Dodici|Sette|Dieci|Quindici
+In quale mese si festeggia San Nicola?|Dicembre|Novembre|Gennaio|Febbraio
+In quale Paese è nata l'usanza della corona dell'Avvento con le candele?|Germania|Spagna|Irlanda|Grecia
+In quale regione francese si trova Strasburgo con il suo celebre mercatino?|Alsazia|Provenza|Bretagna|Normandia`}},
 
 {cat:"Cinema e TV", ico:"🎬", temi:{
 "Cinema italiano":`
@@ -449,204 +455,203 @@ Chi diresse "Il settimo sigillo"?|Ingmar Bergman|Carl Theodor Dreyer|Andrej Tark
 Chi diresse "I sette samurai"?|Akira Kurosawa|Yasujirō Ozu|Kenji Mizoguchi|Takeshi Kitano
 Con quale film Elio Petri vinse l'Oscar per il miglior film straniero?|Indagine su un cittadino al di sopra di ogni sospetto|La classe operaia va in paradiso|Todo modo|A ciascuno il suo`,
 "Registi e film":`
-Chi ha diretto "Il gladiatore"?|Ridley Scott|Dino Risi|Alfred Hitchcock|David Lean
-Chi ha diretto "Jurassic Park"?|Steven Spielberg|Sidney Lumet|David Lean|Ettore Scola
-Chi ha diretto "Avatar"?|James Cameron|Mario Monicelli|Mel Gibson|Michael Curtiz
-Chi ha diretto "Guerre stellari"?|George Lucas|James Cameron|Dario Argento|Francis Ford Coppola
-Chi ha diretto "Psyco"?|Alfred Hitchcock|Michael Curtiz|Billy Wilder|Roman Polański
-Chi ha diretto "Il grande dittatore"?|Charlie Chaplin|Roberto Rossellini|Nanni Moretti|Robert Zemeckis
-Chi ha diretto "Il Signore degli Anelli - La Compagnia dell'Anello"?|Peter Jackson|Alfred Hitchcock|Mario Monicelli|Quentin Tarantino
-Chi ha diretto "Il padrino"?|Francis Ford Coppola|Michelangelo Antonioni|Stanley Kubrick|Billy Wilder
-Chi ha diretto "Shining"?|Stanley Kubrick|Dario Argento|Peter Weir|Paolo Sorrentino
-Chi ha diretto "Ritorno al futuro"?|Robert Zemeckis|Charlie Chaplin|George Lucas|Sidney Lumet
-Chi ha diretto "Il silenzio degli innocenti"?|Jonathan Demme|Mario Monicelli|Peter Jackson|Luchino Visconti
-Chi ha diretto "Schindler's List"?|Steven Spielberg|Orson Welles|Dino Risi|Francis Ford Coppola
-Chi ha diretto "Inception"?|Christopher Nolan|Paolo Genovese|David Lean|Pier Paolo Pasolini
-Chi ha diretto "Il cavaliere oscuro"?|Christopher Nolan|Pier Paolo Pasolini|Steven Spielberg|Billy Wilder
-Chi ha diretto "Kill Bill"?|Quentin Tarantino|Paolo Genovese|Ferzan Özpetek|Bong Joon-ho
-Chi ha diretto "Blade Runner"?|Ridley Scott|Dario Argento|Ettore Scola|Luchino Visconti
-Chi ha diretto "L'attimo fuggente"?|Peter Weir|Giuseppe Tornatore|Mario Monicelli|Mel Gibson
-Chi ha diretto "Il buono, il brutto, il cattivo"?|Sergio Leone|Charlie Chaplin|Giuseppe Tornatore|Ettore Scola
-Chi ha diretto "C'era una volta in America"?|Sergio Leone|Tim Burton|Mel Gibson|Billy Wilder
-Chi ha diretto "Mamma, ho perso l'aereo"?|Chris Columbus|Charlie Chaplin|Orson Welles|Michelangelo Antonioni
-Chi ha diretto "Edward mani di forbice"?|Tim Burton|Bernardo Bertolucci|Gabriele Salvatores|Francis Ford Coppola
-Chi ha diretto "Il favoloso mondo di Amélie"?|Jean-Pierre Jeunet|Bernardo Bertolucci|Martin Scorsese|James Cameron
-Chi ha diretto "Parasite"?|Bong Joon-ho|Alfred Hitchcock|Tim Burton|Federico Fellini
-Chi ha diretto "Joker"?|Todd Phillips|Martin Scorsese|Frank Darabont|Francis Ford Coppola
-Chi ha diretto "Il miglio verde"?|Frank Darabont|Matteo Garrone|Jonathan Demme|Luchino Visconti
-Chi ha diretto "Braveheart"?|Mel Gibson|Tim Burton|Quentin Tarantino|Peter Jackson
-Chi ha diretto "Il pianista"?|Roman Polański|David Lean|Mel Gibson|Pietro Germi
-Chi ha diretto "8½"?|Federico Fellini|Billy Wilder|Matteo Garrone|Christopher Nolan
-Chi ha diretto "Mediterraneo"?|Gabriele Salvatores|Quentin Tarantino|Stanley Kubrick|Billy Wilder
-Chi ha diretto "Caro diario"?|Nanni Moretti|Chris Columbus|Matteo Garrone|Peter Weir
-Chi ha diretto "La stanza del figlio"?|Nanni Moretti|Steven Spielberg|Roberto Rossellini|Miloš Forman
-Chi ha diretto "Gomorra, il film"?|Matteo Garrone|Peter Weir|Dino Risi|Jonathan Demme
-Chi ha diretto "Le fate ignoranti"?|Ferzan Özpetek|Chris Columbus|Pier Paolo Pasolini|Pietro Germi
-Chi ha diretto "È stata la mano di Dio"?|Paolo Sorrentino|Matteo Garrone|Stanley Kubrick|Tim Burton
-Chi ha diretto "C'è ancora domani"?|Paola Cortellesi|James Cameron|Steven Spielberg|Ferzan Özpetek
-Chi ha diretto "Baarìa"?|Giuseppe Tornatore|Luchino Visconti|Paolo Genovese|Todd Phillips
-Chi ha diretto "Perfetti sconosciuti"?|Paolo Genovese|Frank Darabont|Ettore Scola|James Cameron
-Chi ha diretto "I soliti ignoti"?|Mario Monicelli|Dino Risi|Bong Joon-ho|Luchino Visconti
-Chi ha diretto "Il sorpasso"?|Dino Risi|Ridley Scott|Gabriele Salvatores|Matteo Garrone
-Chi ha diretto "Profondo rosso"?|Dario Argento|Alfred Hitchcock|Peter Weir|Sergio Leone
-Chi ha diretto "Lo chiamavano Trinità..."?|Enzo Barboni|Matteo Garrone|George Lucas|Orson Welles
-Chi ha diretto "Casablanca"?|Michael Curtiz|Mel Gibson|Sidney Lumet|Sergio Leone
-Chi ha diretto "Quarto potere"?|Orson Welles|Quentin Tarantino|David Lean|Tim Burton
-Chi ha diretto "Lawrence d'Arabia"?|David Lean|Stanley Kubrick|Sergio Leone|Michelangelo Antonioni
-Chi ha diretto "A qualcuno piace caldo"?|Billy Wilder|Michelangelo Antonioni|Pietro Germi|Dario Argento
-Chi ha diretto "La parola ai giurati"?|Sidney Lumet|Nanni Moretti|Enzo Barboni|Jonathan Demme
-Chi ha diretto "Qualcuno volò sul nido del cuculo"?|Miloš Forman|Dino Risi|Ridley Scott|Paolo Sorrentino
-Chi ha diretto "Apocalypse Now"?|Francis Ford Coppola|Robert Zemeckis|Chris Columbus|Paolo Genovese
-Chi ha diretto "Taxi Driver"?|Martin Scorsese|Bong Joon-ho|Orson Welles|Todd Phillips
-Chi ha diretto "Il Gattopardo"?|Luchino Visconti|Christopher Nolan|Enzo Barboni|Pier Paolo Pasolini
-Chi ha diretto "Roma città aperta"?|Roberto Rossellini|David Lean|Paola Cortellesi|Sergio Leone
-Chi ha diretto "Accattone"?|Pier Paolo Pasolini|Tim Burton|Billy Wilder|James Cameron
-Chi ha diretto "Blow-Up"?|Michelangelo Antonioni|David Lean|Roberto Rossellini|Ettore Scola
-Chi ha diretto "Ultimo tango a Parigi"?|Bernardo Bertolucci|Charlie Chaplin|Billy Wilder|Bong Joon-ho
-Chi ha diretto "Una giornata particolare"?|Ettore Scola|David Lean|Gabriele Salvatores|Federico Fellini
-Chi ha diretto "Divorzio all'italiana"?|Pietro Germi|Nanni Moretti|Alfred Hitchcock|Giuseppe Tornatore
-Chi ha diretto "Suspiria"?|Dario Argento|Chris Columbus|Matteo Garrone|Martin Scorsese`,
+Chi ha diretto "Il gladiatore"?|Ridley Scott|Gabriele Salvatores|Luchino Visconti|George Lucas
+Chi ha diretto "Jurassic Park"?|Steven Spielberg|Jean-Pierre Jeunet|Quentin Tarantino|Federico Fellini
+Chi ha diretto "Avatar"?|James Cameron|Stanley Kubrick|Jonathan Demme|Ridley Scott
+Chi ha diretto "Guerre stellari"?|George Lucas|Orson Welles|Sergio Leone|Frank Darabont
+Chi ha diretto "Psyco"?|Alfred Hitchcock|Frank Darabont|Mel Gibson|Bong Joon-ho
+Chi ha diretto "Il grande dittatore"?|Charlie Chaplin|Paola Cortellesi|Miloš Forman|Roman Polański
+Chi ha diretto "Il Signore degli Anelli - La Compagnia dell'Anello"?|Peter Jackson|Bong Joon-ho|Ferzan Özpetek|Sergio Leone
+Chi ha diretto "Il padrino"?|Francis Ford Coppola|Todd Phillips|Christopher Nolan|Luchino Visconti
+Chi ha diretto "Shining"?|Stanley Kubrick|Mario Monicelli|Ferzan Özpetek|Federico Fellini
+Chi ha diretto "Ritorno al futuro"?|Robert Zemeckis|Tim Burton|Charlie Chaplin|Frank Darabont
+Chi ha diretto "Il silenzio degli innocenti"?|Jonathan Demme|Todd Phillips|Paolo Sorrentino|Orson Welles
+Chi ha diretto "Schindler's List"?|Steven Spielberg|Stanley Kubrick|Nanni Moretti|Orson Welles
+Chi ha diretto "Inception"?|Christopher Nolan|Dino Risi|Peter Weir|Paolo Sorrentino
+Chi ha diretto "Il cavaliere oscuro"?|Christopher Nolan|Federico Fellini|Charlie Chaplin|Peter Weir
+Chi ha diretto "Kill Bill"?|Quentin Tarantino|Michael Curtiz|Todd Phillips|Sergio Leone
+Chi ha diretto "Blade Runner"?|Ridley Scott|Jonathan Demme|Nanni Moretti|Miloš Forman
+Chi ha diretto "L'attimo fuggente"?|Peter Weir|Bernardo Bertolucci|George Lucas|Paolo Genovese
+Chi ha diretto "Il buono, il brutto, il cattivo"?|Sergio Leone|Pietro Germi|Ridley Scott|Bong Joon-ho
+Chi ha diretto "C'era una volta in America"?|Sergio Leone|Martin Scorsese|Giuseppe Tornatore|Quentin Tarantino
+Chi ha diretto "Mamma, ho perso l'aereo"?|Chris Columbus|Mel Gibson|Pietro Germi|Todd Phillips
+Chi ha diretto "Edward mani di forbice"?|Tim Burton|Gabriele Salvatores|Martin Scorsese|Michael Curtiz
+Chi ha diretto "Il favoloso mondo di Amélie"?|Jean-Pierre Jeunet|James Cameron|Todd Phillips|George Lucas
+Chi ha diretto "Parasite"?|Bong Joon-ho|James Cameron|Gabriele Salvatores|Matteo Garrone
+Chi ha diretto "Joker"?|Todd Phillips|Sergio Leone|Michael Curtiz|Enzo Barboni
+Chi ha diretto "Il miglio verde"?|Frank Darabont|James Cameron|Paolo Sorrentino|Mel Gibson
+Chi ha diretto "Braveheart"?|Mel Gibson|Mario Monicelli|Sergio Leone|Billy Wilder
+Chi ha diretto "Il pianista"?|Roman Polański|Francis Ford Coppola|Bong Joon-ho|Alfred Hitchcock
+Chi ha diretto "8½"?|Federico Fellini|Miloš Forman|Nanni Moretti|Peter Jackson
+Chi ha diretto "Mediterraneo"?|Gabriele Salvatores|Michael Curtiz|Bong Joon-ho|Michelangelo Antonioni
+Chi ha diretto "Caro diario"?|Nanni Moretti|Miloš Forman|Bong Joon-ho|Frank Darabont
+Chi ha diretto "La stanza del figlio"?|Nanni Moretti|David Lean|Miloš Forman|Chris Columbus
+Chi ha diretto "Gomorra", il film del 2008?|Matteo Garrone|Robert Zemeckis|Jean-Pierre Jeunet|James Cameron
+Chi ha diretto "Le fate ignoranti"?|Ferzan Özpetek|Roberto Rossellini|Dino Risi|George Lucas
+Chi ha diretto "È stata la mano di Dio"?|Paolo Sorrentino|Steven Spielberg|Christopher Nolan|Roman Polański
+Chi ha diretto "C'è ancora domani"?|Paola Cortellesi|Enzo Barboni|Giuseppe Tornatore|Roberto Rossellini
+Chi ha diretto "Baarìa"?|Giuseppe Tornatore|Dario Argento|Paolo Genovese|Miloš Forman
+Chi ha diretto "Perfetti sconosciuti"?|Paolo Genovese|Francis Ford Coppola|Charlie Chaplin|David Lean
+Chi ha diretto "I soliti ignoti"?|Mario Monicelli|Orson Welles|Sergio Leone|Frank Darabont
+Chi ha diretto "Il sorpasso"?|Dino Risi|Giuseppe Tornatore|Jean-Pierre Jeunet|Stanley Kubrick
+Chi ha diretto "Profondo rosso"?|Dario Argento|Nanni Moretti|Billy Wilder|David Lean
+Chi ha diretto "Lo chiamavano Trinità..."?|Enzo Barboni|Tim Burton|Sergio Leone|Stanley Kubrick
+Chi ha diretto "Casablanca"?|Michael Curtiz|Giuseppe Tornatore|Billy Wilder|Chris Columbus
+Chi ha diretto "Quarto potere"?|Orson Welles|Bong Joon-ho|Michael Curtiz|Steven Spielberg
+Chi ha diretto "Lawrence d'Arabia"?|David Lean|Roman Polański|Bernardo Bertolucci|Francis Ford Coppola
+Chi ha diretto "A qualcuno piace caldo"?|Billy Wilder|Francis Ford Coppola|Luchino Visconti|Robert Zemeckis
+Chi ha diretto "La parola ai giurati"?|Sidney Lumet|Stanley Kubrick|Pietro Germi|Christopher Nolan
+Chi ha diretto "Qualcuno volò sul nido del cuculo"?|Miloš Forman|Pier Paolo Pasolini|Paola Cortellesi|Robert Zemeckis
+Chi ha diretto "Apocalypse Now"?|Francis Ford Coppola|Todd Phillips|David Lean|Charlie Chaplin
+Chi ha diretto "Taxi Driver"?|Martin Scorsese|Pier Paolo Pasolini|Mario Monicelli|Sidney Lumet
+Chi ha diretto "Il Gattopardo"?|Luchino Visconti|Roman Polański|Sergio Leone|Bernardo Bertolucci
+Chi ha diretto "Roma città aperta"?|Roberto Rossellini|Ridley Scott|Roman Polański|Paola Cortellesi
+Chi ha diretto "Accattone"?|Pier Paolo Pasolini|Robert Zemeckis|Charlie Chaplin|Dario Argento
+Chi ha diretto "Blow-Up"?|Michelangelo Antonioni|Christopher Nolan|Charlie Chaplin|Pietro Germi
+Chi ha diretto "Ultimo tango a Parigi"?|Bernardo Bertolucci|Roberto Rossellini|Pier Paolo Pasolini|Billy Wilder
+Chi ha diretto "Una giornata particolare"?|Ettore Scola|Jean-Pierre Jeunet|George Lucas|Luchino Visconti
+Chi ha diretto "Divorzio all'italiana"?|Pietro Germi|Paola Cortellesi|Bernardo Bertolucci|Alfred Hitchcock
+Chi ha diretto "Suspiria"?|Dario Argento|Mario Monicelli|Alfred Hitchcock|Enzo Barboni`,
 "Attori e personaggi":`
-Chi interpreta Neo in "Matrix"?|Keanu Reeves|Viggo Mortensen|Luca Zingaretti|Bryan Cranston
-Chi interpreta Jack in "Titanic"?|Leonardo DiCaprio|Alan Rickman|Andy Serkis|Ralph Fiennes
-Chi interpreta Hermione in "Harry Potter"?|Emma Watson|Keanu Reeves|Vivien Leigh|Anthony Perkins
-Chi interpreta Will Turner in "La maledizione della prima luna"?|Orlando Bloom|Carrie Fisher|Ian McKellen|Elijah Wood
-Chi interpreta Fantozzi?|Paolo Villaggio|Arnold Schwarzenegger|Elijah Wood|Anthony Hopkins
-Chi interpreta Rick Deckard in "Blade Runner"?|Harrison Ford|Lino Banfi|Rami Malek|Elijah Wood
-Chi interpreta Massimo Decimo Meridio in "Il gladiatore"?|Russell Crowe|Toni Servillo|Chris Hemsworth|Robbie Coltrane
-Chi interpreta Commodo in "Il gladiatore"?|Joaquin Phoenix|Samuel L. Jackson|Jodie Foster|Chris Hemsworth
-Chi interpreta Michael Corleone?|Al Pacino|Kirsten Dunst|Peter O'Toole|Ian McKellen
-Chi interpreta Hannibal Lecter ne "Il silenzio degli innocenti"?|Anthony Hopkins|Chris Hemsworth|Alan Rickman|Michael J. Fox
-Chi interpreta Clarice Starling ne "Il silenzio degli innocenti"?|Jodie Foster|Vivien Leigh|Liam Neeson|Joaquin Phoenix
-Chi interpreta Marty McFly in "Ritorno al futuro"?|Michael J. Fox|Leonardo DiCaprio|Ralph Fiennes|Bryan Cranston
-Chi interpreta Doc Brown in "Ritorno al futuro"?|Christopher Lloyd|Keanu Reeves|Gerard Butler|Rupert Grint
-Chi interpreta Oskar Schindler in "Schindler's List"?|Liam Neeson|Rami Malek|Robert De Niro|Gerard Butler
-Chi interpreta il cyborg in "Terminator"?|Arnold Schwarzenegger|Bryan Cranston|Joaquin Phoenix|Clark Gable
-Chi interpreta Sarah Connor in "Terminator"?|Linda Hamilton|Mark Hamill|Jack Nicholson|Christopher Lloyd
-Chi interpreta Hagrid in "Harry Potter"?|Robbie Coltrane|Toni Servillo|Ian McKellen|Paolo Villaggio
-Chi interpreta Ron Weasley in "Harry Potter"?|Rupert Grint|Leonardo DiCaprio|Carrie-Anne Moss|Marlon Brando
-Chi interpreta Piton in "Harry Potter"?|Alan Rickman|Liam Neeson|Kirsten Dunst|Marlon Brando
-Chi interpreta Voldemort in "Harry Potter"?|Ralph Fiennes|Elijah Wood|Luca Zingaretti|Liam Neeson
-Chi interpreta Gollum ne "Il Signore degli Anelli"?|Andy Serkis|Chris Evans|Ralph Fiennes|Orlando Bloom
-Chi interpreta Gandalf ne "Il Signore degli Anelli"?|Ian McKellen|Alan Rickman|Elijah Wood|Ralph Fiennes
-Chi interpreta Aragorn ne "Il Signore degli Anelli"?|Viggo Mortensen|Terence Hill|Anthony Hopkins|Harrison Ford
-Chi interpreta Frodo ne "Il Signore degli Anelli"?|Elijah Wood|Paolo Villaggio|Alan Rickman|Anthony Hopkins
-Chi interpreta Luke Skywalker?|Mark Hamill|Christopher Lloyd|Vittorio Gassman|Arnold Schwarzenegger
-Chi interpreta la principessa Leila?|Carrie Fisher|Clark Gable|Christopher Lloyd|Viggo Mortensen
-Chi interpreta Rossella O'Hara in "Via col vento"?|Vivien Leigh|Jack Nicholson|Keanu Reeves|Liam Neeson
-Chi interpreta Rhett Butler in "Via col vento"?|Clark Gable|Jodie Foster|Elijah Wood|Robert De Niro
-Chi interpreta Jack Torrance in "Shining"?|Jack Nicholson|Terence Hill|Toni Servillo|Keanu Reeves
-Chi interpreta Mary Jane nello "Spider-Man" del 2002?|Kirsten Dunst|Luca Zingaretti|Michael J. Fox|Bryan Cranston
-Chi interpreta Joker nel film del 2019?|Joaquin Phoenix|Liam Neeson|Ian McKellen|Russell Crowe
-Chi interpreta Joker ne "Il cavaliere oscuro"?|Heath Ledger|Jack Nicholson|Keanu Reeves|Anthony Hopkins
-Chi interpreta Leonida in "300"?|Gerard Butler|Alan Rickman|Robbie Coltrane|Toni Servillo
-Chi interpreta Nick Fury nei film Marvel?|Samuel L. Jackson|Gerard Butler|Carrie Fisher|Jesse Eisenberg
-Chi interpreta Captain America nei film Marvel?|Chris Evans|Chris Hemsworth|Ralph Fiennes|Joaquin Phoenix
-Chi interpreta Thor nei film Marvel?|Chris Hemsworth|Christopher Lloyd|Ian McKellen|Marlon Brando
-Chi interpreta Mark Zuckerberg in "The Social Network"?|Jesse Eisenberg|Carrie Fisher|Christopher Lloyd|Keanu Reeves
-Chi interpreta Freddie Mercury in "Bohemian Rhapsody"?|Rami Malek|Christoph Waltz|Carrie-Anne Moss|Mark Hamill
-Chi interpreta il commissario Montalbano nella serie RAI?|Luca Zingaretti|Bryan Cranston|Al Pacino|Marlon Brando
-Chi interpreta Don Matteo nelle prime stagioni?|Terence Hill|Arnold Schwarzenegger|Russell Crowe|Jodie Foster
-Chi interpreta Walter White in "Breaking Bad"?|Bryan Cranston|Anthony Perkins|Ian McKellen|Rupert Grint
-Chi interpreta Nonno Libero in "Un medico in famiglia"?|Lino Banfi|Carrie Fisher|Al Pacino|Arnold Schwarzenegger
-Chi interpreta Norman Bates in "Psyco"?|Anthony Perkins|Andy Serkis|Paolo Villaggio|Ursula Andress
-Chi interpreta Hans Landa in "Bastardi senza gloria"?|Christoph Waltz|Keanu Reeves|Michael J. Fox|Ralph Fiennes
-Chi interpreta Travis Bickle in "Taxi Driver"?|Robert De Niro|Jesse Eisenberg|Carrie Fisher|Anthony Hopkins
-Chi interpreta Honey Ryder in "Licenza di uccidere"?|Ursula Andress|Al Pacino|Keanu Reeves|Robbie Coltrane
-Chi interpreta Hans Gruber in "Trappola di cristallo"?|Alan Rickman|Robert De Niro|Jesse Eisenberg|Carrie Fisher
-Chi interpreta Randle McMurphy in "Qualcuno volò sul nido del cuculo"?|Jack Nicholson|Gerard Butler|Anthony Perkins|Luca Zingaretti
-Chi interpreta Lawrence d'Arabia nel film del 1962?|Peter O'Toole|Vivien Leigh|Chris Hemsworth|Lino Banfi
-Chi interpreta Trinity in "Matrix"?|Carrie-Anne Moss|Robbie Coltrane|Marlon Brando|Rupert Grint
-Chi interpreta Jep Gambardella ne "La grande bellezza"?|Toni Servillo|Carrie Fisher|Chris Hemsworth|Al Pacino
-Chi interpreta Bruno Cortona ne "Il sorpasso"?|Vittorio Gassman|Jodie Foster|Terence Hill|Michael J. Fox`,
+Chi interpreta Neo in "Matrix"?|Keanu Reeves|Viggo Mortensen|Mark Hamill|Robert De Niro
+Chi interpreta Jack in "Titanic"?|Leonardo DiCaprio|Vivien Leigh|Russell Crowe|Peter O'Toole
+Chi interpreta Hermione in "Harry Potter"?|Emma Watson|Anthony Perkins|Luca Zingaretti|Arnold Schwarzenegger
+Chi interpreta Will Turner in "La maledizione della prima luna"?|Orlando Bloom|Rupert Grint|Lino Banfi|Alan Rickman
+Chi interpreta Fantozzi?|Paolo Villaggio|Chris Evans|Emma Watson|Al Pacino
+Chi interpreta Rick Deckard in "Blade Runner"?|Harrison Ford|Anthony Perkins|Chris Evans|Peter O'Toole
+Chi interpreta Massimo Decimo Meridio in "Il gladiatore"?|Russell Crowe|Chris Evans|Anthony Hopkins|Paolo Villaggio
+Chi interpreta Commodo in "Il gladiatore"?|Joaquin Phoenix|Viggo Mortensen|Jodie Foster|Chris Hemsworth
+Chi interpreta Michael Corleone?|Al Pacino|Anthony Hopkins|Marlon Brando|Orlando Bloom
+Chi interpreta Hannibal Lecter ne "Il silenzio degli innocenti"?|Anthony Hopkins|Chris Evans|Russell Crowe|Andy Serkis
+Chi interpreta Clarice Starling ne "Il silenzio degli innocenti"?|Jodie Foster|Linda Hamilton|Keanu Reeves|Andy Serkis
+Chi interpreta Marty McFly in "Ritorno al futuro"?|Michael J. Fox|Russell Crowe|Paolo Villaggio|Jack Nicholson
+Chi interpreta Doc Brown in "Ritorno al futuro"?|Christopher Lloyd|Rami Malek|Elijah Wood|Linda Hamilton
+Chi interpreta Oskar Schindler in "Schindler's List"?|Liam Neeson|Robbie Coltrane|Leonardo DiCaprio|Bryan Cranston
+Chi interpreta il cyborg in "Terminator"?|Arnold Schwarzenegger|Al Pacino|Anthony Perkins|Lino Banfi
+Chi interpreta Sarah Connor in "Terminator"?|Linda Hamilton|Chris Hemsworth|Carrie-Anne Moss|Leonardo DiCaprio
+Chi interpreta Hagrid in "Harry Potter"?|Robbie Coltrane|Andy Serkis|Robert De Niro|Marlon Brando
+Chi interpreta Ron Weasley in "Harry Potter"?|Rupert Grint|Elijah Wood|Heath Ledger|Bryan Cranston
+Chi interpreta Piton in "Harry Potter"?|Alan Rickman|Jodie Foster|Rupert Grint|Marlon Brando
+Chi interpreta Voldemort in "Harry Potter"?|Ralph Fiennes|Christopher Lloyd|Carrie Fisher|Ursula Andress
+Chi interpreta Gollum ne "Il Signore degli Anelli"?|Andy Serkis|Mark Hamill|Terence Hill|Rupert Grint
+Chi interpreta Gandalf ne "Il Signore degli Anelli"?|Ian McKellen|Paolo Villaggio|Chris Hemsworth|Samuel L. Jackson
+Chi interpreta Aragorn ne "Il Signore degli Anelli"?|Viggo Mortensen|Paolo Villaggio|Andy Serkis|Joaquin Phoenix
+Chi interpreta Frodo ne "Il Signore degli Anelli"?|Elijah Wood|Robert De Niro|Jack Nicholson|Peter O'Toole
+Chi interpreta Luke Skywalker?|Mark Hamill|Jesse Eisenberg|Lino Banfi|Emma Watson
+Chi interpreta la principessa Leila?|Carrie Fisher|Gerard Butler|Bryan Cranston|Orlando Bloom
+Chi interpreta Rossella O'Hara in "Via col vento"?|Vivien Leigh|Vittorio Gassman|Marlon Brando|Carrie-Anne Moss
+Chi interpreta Rhett Butler in "Via col vento"?|Clark Gable|Jesse Eisenberg|Marlon Brando|Rami Malek
+Chi interpreta Jack Torrance in "Shining"?|Jack Nicholson|Keanu Reeves|Anthony Perkins|Ian McKellen
+Chi interpreta Mary Jane nello "Spider-Man" del 2002?|Kirsten Dunst|Clark Gable|Gerard Butler|Terence Hill
+Chi interpreta Joker nel film del 2019?|Joaquin Phoenix|Terence Hill|Peter O'Toole|Ian McKellen
+Chi interpreta Joker ne "Il cavaliere oscuro"?|Heath Ledger|Chris Evans|Vittorio Gassman|Michael J. Fox
+Chi interpreta Leonida in "300"?|Gerard Butler|Ursula Andress|Michael J. Fox|Robert De Niro
+Chi interpreta Nick Fury nei film Marvel?|Samuel L. Jackson|Linda Hamilton|Viggo Mortensen|Rami Malek
+Chi interpreta Captain America nei film Marvel?|Chris Evans|Paolo Villaggio|Ian McKellen|Liam Neeson
+Chi interpreta Thor nei film Marvel?|Chris Hemsworth|Terence Hill|Leonardo DiCaprio|Paolo Villaggio
+Chi interpreta Mark Zuckerberg in "The Social Network"?|Jesse Eisenberg|Carrie-Anne Moss|Viggo Mortensen|Carrie Fisher
+Chi interpreta Freddie Mercury in "Bohemian Rhapsody"?|Rami Malek|Ian McKellen|Anthony Perkins|Keanu Reeves
+Chi interpreta il commissario Montalbano nella serie RAI?|Luca Zingaretti|Christopher Lloyd|Rupert Grint|Robbie Coltrane
+Chi interpreta Don Matteo nelle prime stagioni?|Terence Hill|Paolo Villaggio|Heath Ledger|Liam Neeson
+Chi interpreta Walter White in "Breaking Bad"?|Bryan Cranston|Paolo Villaggio|Liam Neeson|Kirsten Dunst
+Chi interpreta Nonno Libero in "Un medico in famiglia"?|Lino Banfi|Terence Hill|Christopher Lloyd|Alan Rickman
+Chi interpreta Norman Bates in "Psyco"?|Anthony Perkins|Marlon Brando|Russell Crowe|Andy Serkis
+Chi interpreta Hans Landa in "Bastardi senza gloria"?|Christoph Waltz|Robert De Niro|Keanu Reeves|Elijah Wood
+Chi interpreta Travis Bickle in "Taxi Driver"?|Robert De Niro|Terence Hill|Liam Neeson|Carrie Fisher
+Chi interpreta Honey Ryder in "Licenza di uccidere"?|Ursula Andress|Jodie Foster|Joaquin Phoenix|Chris Hemsworth
+Chi interpreta Hans Gruber in "Trappola di cristallo"?|Alan Rickman|Ian McKellen|Ursula Andress|Keanu Reeves
+Chi interpreta Randle McMurphy in "Qualcuno volò sul nido del cuculo"?|Jack Nicholson|Gerard Butler|Anthony Perkins|Clark Gable
+Chi interpreta Lawrence d'Arabia nel film del 1962?|Peter O'Toole|Christoph Waltz|Michael J. Fox|Chris Hemsworth
+Chi interpreta Trinity in "Matrix"?|Carrie-Anne Moss|Ralph Fiennes|Jesse Eisenberg|Arnold Schwarzenegger
+Chi interpreta Jep Gambardella ne "La grande bellezza"?|Toni Servillo|Harrison Ford|Chris Hemsworth|Carrie-Anne Moss
+Chi interpreta Bruno Cortona ne "Il sorpasso"?|Vittorio Gassman|Christoph Waltz|Marlon Brando|Mark Hamill`,
 "In quale cartone?":`
-In quale film o cartone compare Remy il topo cuoco?|Ratatouille|La bella e la bestia|Inside Out|Winnie the Pooh
-In quale film o cartone compare Carl con i palloncini?|Up|Frozen|La sirenetta|Pinocchio
-In quale film o cartone compare Manny il mammut?|L'era glaciale|La bella e la bestia|Monsters & Co.|Il mio vicino Totoro
-In quale film o cartone compare Alex il leone?|Madagascar|Ratatouille|L'era glaciale|Aladdin
-In quale film o cartone compare Sdentato il drago?|Dragon Trainer|Peter Pan|La carica dei 101|Gli Incredibili
-In quale film o cartone compare Crudelia De Mon?|La carica dei 101|Il castello errante di Howl|La bella e la bestia|Oceania
-In quale film o cartone compare Tamburino il coniglio?|Bambi|Monsters & Co.|Inside Out|Shrek
-In quale film o cartone compare il Grillo Parlante?|Pinocchio|La città incantata|Dragon Trainer|Cars
-In quale film o cartone compare Po il panda?|Kung Fu Panda|Aladdin|Coco|Inside Out
-In quale film o cartone compare Mr. Incredibile?|Gli Incredibili|La carica dei 101|Cattivissimo me|Il libro della giungla
-In quale film o cartone compare Goku?|Dragon Ball|Shrek|Mulan|Rapunzel - L'intreccio della torre
-In quale film o cartone compare Totoro?|Il mio vicino Totoro|Il re leone|Il castello errante di Howl|Bambi
-In quale film o cartone compare Ade con le fiamme azzurre?|Hercules|Cattivissimo me|Il re leone|Pinocchio
-In quale film o cartone compare Mushu il draghetto?|Mulan|Bambi|Up|Madagascar
-In quale film o cartone compare Ursula?|La sirenetta|Ratatouille|Dragon Ball|Il castello errante di Howl
-In quale film o cartone compare Calcifer?|Il castello errante di Howl|Mulan|Aladdin|Hercules
-In quale film o cartone compare Senza Volto?|La città incantata|Aladdin|La sirenetta|Cars
-*In quale film o cartone compare Olaf?|Frozen|L'era glaciale|Il mio vicino Totoro|Peter Pan
-*In quale film o cartone compare Simba?|Il re leone|La bella e la bestia|Gli Incredibili|L'era glaciale
-*In quale film o cartone compare Dory?|Alla ricerca di Nemo|Cars|Il libro della giungla|Rapunzel - L'intreccio della torre
-*In quale film o cartone compare Woody?|Toy Story|Winnie the Pooh|Shrek|Dragon Trainer
-*In quale film o cartone compare Elsa?|Frozen|Bambi|Dragon Ball|Cars
-*In quale film o cartone compare Lumière il candelabro?|La bella e la bestia|Ratatouille|Frozen|Up
-*In quale film o cartone compare Sebastian il granchio?|La sirenetta|La bella e la bestia|Dragon Trainer|Kung Fu Panda
-*In quale film o cartone compare Baloo?|Il libro della giungla|Aladdin|Cars|Peter Pan
-*In quale film o cartone compare Trilli?|Peter Pan|Pinocchio|L'era glaciale|Monsters & Co.
-*In quale film o cartone compare Ciuchino?|Shrek|Oceania|Cars|Il castello errante di Howl
-*In quale film o cartone compare Sulley?|Monsters & Co.|Coco|Winnie the Pooh|Shrek
-*In quale film o cartone compare Saetta McQueen?|Cars|La sirenetta|La bella e la bestia|La carica dei 101
-*In quale film o cartone compare Rapunzel?|Rapunzel - L'intreccio della torre|Encanto|Winnie the Pooh|Dragon Trainer
-*In quale film o cartone compare Tigro?|Winnie the Pooh|La sirenetta|La bella e la bestia|Madagascar
-*In quale film o cartone compare il Genio della lampada?|Aladdin|Coco|L'era glaciale|La città incantata
-*In quale film o cartone compare Bruno di cui non si parla?|Encanto|Ratatouille|Shrek|L'era glaciale
-*In quale film o cartone compare Vaiana?|Oceania|Winnie the Pooh|Dragon Ball|Il libro della giungla
-*In quale film o cartone compare i Minion?|Cattivissimo me|Alla ricerca di Nemo|Rapunzel - L'intreccio della torre|Toy Story
-*In quale film o cartone compare Miguel e il cane Dante?|Coco|Hercules|Madagascar|Cattivissimo me
-*In quale film o cartone compare Tristezza e Gioia?|Inside Out|Bambi|Shrek|Ratatouille`,
+In quale film o cartone compare Remy il topo cuoco?|Ratatouille|Inside Out|La città incantata|Frozen
+In quale film o cartone compare Carl con i palloncini?|Up|Cars|Il re leone|Gli Incredibili
+In quale film o cartone compare Manny il mammut?|L'era glaciale|Il re leone|Aladdin|Oceania
+In quale film o cartone compare Alex il leone?|Madagascar|La carica dei 101|Winnie the Pooh|Cattivissimo me
+In quale film o cartone compare Sdentato il drago?|Dragon Trainer|Il libro della giungla|Winnie the Pooh|Inside Out
+In quale film o cartone compare Crudelia De Mon?|La carica dei 101|Dragon Ball|Mulan|Up
+In quale film o cartone compare Tamburino il coniglio?|Bambi|La bella e la bestia|Monsters & Co.|Il castello errante di Howl
+In quale film o cartone compare il Grillo Parlante?|Pinocchio|L'era glaciale|Rapunzel - L'intreccio della torre|Cattivissimo me
+In quale film o cartone compare Po il panda?|Kung Fu Panda|Rapunzel - L'intreccio della torre|Gli Incredibili|L'era glaciale
+In quale film o cartone compare Mr. Incredibile?|Gli Incredibili|Mulan|Il mio vicino Totoro|Up
+In quale film o cartone compare Goku?|Dragon Ball|Frozen|La bella e la bestia|Il re leone
+In quale film o cartone compare Totoro?|Il mio vicino Totoro|Il re leone|Shrek|Ratatouille
+In quale film o cartone compare Ade con le fiamme azzurre?|Hercules|Peter Pan|Inside Out|La carica dei 101
+In quale film o cartone compare Mushu il draghetto?|Mulan|Gli Incredibili|Il libro della giungla|Cars
+In quale film o cartone compare Ursula?|La sirenetta|Il castello errante di Howl|Cattivissimo me|Dragon Ball
+In quale film o cartone compare Calcifer?|Il castello errante di Howl|Bambi|Cattivissimo me|Toy Story
+In quale film o cartone compare Senza Volto?|La città incantata|Toy Story|Peter Pan|La carica dei 101
+*In quale film o cartone compare Olaf?|Frozen|Shrek|Oceania|Il mio vicino Totoro
+*In quale film o cartone compare Simba?|Il re leone|Up|Madagascar|Hercules
+*In quale film o cartone compare Dory?|Alla ricerca di Nemo|Pinocchio|Dragon Ball|Cattivissimo me
+*In quale film o cartone compare Woody?|Toy Story|Alla ricerca di Nemo|Hercules|Encanto
+*In quale film o cartone compare Elsa?|Frozen|Rapunzel - L'intreccio della torre|Inside Out|Oceania
+*In quale film o cartone compare Lumière il candelabro?|La bella e la bestia|Ratatouille|Up|Inside Out
+*In quale film o cartone compare Sebastian il granchio?|La sirenetta|Bambi|Il libro della giungla|Alla ricerca di Nemo
+*In quale film o cartone compare Baloo?|Il libro della giungla|Rapunzel - L'intreccio della torre|Alla ricerca di Nemo|La città incantata
+*In quale film o cartone compare Trilli?|Peter Pan|Alla ricerca di Nemo|Dragon Trainer|Kung Fu Panda
+*In quale film o cartone compare Ciuchino?|Shrek|Cars|Frozen|La carica dei 101
+*In quale film o cartone compare Sulley?|Monsters & Co.|Aladdin|Inside Out|Il re leone
+*In quale film o cartone compare Saetta McQueen?|Cars|Il mio vicino Totoro|Il re leone|Kung Fu Panda
+*In quale film o cartone compare Rapunzel?|Rapunzel - L'intreccio della torre|Frozen|Alla ricerca di Nemo|Il libro della giungla
+*In quale film o cartone compare Tigro?|Winnie the Pooh|La carica dei 101|Frozen|Cars
+*In quale film o cartone compare il Genio della lampada?|Aladdin|Il libro della giungla|Hercules|Inside Out
+*In quale film o cartone compare Bruno di cui non si parla?|Encanto|Dragon Trainer|Mulan|Rapunzel - L'intreccio della torre
+*In quale film o cartone compare Vaiana?|Oceania|Dragon Ball|Cattivissimo me|Frozen
+*In quale film o cartone compare i Minion?|Cattivissimo me|Dragon Ball|Oceania|Gli Incredibili
+*In quale film o cartone compare Miguel e il cane Dante?|Coco|Encanto|Il mio vicino Totoro|Alla ricerca di Nemo
+*In quale film o cartone compare Tristezza e Gioia?|Inside Out|L'era glaciale|La sirenetta|Hercules`,
 "TV italiana: chi e cosa":`
-In TV, chi è legato a questo programma: Affari tuoi delle origini?|Paolo Bonolis|Mike Bongiorno|Cino Tortorella|Piero Angela
-In TV, chi è legato a questo programma: Uomini e donne?|Maria De Filippi|Alberto Manzi|Federica Sciarelli|Piero Angela
-In TV, chi è legato a questo programma: Chi vuol essere milionario??|Gerry Scotti|Gianni Boncompagni|Aldo Biscardi|Cino Tortorella
-In TV, chi è legato a questo programma: Superquark?|Piero Angela|Sergio Zavoli|Gianni Boncompagni|Dario Fo
+In TV, chi è legato a questo programma: Affari tuoi delle origini?|Paolo Bonolis|Federica Sciarelli|Alessandro Borghese|Renzo Arbore
+In TV, chi è legato a questo programma: Uomini e donne?|Maria De Filippi|Paolo Bonolis|Iva Zanicchi|Gianni Boncompagni
+In TV, chi è legato a questo programma: Chi vuol essere milionario??|Gerry Scotti|Amadeus|Fabio Fazio|Renzo Arbore
+In TV, chi è legato a questo programma: Superquark?|Piero Angela|Gianni Boncompagni|Alberto Manzi|Renzo Arbore
 In TV, chi è legato a questo programma: 4 Ristoranti?|Alessandro Borghese|Paolo Bonolis|Alberto Manzi|Bruno Vespa
-In TV, chi è legato a questo programma: Non è la Rai?|Gianni Boncompagni|Dario Fo|Mike Bongiorno|Aldo Biscardi
-In TV, chi è legato a questo programma: Porta a Porta?|Bruno Vespa|Iva Zanicchi|Amadeus|Gerry Scotti
-In TV, chi è legato a questo programma: Che tempo che fa?|Fabio Fazio|Dario Fo|Renzo Arbore|Sergio Zavoli
-In TV, chi è legato a questo programma: L'eredità delle prime edizioni?|Amadeus|Enzo Tortora|Alberto Manzi|Sergio Zavoli
-In TV, chi è legato a questo programma: La ruota della fortuna delle origini?|Mike Bongiorno|Piero Angela|Bruno Vespa|Alberto Manzi
-In TV, chi è legato a questo programma: Ok, il prezzo è giusto! per molti anni?|Iva Zanicchi|Corrado|Sergio Zavoli|Amadeus
-In TV, chi è legato a questo programma: Il pranzo è servito?|Corrado|Amadeus|Gerry Scotti|Enrico Papi
-In TV, chi è legato a questo programma: Quelli della notte?|Renzo Arbore|Alberto Manzi|Bruno Vespa|Enrico Papi
-In TV, chi è legato a questo programma: Portobello?|Enzo Tortora|Paolo Bonolis|Gianni Boncompagni|Aldo Biscardi
-In TV, chi è legato a questo programma: Canzonissima 1962 con Franca Rame?|Dario Fo|Enzo Biagi|Enrico Papi|Gerry Scotti
-In TV, chi è legato a questo programma: Il fatto e Tv7 come maestro di giornalismo?|Enzo Biagi|Federica Sciarelli|Paolo Bonolis|Bruno Vespa
-In TV, chi è legato a questo programma: Sarabanda, il quiz musicale?|Enrico Papi|Piero Angela|Iva Zanicchi|Alessandro Borghese
-In TV, chi è legato a questo programma: Ulisse - Il piacere della scoperta?|Alberto Angela|Corrado|Renzo Arbore|Piero Angela
-In TV, chi è legato a questo programma: Chi l'ha visto? dal 2004?|Federica Sciarelli|Renzo Arbore|Aldo Biscardi|Fabio Fazio
-In TV, chi è legato a questo programma: Non è mai troppo tardi?|Alberto Manzi|Mike Bongiorno|Aldo Biscardi|Amadeus
-In TV, chi è legato a questo programma: Processo alla tappa?|Sergio Zavoli|Piero Angela|Mike Bongiorno|Enrico Papi
-In TV, chi è legato a questo programma: Il processo del lunedì?|Aldo Biscardi|Alberto Manzi|Fabio Fazio|Iva Zanicchi
-In TV, chi è legato a questo programma: Telematch e lo Zecchino d'Oro come presentatore?|Cino Tortorella|Fabio Fazio|Alberto Angela|Aldo Biscardi`,
+In TV, chi è legato a questo programma: Non è la Rai?|Gianni Boncompagni|Maria De Filippi|Piero Angela|Enrico Papi
+In TV, chi è legato a questo programma: Porta a Porta?|Bruno Vespa|Iva Zanicchi|Dario Fo|Enrico Papi
+In TV, chi è legato a questo programma: Che tempo che fa?|Fabio Fazio|Corrado|Paolo Bonolis|Alberto Manzi
+In TV, chi è legato a questo programma: L'eredità delle prime edizioni?|Amadeus|Aldo Biscardi|Enzo Biagi|Corrado
+In TV, chi è legato a questo programma: Ok, il prezzo è giusto! per molti anni?|Iva Zanicchi|Enrico Papi|Federica Sciarelli|Gerry Scotti
+In TV, chi è legato a questo programma: Il pranzo è servito?|Corrado|Sergio Zavoli|Amadeus|Enzo Tortora
+In TV, chi è legato a questo programma: Quelli della notte?|Renzo Arbore|Enrico Papi|Enzo Biagi|Iva Zanicchi
+In TV, chi è legato a questo programma: Portobello?|Enzo Tortora|Renzo Arbore|Aldo Biscardi|Gerry Scotti
+In TV, chi è legato a questo programma: Canzonissima 1962 con Franca Rame?|Dario Fo|Federica Sciarelli|Enrico Papi|Gerry Scotti
+In TV, chi è legato a questo programma: Il Fatto?|Enzo Biagi|Fabio Fazio|Dario Fo|Aldo Biscardi
+In TV, chi è legato a questo programma: Sarabanda, il quiz musicale?|Enrico Papi|Enzo Tortora|Corrado|Federica Sciarelli
+In TV, chi è legato a questo programma: Ulisse - Il piacere della scoperta?|Alberto Angela|Sergio Zavoli|Gerry Scotti|Alberto Manzi
+In TV, chi è legato a questo programma: Chi l'ha visto? dal 2004?|Federica Sciarelli|Enzo Biagi|Dario Fo|Fabio Fazio
+In TV, chi è legato a questo programma: Non è mai troppo tardi?|Alberto Manzi|Maria De Filippi|Paolo Bonolis|Sergio Zavoli
+In TV, chi è legato a questo programma: Processo alla tappa?|Sergio Zavoli|Enrico Papi|Alberto Manzi|Iva Zanicchi
+In TV, chi è legato a questo programma: Il processo del lunedì?|Aldo Biscardi|Enzo Tortora|Gianni Boncompagni|Amadeus
+In TV, chi è legato a questo programma: lo Zecchino d'Oro, nei panni di Mago Zurlì?|Cino Tortorella|Piero Angela|Alessandro Borghese|Renzo Arbore`,
 "Frasi e scene famose":`
-In quale film si trova la frase "Domani è un altro giorno"?|Via col vento|Blade Runner|A qualcuno piace caldo|La dolce vita
-In quale film si trova la frase "Che la Forza sia con te"?|Guerre stellari|A qualcuno piace caldo|Il padrino|Via col vento
-In quale film si trova la frase "La vita è come una scatola di cioccolatini"?|Forrest Gump|Blade Runner|Il settimo sigillo|Pulp Fiction
-In quale film si trova la scena delle braccia aperte sulla prua?|Titanic|Via col vento|Il padrino|Pulp Fiction
-In quale film si trova la frase "Houston, abbiamo un problema"?|Apollo 13|E.T. l'extra-terrestre|Titanic|Guerre stellari
-In quale film si trova la frase "Hasta la vista, baby"?|Terminator 2|Pulp Fiction|Il padrino|Ritorno al futuro
-In quale film si trova il bambino che dice "Vedo la gente morta"?|Il sesto senso|Matrix|Un americano a Roma|Casablanca
-In quale film si trova la scelta tra pillola rossa e pillola blu?|Matrix|Casablanca|Blade Runner|Un americano a Roma
-In quale film si trova la bicicletta che vola davanti alla luna?|E.T. l'extra-terrestre|Forrest Gump|Io vi troverò|Il settimo sigillo
-In quale film si trova un'auto DeLorean che viaggia nel tempo?|Ritorno al futuro|Non ci resta che piangere|Ben-Hur|A qualcuno piace caldo
-In quale film si trova la frase "Io ti troverò"?|Io vi troverò|Casablanca|Apollo 13|L'attimo fuggente
-In quale film si trova l'attacco nella doccia al Bates Motel?|Psyco|Casablanca|Quarto potere|Guerre stellari
-In quale film si trova la proposta "che non potrà rifiutare"?|Il padrino|Matrix|Il settimo sigillo|Il sesto senso
-In quale film si trova il bagno nella Fontana di Trevi?|La dolce vita|Titanic|Il settimo sigillo|Pulp Fiction
-In quale film si trova Alberto Sordi che sfida un piatto di spaghetti?|Un americano a Roma|Ritorno al futuro|Blade Runner|Ben-Hur
-In quale film si trova la frase "Suonala, Sam"?|Casablanca|Non ci resta che piangere|Psyco|La dolce vita
-In quale film si trova il ballo di Travolta e Uma Thurman al Jack Rabbit Slim's?|Pulp Fiction|Ben-Hur|A qualcuno piace caldo|Blade Runner
-In quale film si trova la frase "Francamente me ne infischio"?|Via col vento|Titanic|Non ci resta che piangere|Il settimo sigillo
-In quale film si trova la corsa delle bighe?|Ben-Hur|Casablanca|Il sesto senso|A qualcuno piace caldo
-In quale film si trova la lettera scritta a Savonarola?|Non ci resta che piangere|Guerre stellari|Matrix|Psyco
-In quale film si trova la frase "Capitano, mio capitano"?|L'attimo fuggente|Via col vento|A qualcuno piace caldo|Il padrino
-In quale film si trova la partita a scacchi con la Morte?|Il settimo sigillo|Il sesto senso|Casablanca|Matrix
-In quale film si trova la parola "Rosabella" sussurrata?|Quarto potere|A qualcuno piace caldo|Apollo 13|Via col vento
-In quale film si trova la frase "Nessuno è perfetto" come ultima battuta?|A qualcuno piace caldo|Guerre stellari|Il padrino|Matrix
-In quale film si trova il monologo finale delle "lacrime nella pioggia"?|Blade Runner|Io vi troverò|Titanic|Matrix`}},
+In quale film si trova la frase "Domani è un altro giorno"?|Via col vento|Pulp Fiction|Ben-Hur|Apollo 13
+In quale film si trova la frase "Che la Forza sia con te"?|Guerre stellari|Matrix|A qualcuno piace caldo|Terminator 2
+In quale film si trova la frase "La vita è come una scatola di cioccolatini"?|Forrest Gump|Il sesto senso|Guerre stellari|Non ci resta che piangere
+In quale film si trova la scena delle braccia aperte sulla prua?|Titanic|Forrest Gump|Ritorno al futuro|Io vi troverò
+In quale film si trova la frase "Houston, abbiamo un problema"?|Apollo 13|Io vi troverò|Guerre stellari|La dolce vita
+In quale film si trova la frase "Hasta la vista, baby"?|Terminator 2|Il padrino|La dolce vita|Guerre stellari
+In quale film si trova il bambino che dice "Vedo la gente morta"?|Il sesto senso|L'attimo fuggente|E.T. l'extra-terrestre|Ben-Hur
+In quale film si trova la scelta tra pillola rossa e pillola blu?|Matrix|E.T. l'extra-terrestre|Io vi troverò|Blade Runner
+In quale film si trova la bicicletta che vola davanti alla luna?|E.T. l'extra-terrestre|Guerre stellari|Titanic|Matrix
+In quale film si trova un'auto DeLorean che viaggia nel tempo?|Ritorno al futuro|A qualcuno piace caldo|Apollo 13|Matrix
+In quale film si trova la frase "Io ti troverò"?|Io vi troverò|Pulp Fiction|L'attimo fuggente|Blade Runner
+In quale film si trova l'attacco nella doccia al Bates Motel?|Psyco|A qualcuno piace caldo|Forrest Gump|Quarto potere
+In quale film si trova la proposta "che non potrà rifiutare"?|Il padrino|Via col vento|Ben-Hur|Blade Runner
+In quale film si trova il bagno nella Fontana di Trevi?|La dolce vita|Titanic|Blade Runner|Apollo 13
+In quale film si trova Alberto Sordi che sfida un piatto di spaghetti?|Un americano a Roma|Io vi troverò|Ritorno al futuro|Non ci resta che piangere
+In quale film si trova la frase "Suonala, Sam"?|Casablanca|Ritorno al futuro|Pulp Fiction|Terminator 2
+In quale film si trova il ballo di Travolta e Uma Thurman al Jack Rabbit Slim's?|Pulp Fiction|Guerre stellari|Io vi troverò|Psyco
+In quale film si trova la frase "Francamente me ne infischio"?|Via col vento|Il settimo sigillo|Guerre stellari|Quarto potere
+In quale film si trova la corsa delle bighe?|Ben-Hur|Terminator 2|Il settimo sigillo|Titanic
+In quale film si trova la lettera scritta a Savonarola?|Non ci resta che piangere|Il settimo sigillo|Io vi troverò|Ritorno al futuro
+In quale film si trova la frase "Capitano, mio capitano"?|L'attimo fuggente|Il settimo sigillo|Un americano a Roma|Terminator 2
+In quale film si trova la partita a scacchi con la Morte?|Il settimo sigillo|Io vi troverò|Via col vento|Blade Runner
+In quale film si trova la parola "Rosabella" sussurrata?|Quarto potere|Il settimo sigillo|Apollo 13|La dolce vita
+In quale film si trova la frase "Nessuno è perfetto" come ultima battuta?|A qualcuno piace caldo|Casablanca|Non ci resta che piangere|Terminator 2
+In quale film si trova il monologo finale delle "lacrime nella pioggia"?|Blade Runner|Non ci resta che piangere|Titanic|L'attimo fuggente`}},
 
 {cat:"Musica", ico:"🎵", temi:{
 "Musica italiana":`
@@ -771,225 +776,223 @@ Chi compose "I pini di Roma"?|Ottorino Respighi|Alfredo Casella|Gian Francesco M
 In quale anno si tenne il festival di Woodstock?|1969|1967|1971|1965
 Quale cantante portoghese fu detta "la regina del fado"?|Amália Rodrigues|Cesária Évora|Mariza|Dulce Pontes`,
 "Successi internazionali":`
-Chi canta "Bohemian Rhapsody"?|Queen|Oasis|The Police|Dire Straits
-Chi canta "Billie Jean"?|Michael Jackson|The White Stripes|The Rolling Stones|Édith Piaf
-Chi canta "Imagine"?|John Lennon|The Doors|Édith Piaf|U2
-Chi canta "We Will Rock You"?|Queen|Eagles|Coldplay|Billie Eilish
-Chi canta "Someone Like You"?|Adele|The Police|Kylie Minogue|System of a Down
-Chi canta "My Way"?|Frank Sinatra|Pink Floyd|Queen|Guns N' Roses
-Chi canta "What a Wonderful World"?|Louis Armstrong|Katy Perry|John Lennon|The Weeknd
-Chi canta "Yesterday"?|The Beatles|Lady Gaga|Beyoncé|AC
-Chi canta "Viva la vida"?|Coldplay|John Lennon|The Beatles|Rihanna
-Chi canta "Shape of You"?|Ed Sheeran|Katy Perry|Aretha Franklin|Frank Sinatra
-Chi canta "Dancing Queen"?|ABBA|Deep Purple|Rihanna|O-Zone
-Chi canta "Gangnam Style"?|Psy|Britney Spears|The Beatles|Louis Armstrong
-Chi canta "I Will Survive"?|Gloria Gaynor|AC|Bill Haley & His Comets|Bruce Springsteen
-Chi canta "Bad Romance"?|Lady Gaga|a-ha|U2|AC
-Chi canta "Umbrella"?|Rihanna|Radiohead|Billie Eilish|Beyoncé
-Chi canta "Stairway to Heaven"?|Led Zeppelin|Bob Marley|Prince|U2
-Chi canta "Hotel California"?|Eagles|ABBA|Rihanna|The Cranberries
-Chi canta "Beat It"?|Michael Jackson|Billie Eilish|Frank Sinatra|Don McLean
-Chi canta "Wind of Change"?|Scorpions|Dire Straits|AC|Bob Marley
-Chi canta "Light My Fire"?|The Doors|Simon & Garfunkel|Psy|The Police
-Chi canta "Zombie"?|The Cranberries|U2|Eagles|Whitney Houston
-Chi canta "(I Can't Get No) Satisfaction"?|The Rolling Stones|Prince|Beyoncé|Gloria Gaynor
-Chi canta "Can't Get You Out of My Head"?|Kylie Minogue|Radiohead|Katy Perry|Aretha Franklin
-Chi canta "Nothing Else Matters"?|Metallica|The Cranberries|The Weeknd|Oasis
-Chi canta "Another Brick in the Wall"?|Pink Floyd|Prince|John Lennon|Frank Sinatra
-Chi canta "I Kissed a Girl"?|Katy Perry|U2|Eric Clapton|a-ha
-Chi canta "The Sound of Silence"?|Simon & Garfunkel|Pink Floyd|The Police|System of a Down
-Chi canta "Toxic"?|Britney Spears|The White Stripes|Prince|Beyoncé
-Chi canta "Sweet Child O' Mine"?|Guns N' Roses|The Doors|Queen|Deep Purple
-Chi canta "Smoke on the Water"?|Deep Purple|Rihanna|The Doors|The Mamas & the Papas
-Chi canta "Wonderwall"?|Oasis|Louis Armstrong|The Weeknd|Coldplay
-Chi canta "Complicated"?|Avril Lavigne|Céline Dion|ABBA|Kylie Minogue
-Chi canta "Seven Nation Army"?|The White Stripes|Avril Lavigne|Aretha Franklin|David Bowie
-Chi canta "Bad Guy"?|Billie Eilish|Whitney Houston|Metallica|Lady Gaga
-Chi canta "Barbie Girl"?|Aqua|Simon & Garfunkel|Eagles|The Beatles
-Chi canta "It's My Life"?|Bon Jovi|Ed Sheeran|Bill Haley & His Comets|Frank Sinatra
-Chi canta "La vie en rose"?|Édith Piaf|The Cranberries|Bon Jovi|Frank Sinatra
-Chi canta "Space Oddity"?|David Bowie|John Lennon|Scorpions|Kylie Minogue
-Chi canta "Chandelier"?|Sia|The Doors|Dire Straits|The Police
-Chi canta "Dragostea din tei"?|O-Zone|Michael Jackson|Prince|Aqua
-Chi canta "Rolling in the Deep"?|Adele|Bruce Springsteen|Eric Clapton|Kylie Minogue
-Chi canta "With or Without You"?|U2|The Doors|The Cranberries|Metallica
-Chi canta "Every Breath You Take"?|The Police|Rihanna|Édith Piaf|Radiohead
-Chi canta "Take On Me"?|a-ha|Bob Marley|R.E.M.|O-Zone
-Chi canta "Like a Prayer"?|Madonna|John Lennon|Bon Jovi|The Rolling Stones
-Chi canta "Tears in Heaven"?|Eric Clapton|Whitney Houston|The Police|Oasis
-Chi canta "I Will Always Love You nel film "Guardia del corpo""?|Whitney Houston|The Doors|Britney Spears|Avril Lavigne
-Chi canta "My Heart Will Go On"?|Céline Dion|The Doors|Gloria Gaynor|Coldplay
-Chi canta "Purple Rain"?|Prince|a-ha|Adele|The Rolling Stones
-Chi canta "Born in the U.S.A."?|Bruce Springsteen|Billie Eilish|The Police|U2
-Chi canta "Highway to Hell"?|AC|Aqua|Coldplay|Gloria Gaynor
-Chi canta "Losing My Religion"?|R.E.M.|Deep Purple|System of a Down|Ed Sheeran
-Chi canta "Blinding Lights"?|The Weeknd|Ed Sheeran|Aqua|Aretha Franklin
-Chi canta "Single Ladies"?|Beyoncé|Avril Lavigne|Prince|Gloria Gaynor
-Chi canta "Firework"?|Katy Perry|Beyoncé|Prince|R.E.M.
-Chi canta "California Dreamin'"?|The Mamas & the Papas|The Beatles|The Police|a-ha
-Chi canta "American Pie"?|Don McLean|Beyoncé|a-ha|Aqua
-Chi canta "Chop Suey!"?|System of a Down|The Weeknd|Bob Marley|Aqua
-Chi canta "Rock Around the Clock"?|Bill Haley & His Comets|The Cranberries|The White Stripes|R.E.M.
-Chi canta "Sultans of Swing"?|Dire Straits|Bill Haley & His Comets|Psy|Bob Marley
-Chi canta "Creep"?|Radiohead|a-ha|Billie Eilish|Bruce Springsteen
-Chi canta "Respect, resa celebre nel 1967"?|Aretha Franklin|Frank Sinatra|Britney Spears|Simon & Garfunkel
-Chi canta "Blowin' in the Wind"?|Bob Dylan|Whitney Houston|Bon Jovi|Oasis
-Chi canta "No Woman, No Cry"?|Bob Marley|The Doors|Madonna|Simon & Garfunkel`,
+Chi canta "Bohemian Rhapsody"?|Queen|Don McLean|a-ha|The Beatles
+Chi canta "Billie Jean"?|Michael Jackson|O-Zone|Scorpions|Pink Floyd
+Chi canta "Imagine"?|John Lennon|Bob Marley|Britney Spears|Bruce Springsteen
+Chi canta "We Will Rock You"?|Queen|Eagles|Aqua|Whitney Houston
+Chi canta "Someone Like You"?|Adele|Bill Haley & His Comets|Scorpions|Eric Clapton
+Chi canta "My Way"?|Frank Sinatra|Scorpions|Bob Marley|Billie Eilish
+Chi canta "What a Wonderful World"?|Louis Armstrong|Psy|Bob Marley|Whitney Houston
+Chi canta "Yesterday"?|The Beatles|The Cranberries|Aqua|Scorpions
+Chi canta "Viva la vida"?|Coldplay|Édith Piaf|Frank Sinatra|Don McLean
+Chi canta "Shape of You"?|Ed Sheeran|Britney Spears|Katy Perry|Simon & Garfunkel
+Chi canta "Dancing Queen"?|ABBA|U2|Rihanna|Édith Piaf
+Chi canta "Gangnam Style"?|Psy|Radiohead|Lady Gaga|David Bowie
+Chi canta "I Will Survive"?|Gloria Gaynor|U2|The Cranberries|Deep Purple
+Chi canta "Bad Romance"?|Lady Gaga|The White Stripes|Bruce Springsteen|Prince
+Chi canta "Umbrella"?|Rihanna|Avril Lavigne|Metallica|O-Zone
+Chi canta "Stairway to Heaven"?|Led Zeppelin|Ed Sheeran|Bon Jovi|Katy Perry
+Chi canta "Hotel California"?|Eagles|Bruce Springsteen|Deep Purple|Metallica
+Chi canta "Beat It"?|Michael Jackson|Madonna|Led Zeppelin|Britney Spears
+Chi canta "Wind of Change"?|Scorpions|Radiohead|Metallica|Louis Armstrong
+Chi canta "Light My Fire"?|The Doors|Louis Armstrong|Oasis|Sia
+Chi canta "Zombie"?|The Cranberries|David Bowie|The Mamas & the Papas|Aqua
+Chi canta "(I Can't Get No) Satisfaction"?|The Rolling Stones|Radiohead|Eric Clapton|The Mamas & the Papas
+Chi canta "Can't Get You Out of My Head"?|Kylie Minogue|Édith Piaf|Aretha Franklin|System of a Down
+Chi canta "Nothing Else Matters"?|Metallica|Gloria Gaynor|Bob Dylan|The Weeknd
+Chi canta "Another Brick in the Wall"?|Pink Floyd|Led Zeppelin|Frank Sinatra|Adele
+Chi canta "I Kissed a Girl"?|Katy Perry|Kylie Minogue|Bob Marley|Beyoncé
+Chi canta "The Sound of Silence"?|Simon & Garfunkel|Katy Perry|Whitney Houston|Gloria Gaynor
+Chi canta "Toxic"?|Britney Spears|Bruce Springsteen|Frank Sinatra|Don McLean
+Chi canta "Sweet Child O' Mine"?|Guns N' Roses|Bill Haley & His Comets|Lady Gaga|Don McLean
+Chi canta "Smoke on the Water"?|Deep Purple|Coldplay|David Bowie|System of a Down
+Chi canta "Wonderwall"?|Oasis|Radiohead|Kylie Minogue|Céline Dion
+Chi canta "Complicated"?|Avril Lavigne|Édith Piaf|Bob Dylan|The Mamas & the Papas
+Chi canta "Seven Nation Army"?|The White Stripes|Radiohead|R.E.M.|Lady Gaga
+Chi canta "Bad Guy"?|Billie Eilish|Madonna|Bill Haley & His Comets|a-ha
+Chi canta "Barbie Girl"?|Aqua|Rihanna|Avril Lavigne|Édith Piaf
+Chi canta "It's My Life"?|Bon Jovi|Whitney Houston|The White Stripes|AC
+Chi canta "La vie en rose"?|Édith Piaf|The Mamas & the Papas|The Doors|Céline Dion
+Chi canta "Space Oddity"?|David Bowie|Michael Jackson|The Weeknd|Gloria Gaynor
+Chi canta "Chandelier"?|Sia|Deep Purple|Whitney Houston|Billie Eilish
+Chi canta "Dragostea din tei"?|O-Zone|Metallica|Rihanna|Beyoncé
+Chi canta "Rolling in the Deep"?|Adele|Bob Dylan|The Rolling Stones|The Weeknd
+Chi canta "With or Without You"?|U2|Don McLean|Louis Armstrong|AC
+Chi canta "Every Breath You Take"?|The Police|John Lennon|System of a Down|Coldplay
+Chi canta "Take On Me"?|a-ha|Sia|Céline Dion|Katy Perry
+Chi canta "Like a Prayer"?|Madonna|Deep Purple|The Cranberries|Oasis
+Chi canta "Tears in Heaven"?|Eric Clapton|Oasis|Louis Armstrong|Adele
+Chi canta "I Will Always Love You" nel film Guardia del corpo?|Whitney Houston|Bruce Springsteen|ABBA|Billie Eilish
+Chi canta "My Heart Will Go On"?|Céline Dion|Whitney Houston|Deep Purple|R.E.M.
+Chi canta "Purple Rain"?|Prince|Bill Haley & His Comets|The Doors|Bruce Springsteen
+Chi canta "Born in the U.S.A."?|Bruce Springsteen|Frank Sinatra|David Bowie|Deep Purple
+Chi canta "Highway to Hell"?|AC|U2|The White Stripes|Oasis
+Chi canta "Losing My Religion"?|R.E.M.|Adele|Queen|The White Stripes
+Chi canta "Blinding Lights"?|The Weeknd|R.E.M.|System of a Down|Guns N' Roses
+Chi canta "Single Ladies"?|Beyoncé|Bob Dylan|a-ha|John Lennon
+Chi canta "Firework"?|Katy Perry|Queen|The Doors|Aretha Franklin
+Chi canta "California Dreamin'"?|The Mamas & the Papas|The Weeknd|R.E.M.|Psy
+Chi canta "American Pie"?|Don McLean|Lady Gaga|Gloria Gaynor|Whitney Houston
+Chi canta "Chop Suey!"?|System of a Down|Radiohead|Pink Floyd|Lady Gaga
+Chi canta "Rock Around the Clock"?|Bill Haley & His Comets|Eric Clapton|AC|Prince
+Chi canta "Sultans of Swing"?|Dire Straits|Rihanna|Louis Armstrong|O-Zone
+Chi canta "Creep"?|Radiohead|Coldplay|Bob Dylan|Don McLean
+Chi canta "Respect", resa celebre nel 1967?|Aretha Franklin|The Rolling Stones|Oasis|AC
+Chi canta "Blowin' in the Wind"?|Bob Dylan|Coldplay|Louis Armstrong|Eagles
+Chi canta "No Woman, No Cry"?|Bob Marley|Bob Dylan|Ed Sheeran|Eric Clapton`,
 "Successi italiani":`
-Chi canta "Certe notti"?|Ligabue|Lùnapop|Lucio Battisti|Andrea Bocelli
-Chi canta "Vita spericolata"?|Vasco Rossi|Zucchero|Raffaella Carrà|Fiorella Mannoia
-Chi canta "Gloria, del 1979"?|Umberto Tozzi|Laura Pausini|Arisa|Antonello Venditti
-Chi canta "L'italiano"?|Toto Cutugno|Giorgio Gaber|Ricchi e Poveri|Eros Ramazzotti
-Chi canta "Felicità"?|Al Bano e Romina Power|Eros Ramazzotti|Franco Battiato|Laura Pausini
-Chi canta "Sarà perché ti amo"?|Ricchi e Poveri|Al Bano e Romina Power|Zucchero|Ornella Vanoni
-Chi canta "La solitudine"?|Laura Pausini|Gianni Morandi|Lucio Battisti|Premiata Forneria Marconi
-Chi canta "Con te partirò"?|Andrea Bocelli|Vasco Rossi|Zucchero|Mia Martini
-Chi canta "Senza una donna"?|Zucchero|883|Ligabue|Francesco De Gregori
-Chi canta "Più bella cosa"?|Eros Ramazzotti|Laura Pausini|Colapesce Dimartino|Lucio Dalla
-Chi canta "Soldi"?|Mahmood|Franco Battiato|883|Mia Martini
-Chi canta "Occidentali's Karma"?|Francesco Gabbani|883|Lazza|Franco Battiato
-Chi canta "Andiamo a comandare"?|Fabio Rovazzi|Luigi Tenco|Gianni Morandi|Arisa
-Chi canta "Roma-Bangkok, con Giusy Ferreri"?|Baby K|Ricchi e Poveri|Umberto Tozzi|Mina
-Chi canta "L'ombelico del mondo"?|Jovanotti|Laura Pausini|Ligabue|Ornella Vanoni
-Chi canta "Ti amo"?|Umberto Tozzi|883|Toto Cutugno|Paolo Conte
-Chi canta "Se telefonando"?|Mina|Baby K|Ornella Vanoni|Francesco De Gregori
-Chi canta "Il cielo in una stanza, dal suo autore"?|Gino Paoli|Antonello Venditti|Lucio Battisti|Vasco Rossi
-Chi canta "Sapore di sale"?|Gino Paoli|Umberto Tozzi|Tiziano Ferro|Ligabue
-Chi canta "Il mio canto libero"?|Lucio Battisti|Antonello Venditti|Gianni Morandi|Adriano Celentano
-Chi canta "La canzone del sole"?|Lucio Battisti|Mina|Zucchero|Marco Mengoni
-Chi canta "4/3/1943"?|Lucio Dalla|Arisa|Francesco Gabbani|Gianna Nannini
-Chi canta "Attenti al lupo"?|Lucio Dalla|Umberto Tozzi|Loredana Bertè|Ricchi e Poveri
-Chi canta "Buonanotte fiorellino"?|Francesco De Gregori|Eros Ramazzotti|Mia Martini|Zucchero
-Chi canta "Roma capoccia"?|Antonello Venditti|Arisa|Al Bano e Romina Power|Fabrizio De André
-Chi canta "Bocca di Rosa"?|Fabrizio De André|Laura Pausini|Toto Cutugno|Elisa
-Chi canta "Centro di gravità permanente"?|Franco Battiato|Luigi Tenco|Ornella Vanoni|Paolo Conte
-Chi canta "Almeno tu nell'universo"?|Mia Martini|Lazza|Enzo Jannacci|Ligabue
-Chi canta "Sei bellissima"?|Loredana Bertè|Adriano Celentano|Mia Martini|Vasco Rossi
-Chi canta "Sei nell'anima"?|Gianna Nannini|Mina|Lucio Dalla|Baby K
-Chi canta "Fatti mandare dalla mamma"?|Gianni Morandi|Laura Pausini|Raffaella Carrà|Mahmood
-Chi canta "Il ragazzo della via Gluck"?|Adriano Celentano|Umberto Tozzi|Andrea Bocelli|Paolo Conte
-Chi canta "Sincerità"?|Arisa|Lazza|Colapesce Dimartino|883
-Chi canta "Come saprei"?|Giorgia|Ricchi e Poveri|Gianni Morandi|Lazza
-Chi canta "L'essenziale"?|Marco Mengoni|Loredana Bertè|Gino Paoli|Pino Daniele
-Chi canta "Due vite"?|Marco Mengoni|Enzo Jannacci|Gianni Morandi|Al Bano e Romina Power
-Chi canta "Perdono, del 2001"?|Tiziano Ferro|Giorgia|Paolo Conte|Pino Daniele
-Chi canta "Quando"?|Pino Daniele|Andrea Bocelli|Paolo Conte|Adriano Celentano
-Chi canta "Nord sud ovest est"?|883|Fabio Rovazzi|Giorgio Gaber|Lùnapop
-Chi canta "Il pescatore"?|Fabrizio De André|Arisa|Gianna Nannini|Marco Mengoni
-Chi canta "Rumore"?|Raffaella Carrà|Lucio Battisti|Lazza|Toto Cutugno
-Chi canta "A far l'amore comincia tu"?|Raffaella Carrà|Adriano Celentano|Al Bano e Romina Power|Antonello Venditti
-Chi canta "50 Special"?|Lùnapop|Elisa|883|Gino Paoli
-Chi canta "Luce (tramonti a nord est)"?|Elisa|Pino Daniele|Al Bano e Romina Power|Eros Ramazzotti
-Chi canta "Quello che le donne non dicono"?|Fiorella Mannoia|Gianni Morandi|Gino Paoli|Umberto Tozzi
-Chi canta "Musica leggerissima"?|Colapesce Dimartino|Francesco De Gregori|Mia Martini|Toto Cutugno
-Chi canta "Cenere"?|Lazza|Ligabue|Elisa|Giorgio Gaber
-Chi canta "Una lunga storia d'amore"?|Gino Paoli|Mahmood|Luigi Tenco|Ligabue
-Chi canta "La donna cannone"?|Francesco De Gregori|Mahmood|Colapesce Dimartino|Raffaella Carrà
-Chi canta "Vedrai, vedrai"?|Luigi Tenco|Francesco De Gregori|Enzo Jannacci|Fabio Rovazzi
-Chi canta "Senza fine"?|Ornella Vanoni|Ligabue|Mina|Fiorella Mannoia
-Chi canta "Amarsi un po'"?|Lucio Battisti|Raffaella Carrà|Pino Daniele|Premiata Forneria Marconi
-Chi canta "Un'avventura, a Sanremo 1969"?|Lucio Battisti|Toto Cutugno|Franco Battiato|Paolo Conte
-Chi canta "Impressioni di settembre"?|Premiata Forneria Marconi|Fabio Rovazzi|Eros Ramazzotti|Enzo Jannacci
-Chi canta "Via con me"?|Paolo Conte|Eros Ramazzotti|Antonello Venditti|Giorgio Gaber
-Chi canta "Lo shampoo"?|Giorgio Gaber|Premiata Forneria Marconi|Umberto Tozzi|Ricchi e Poveri
-Chi canta "Vengo anch'io. No, tu no"?|Enzo Jannacci|Giorgia|Lùnapop|Paolo Conte`,
+Chi canta "Certe notti"?|Ligabue|Fabio Rovazzi|Mia Martini|Al Bano e Romina Power
+Chi canta "Vita spericolata"?|Vasco Rossi|Al Bano e Romina Power|Arisa|Fabrizio De André
+Chi canta "Gloria" del 1979?|Umberto Tozzi|Giorgio Gaber|Raffaella Carrà|Adriano Celentano
+Chi canta "L'italiano"?|Toto Cutugno|Fiorella Mannoia|Laura Pausini|Antonello Venditti
+Chi canta "Felicità"?|Al Bano e Romina Power|Vasco Rossi|Enzo Jannacci|Raffaella Carrà
+Chi canta "Sarà perché ti amo"?|Ricchi e Poveri|883|Baby K|Lucio Dalla
+Chi canta "La solitudine"?|Laura Pausini|Giorgia|Lucio Dalla|Fabrizio De André
+Chi canta "Con te partirò"?|Andrea Bocelli|Arisa|Lazza|Loredana Bertè
+Chi canta "Senza una donna"?|Zucchero|Antonello Venditti|Marco Mengoni|Loredana Bertè
+Chi canta "Più bella cosa"?|Eros Ramazzotti|Gino Paoli|Baby K|Elisa
+Chi canta "Soldi"?|Mahmood|Raffaella Carrà|Lucio Dalla|Lazza
+Chi canta "Occidentali's Karma"?|Francesco Gabbani|Francesco De Gregori|Franco Battiato|Mina
+Chi canta "Andiamo a comandare"?|Fabio Rovazzi|Colapesce Dimartino|Francesco De Gregori|Ricchi e Poveri
+Chi canta "Roma-Bangkok" con Giusy Ferreri?|Baby K|Ligabue|Mahmood|Gianni Morandi
+Chi canta "L'ombelico del mondo"?|Jovanotti|Gino Paoli|Lucio Battisti|Gianna Nannini
+Chi canta "Ti amo"?|Umberto Tozzi|Ricchi e Poveri|Zucchero|Jovanotti
+Chi canta "Se telefonando"?|Mina|Franco Battiato|Marco Mengoni|Pino Daniele
+Chi canta "Sapore di sale"?|Gino Paoli|Antonello Venditti|Marco Mengoni|Baby K
+Chi canta "Il mio canto libero"?|Lucio Battisti|Adriano Celentano|Lazza|Luigi Tenco
+Chi canta "La canzone del sole"?|Lucio Battisti|Gianni Morandi|Luigi Tenco|Loredana Bertè
+Chi canta "4/3/1943"?|Lucio Dalla|Paolo Conte|Elisa|Lùnapop
+Chi canta "Attenti al lupo"?|Lucio Dalla|Gino Paoli|Marco Mengoni|Fabrizio De André
+Chi canta "Buonanotte fiorellino"?|Francesco De Gregori|Marco Mengoni|Lucio Dalla|Fiorella Mannoia
+Chi canta "Roma capoccia"?|Antonello Venditti|Mia Martini|Loredana Bertè|Mina
+Chi canta "Bocca di Rosa"?|Fabrizio De André|Gianna Nannini|Premiata Forneria Marconi|Zucchero
+Chi canta "Centro di gravità permanente"?|Franco Battiato|Ligabue|Toto Cutugno|883
+Chi canta "Almeno tu nell'universo"?|Mia Martini|Lucio Dalla|Lùnapop|Arisa
+Chi canta "Sei bellissima"?|Loredana Bertè|Giorgio Gaber|Ligabue|Baby K
+Chi canta "Sei nell'anima"?|Gianna Nannini|Giorgio Gaber|Lazza|Luigi Tenco
+Chi canta "Fatti mandare dalla mamma"?|Gianni Morandi|Arisa|Raffaella Carrà|Ricchi e Poveri
+Chi canta "Il ragazzo della via Gluck"?|Adriano Celentano|Francesco Gabbani|Ligabue|Pino Daniele
+Chi canta "Sincerità"?|Arisa|Fabio Rovazzi|Ricchi e Poveri|Luigi Tenco
+Chi canta "Come saprei"?|Giorgia|Gianna Nannini|Enzo Jannacci|Ricchi e Poveri
+Chi canta "L'essenziale"?|Marco Mengoni|Elisa|Fiorella Mannoia|Andrea Bocelli
+Chi canta "Due vite"?|Marco Mengoni|Fabio Rovazzi|Colapesce Dimartino|Paolo Conte
+Chi canta "Perdono" del 2001?|Tiziano Ferro|Francesco De Gregori|Eros Ramazzotti|Toto Cutugno
+Chi canta "Quando"?|Pino Daniele|Baby K|Mahmood|Lùnapop
+Chi canta "Nord sud ovest est"?|883|Arisa|Francesco De Gregori|Fabrizio De André
+Chi canta "Il pescatore"?|Fabrizio De André|Baby K|Gino Paoli|Al Bano e Romina Power
+Chi canta "Rumore"?|Raffaella Carrà|Arisa|Luigi Tenco|Lùnapop
+Chi canta "A far l'amore comincia tu"?|Raffaella Carrà|Andrea Bocelli|Loredana Bertè|Fabio Rovazzi
+Chi canta "50 Special"?|Lùnapop|Elisa|Giorgio Gaber|Gino Paoli
+Chi canta "Luce (tramonti a nord est)"?|Elisa|Raffaella Carrà|Colapesce Dimartino|Laura Pausini
+Chi canta "Quello che le donne non dicono"?|Fiorella Mannoia|Raffaella Carrà|Francesco De Gregori|Umberto Tozzi
+Chi canta "Musica leggerissima"?|Colapesce Dimartino|Paolo Conte|Raffaella Carrà|Andrea Bocelli
+Chi canta "Cenere"?|Lazza|Adriano Celentano|Al Bano e Romina Power|Vasco Rossi
+Chi canta "Una lunga storia d'amore"?|Gino Paoli|Lucio Dalla|Giorgia|Mia Martini
+Chi canta "La donna cannone"?|Francesco De Gregori|Vasco Rossi|Andrea Bocelli|Mia Martini
+Chi canta "Vedrai, vedrai"?|Luigi Tenco|Mahmood|Ligabue|Premiata Forneria Marconi
+Chi canta "Amarsi un po'"?|Lucio Battisti|Gino Paoli|Marco Mengoni|Antonello Venditti
+Chi canta "Un'avventura", a Sanremo 1969?|Lucio Battisti|Gianna Nannini|Raffaella Carrà|Mahmood
+Chi canta "Impressioni di settembre"?|Premiata Forneria Marconi|Raffaella Carrà|Gino Paoli|Loredana Bertè
+Chi canta "Via con me"?|Paolo Conte|Gino Paoli|Raffaella Carrà|Elisa
+Chi canta "Lo shampoo"?|Giorgio Gaber|Pino Daniele|Vasco Rossi|Luigi Tenco
+Chi canta "Vengo anch'io. No, tu no"?|Enzo Jannacci|Paolo Conte|Ligabue|Giorgia`,
 "Gruppi e Paesi":`
-Da quale Paese viene questo artista o gruppo: Queen?|Regno Unito|Danimarca|Germania|Spagna
-Da quale Paese viene questo artista o gruppo: Metallica?|Stati Uniti|Colombia|Capo Verde|Giamaica
-Da quale Paese viene questo artista o gruppo: Måneskin?|Italia|Norvegia|Finlandia|Australia
-Da quale Paese viene questo artista o gruppo: BTS?|Corea del Sud|Italia|Finlandia|Sudafrica
-Da quale Paese viene questo artista o gruppo: The Rolling Stones?|Regno Unito|Stati Uniti|Colombia|Moldavia
-Da quale Paese viene questo artista o gruppo: Shakira?|Colombia|Finlandia|Regno Unito|Moldavia
-Da quale Paese viene questo artista o gruppo: AC/DC?|Australia|Danimarca|Canada|Sudafrica
-Da quale Paese viene questo artista o gruppo: Rammstein?|Germania|Australia|Belgio|Islanda
-Da quale Paese viene questo artista o gruppo: Scorpions?|Germania|Corea del Sud|Danimarca|Cuba
-Da quale Paese viene questo artista o gruppo: The Cranberries?|Irlanda|Svezia|Italia|Australia
-Da quale Paese viene questo artista o gruppo: Daft Punk?|Francia|Italia|Islanda|Austria
-Da quale Paese viene questo artista o gruppo: Roxette?|Svezia|Belgio|Australia|Norvegia
-Da quale Paese viene questo artista o gruppo: a-ha?|Norvegia|Irlanda|Belgio|Cuba
-Da quale Paese viene questo artista o gruppo: Björk?|Islanda|Sudafrica|Belgio|Austria
-Da quale Paese viene questo artista o gruppo: Kraftwerk?|Germania|Australia|Austria|Regno Unito
-Da quale Paese viene questo artista o gruppo: Tokio Hotel?|Germania|Francia|Irlanda|Spagna
-Da quale Paese viene questo artista o gruppo: Nightwish?|Finlandia|Colombia|Giamaica|Italia
-Da quale Paese viene questo artista o gruppo: Lordi?|Finlandia|Germania|Capo Verde|Canada
-Da quale Paese viene questo artista o gruppo: Pink Floyd?|Regno Unito|Capo Verde|Cuba|Sudafrica
-Da quale Paese viene questo artista o gruppo: Coldplay?|Regno Unito|Corea del Sud|Francia|Svezia
-Da quale Paese viene questo artista o gruppo: Nirvana?|Stati Uniti|Italia|Irlanda|Regno Unito
-Da quale Paese viene questo artista o gruppo: Céline Dion?|Canada|Capo Verde|Norvegia|Stati Uniti
-Da quale Paese viene questo artista o gruppo: Justin Bieber?|Canada|Italia|Irlanda|Stati Uniti
-Da quale Paese viene questo artista o gruppo: Rihanna?|Barbados|Cuba|Francia|Danimarca
-Da quale Paese viene questo artista o gruppo: Bob Marley?|Giamaica|Corea del Sud|Australia|Bosnia ed Erzegovina
-Da quale Paese viene questo artista o gruppo: Julio Iglesias?|Spagna|Belgio|Capo Verde|Irlanda
-Da quale Paese viene questo artista o gruppo: Édith Piaf?|Francia|Grecia|Finlandia|Danimarca
-Da quale Paese viene questo artista o gruppo: Psy?|Corea del Sud|Cuba|Canada|Stati Uniti
-Da quale Paese viene questo artista o gruppo: O-Zone?|Moldavia|Norvegia|Corea del Sud|Svezia
-Da quale Paese viene questo artista o gruppo: Aqua?|Danimarca|Giamaica|Australia|Grecia
-Da quale Paese viene questo artista o gruppo: Kylie Minogue?|Australia|Giamaica|Spagna|Svezia
-Da quale Paese viene questo artista o gruppo: Nickelback?|Canada|Corea del Sud|Norvegia|Grecia
-Da quale Paese viene questo artista o gruppo: Stromae?|Belgio|Canada|Grecia|Spagna
-Da quale Paese viene questo artista o gruppo: Goran Bregović?|Bosnia ed Erzegovina|Austria|Grecia|Canada
-Da quale Paese viene questo artista o gruppo: Cesária Évora?|Capo Verde|Austria|Spagna|Danimarca
-Da quale Paese viene questo artista o gruppo: Miriam Makeba?|Sudafrica|Danimarca|Australia|Capo Verde
-Da quale Paese viene questo artista o gruppo: Buena Vista Social Club?|Cuba|Corea del Sud|Colombia|Regno Unito
-Da quale Paese viene questo artista o gruppo: Falco?|Austria|Islanda|Regno Unito|Cuba
-Da quale Paese viene questo artista o gruppo: Vangelis?|Grecia|Sudafrica|Australia|Stati Uniti
-Da quale Paese viene questo artista o gruppo: Sigur Rós?|Islanda|Canada|Francia|Belgio`,
+Da quale Paese viene questo artista o gruppo: Queen?|Regno Unito|Norvegia|Spagna|Australia
+Da quale Paese viene questo artista o gruppo: Metallica?|Stati Uniti|Italia|Francia|Barbados
+Da quale Paese viene questo artista o gruppo: Måneskin?|Italia|Giamaica|Canada|Danimarca
+Da quale Paese viene questo artista o gruppo: BTS?|Corea del Sud|Regno Unito|Francia|Irlanda
+Da quale Paese viene questo artista o gruppo: The Rolling Stones?|Regno Unito|Spagna|Austria|Danimarca
+Da quale Paese viene questo artista o gruppo: Shakira?|Colombia|Spagna|Stati Uniti|Francia
+Da quale Paese viene questo artista o gruppo: AC/DC?|Australia|Giamaica|Barbados|Danimarca
+Da quale Paese viene questo artista o gruppo: Rammstein?|Germania|Colombia|Irlanda|Capo Verde
+Da quale Paese viene questo artista o gruppo: Scorpions?|Germania|Austria|Finlandia|Stati Uniti
+Da quale Paese viene questo artista o gruppo: The Cranberries?|Irlanda|Giamaica|Austria|Norvegia
+Da quale Paese viene questo artista o gruppo: Daft Punk?|Francia|Norvegia|Giamaica|Belgio
+Da quale Paese viene questo artista o gruppo: Roxette?|Svezia|Austria|Islanda|Grecia
+Da quale Paese viene questo artista o gruppo: a-ha?|Norvegia|Australia|Sudafrica|Belgio
+Da quale Paese viene questo artista o gruppo: Björk?|Islanda|Irlanda|Svezia|Grecia
+Da quale Paese viene questo artista o gruppo: Kraftwerk?|Germania|Svezia|Belgio|Italia
+Da quale Paese viene questo artista o gruppo: Tokio Hotel?|Germania|Bosnia ed Erzegovina|Australia|Belgio
+Da quale Paese viene questo artista o gruppo: Nightwish?|Finlandia|Sudafrica|Norvegia|Australia
+Da quale Paese viene questo artista o gruppo: Lordi?|Finlandia|Sudafrica|Norvegia|Bosnia ed Erzegovina
+Da quale Paese viene questo artista o gruppo: Pink Floyd?|Regno Unito|Francia|Austria|Colombia
+Da quale Paese viene questo artista o gruppo: Coldplay?|Regno Unito|Sudafrica|Corea del Sud|Bosnia ed Erzegovina
+Da quale Paese viene questo artista o gruppo: Nirvana?|Stati Uniti|Islanda|Francia|Australia
+Da quale Paese viene questo artista o gruppo: Céline Dion?|Canada|Finlandia|Italia|Moldavia
+Da quale Paese viene questo artista o gruppo: Justin Bieber?|Canada|Austria|Corea del Sud|Moldavia
+Da quale Paese viene questo artista o gruppo: Rihanna?|Barbados|Austria|Islanda|Capo Verde
+Da quale Paese viene questo artista o gruppo: Bob Marley?|Giamaica|Finlandia|Moldavia|Italia
+Da quale Paese viene questo artista o gruppo: Julio Iglesias?|Spagna|Islanda|Francia|Norvegia
+Da quale Paese viene questo artista o gruppo: Édith Piaf?|Francia|Moldavia|Grecia|Colombia
+Da quale Paese viene questo artista o gruppo: Psy?|Corea del Sud|Stati Uniti|Barbados|Canada
+Da quale Paese viene questo artista o gruppo: O-Zone?|Moldavia|Australia|Spagna|Bosnia ed Erzegovina
+Da quale Paese viene questo artista o gruppo: Aqua?|Danimarca|Svezia|Colombia|Canada
+Da quale Paese viene questo artista o gruppo: Kylie Minogue?|Australia|Stati Uniti|Bosnia ed Erzegovina|Canada
+Da quale Paese viene questo artista o gruppo: Nickelback?|Canada|Colombia|Spagna|Australia
+Da quale Paese viene questo artista o gruppo: Stromae?|Belgio|Australia|Danimarca|Spagna
+Da quale Paese viene questo artista o gruppo: Goran Bregović?|Bosnia ed Erzegovina|Austria|Irlanda|Colombia
+Da quale Paese viene questo artista o gruppo: Cesária Évora?|Capo Verde|Australia|Stati Uniti|Austria
+Da quale Paese viene questo artista o gruppo: Miriam Makeba?|Sudafrica|Austria|Capo Verde|Colombia
+Da quale Paese viene questo artista o gruppo: Buena Vista Social Club?|Cuba|Islanda|Corea del Sud|Moldavia
+Da quale Paese viene questo artista o gruppo: Falco?|Austria|Germania|Bosnia ed Erzegovina|Norvegia
+Da quale Paese viene questo artista o gruppo: Vangelis?|Grecia|Sudafrica|Belgio|Irlanda
+Da quale Paese viene questo artista o gruppo: Sigur Rós?|Islanda|Spagna|Capo Verde|Moldavia`,
 "Opere e compositori":`
-Chi ha composto "Rigoletto"?|Giuseppe Verdi|Umberto Giordano|Georges Bizet|Georg Friedrich Händel
-Chi ha composto "La bohème"?|Giacomo Puccini|Carl Maria von Weber|Jacques Offenbach|Claudio Monteverdi
-Chi ha composto "Il flauto magico"?|Wolfgang Amadeus Mozart|Maurice Ravel|Gustav Holst|Gaetano Donizetti
-Chi ha composto "Nabucco"?|Giuseppe Verdi|Carl Maria von Weber|Wolfgang Amadeus Mozart|Ludwig van Beethoven
-Chi ha composto "Madama Butterfly"?|Giacomo Puccini|Igor Stravinskij|Gaetano Donizetti|Giuseppe Verdi
-Chi ha composto "Aida"?|Giuseppe Verdi|Charles Gounod|Umberto Giordano|Ludwig van Beethoven
-Chi ha composto "Carmen"?|Georges Bizet|Igor Stravinskij|Gustav Holst|George Gershwin
-Chi ha composto "Turandot"?|Giacomo Puccini|Georges Bizet|Wolfgang Amadeus Mozart|Ludwig van Beethoven
-Chi ha composto "Il trovatore"?|Giuseppe Verdi|Richard Wagner|Wolfgang Amadeus Mozart|Igor Stravinskij
-Chi ha composto "Le nozze di Figaro"?|Wolfgang Amadeus Mozart|Edvard Grieg|George Gershwin|Giacomo Puccini
-Chi ha composto "Don Giovanni"?|Wolfgang Amadeus Mozart|Georges Bizet|Franz Lehár|Ruggero Leoncavallo
-Chi ha composto "Norma"?|Vincenzo Bellini|Carl Maria von Weber|Franz Lehár|Charles Gounod
-Chi ha composto "Lucia di Lammermoor"?|Gaetano Donizetti|Georg Friedrich Händel|Carl Maria von Weber|Edvard Grieg
-Chi ha composto "L'elisir d'amore"?|Gaetano Donizetti|Georg Friedrich Händel|Ludwig van Beethoven|Wolfgang Amadeus Mozart
-Chi ha composto "Pagliacci"?|Ruggero Leoncavallo|Georg Friedrich Händel|Umberto Giordano|Wolfgang Amadeus Mozart
-Chi ha composto "Fidelio"?|Ludwig van Beethoven|Richard Wagner|Maurice Ravel|Georges Bizet
-Chi ha composto "Falstaff"?|Giuseppe Verdi|Vincenzo Bellini|Richard Wagner|Ludwig van Beethoven
-Chi ha composto "Così fan tutte"?|Wolfgang Amadeus Mozart|Jacques Offenbach|George Gershwin|Umberto Giordano
-Chi ha composto "Parsifal"?|Richard Wagner|Georges Bizet|Ruggero Leoncavallo|Giuseppe Verdi
-Chi ha composto "Lohengrin"?|Richard Wagner|George Gershwin|Ludwig van Beethoven|Franz Lehár
-Chi ha composto "Tristano e Isotta"?|Richard Wagner|Claudio Monteverdi|Wolfgang Amadeus Mozart|Vincenzo Bellini
-Chi ha composto "Faust"?|Charles Gounod|George Gershwin|Jacques Offenbach|Vincenzo Bellini
-Chi ha composto "I racconti di Hoffmann"?|Jacques Offenbach|Wolfgang Amadeus Mozart|Giacomo Puccini|Richard Wagner
-Chi ha composto "La vedova allegra"?|Franz Lehár|Umberto Giordano|Ruggero Leoncavallo|Georges Bizet
-Chi ha composto "Il franco cacciatore"?|Carl Maria von Weber|Ruggero Leoncavallo|Franz Lehár|Vincenzo Bellini
-Chi ha composto "Andrea Chénier"?|Umberto Giordano|Giuseppe Verdi|Georges Bizet|Wolfgang Amadeus Mozart
-Chi ha composto "L'Orfeo, del 1607"?|Claudio Monteverdi|Gaetano Donizetti|Ludwig van Beethoven|Georges Bizet
-Chi ha composto "I puritani"?|Vincenzo Bellini|Richard Wagner|Umberto Giordano|Georg Friedrich Händel
-Chi ha composto "Boléro"?|Maurice Ravel|Carl Maria von Weber|Richard Wagner|Igor Stravinskij
-Chi ha composto "Rapsodia in blu"?|George Gershwin|Wolfgang Amadeus Mozart|Jacques Offenbach|Giacomo Puccini
-Chi ha composto "La sagra della primavera"?|Igor Stravinskij|Georg Friedrich Händel|Carl Maria von Weber|Wolfgang Amadeus Mozart
-Chi ha composto "Messiah"?|Georg Friedrich Händel|Franz Lehár|Giacomo Puccini|Maurice Ravel
-Chi ha composto "Peer Gynt"?|Edvard Grieg|Giacomo Puccini|Giuseppe Verdi|Wolfgang Amadeus Mozart
-Chi ha composto "I pianeti"?|Gustav Holst|Edvard Grieg|Wolfgang Amadeus Mozart|Vincenzo Bellini`,
+Chi ha composto "Rigoletto"?|Giuseppe Verdi|Giacomo Puccini|George Gershwin|Wolfgang Amadeus Mozart
+Chi ha composto "La bohème"?|Giacomo Puccini|Giuseppe Verdi|Gioachino Rossini|Georges Bizet
+Chi ha composto "Il flauto magico"?|Wolfgang Amadeus Mozart|Claudio Monteverdi|Maurice Ravel|Giuseppe Verdi
+Chi ha composto "Nabucco"?|Giuseppe Verdi|Umberto Giordano|Wolfgang Amadeus Mozart|Georges Bizet
+Chi ha composto "Madama Butterfly"?|Giacomo Puccini|Jacques Offenbach|Gustav Holst|Gaetano Donizetti
+Chi ha composto "Aida"?|Giuseppe Verdi|Ludwig van Beethoven|Richard Wagner|Ruggero Leoncavallo
+Chi ha composto "Carmen"?|Georges Bizet|Jacques Offenbach|Claudio Monteverdi|Igor Stravinskij
+Chi ha composto "Turandot"?|Giacomo Puccini|Franz Lehár|Georges Bizet|Charles Gounod
+Chi ha composto "Il trovatore"?|Giuseppe Verdi|Maurice Ravel|Richard Wagner|Ruggero Leoncavallo
+Chi ha composto "Le nozze di Figaro"?|Wolfgang Amadeus Mozart|Richard Wagner|Georg Friedrich Händel|Edvard Grieg
+Chi ha composto "Don Giovanni"?|Wolfgang Amadeus Mozart|Igor Stravinskij|Gaetano Donizetti|Umberto Giordano
+Chi ha composto "Norma"?|Vincenzo Bellini|Carl Maria von Weber|Ruggero Leoncavallo|Gustav Holst
+Chi ha composto "Lucia di Lammermoor"?|Gaetano Donizetti|Giuseppe Verdi|Maurice Ravel|Franz Lehár
+Chi ha composto "L'elisir d'amore"?|Gaetano Donizetti|Giacomo Puccini|Gustav Holst|Georg Friedrich Händel
+Chi ha composto "Pagliacci"?|Ruggero Leoncavallo|Gaetano Donizetti|Vincenzo Bellini|Umberto Giordano
+Chi ha composto "Fidelio"?|Ludwig van Beethoven|Giuseppe Verdi|Giacomo Puccini|Jacques Offenbach
+Chi ha composto "Falstaff"?|Giuseppe Verdi|Wolfgang Amadeus Mozart|Ruggero Leoncavallo|Georges Bizet
+Chi ha composto "Così fan tutte"?|Wolfgang Amadeus Mozart|Georg Friedrich Händel|Gaetano Donizetti|Jacques Offenbach
+Chi ha composto "Parsifal"?|Richard Wagner|Maurice Ravel|Gaetano Donizetti|Claudio Monteverdi
+Chi ha composto "Lohengrin"?|Richard Wagner|Carl Maria von Weber|Vincenzo Bellini|Maurice Ravel
+Chi ha composto "Tristano e Isotta"?|Richard Wagner|Georg Friedrich Händel|George Gershwin|Ruggero Leoncavallo
+Chi ha composto "Faust", opera del 1859?|Charles Gounod|Carl Maria von Weber|Claudio Monteverdi|Edvard Grieg
+Chi ha composto "I racconti di Hoffmann"?|Jacques Offenbach|George Gershwin|Vincenzo Bellini|Umberto Giordano
+Chi ha composto "La vedova allegra"?|Franz Lehár|Georg Friedrich Händel|Jacques Offenbach|Richard Wagner
+Chi ha composto "Il franco cacciatore"?|Carl Maria von Weber|Giuseppe Verdi|Richard Wagner|Gaetano Donizetti
+Chi ha composto "Andrea Chénier"?|Umberto Giordano|George Gershwin|Georges Bizet|Gaetano Donizetti
+Chi ha composto "L'Orfeo" del 1607?|Claudio Monteverdi|Giuseppe Verdi|George Gershwin|Carl Maria von Weber
+Chi ha composto "I puritani"?|Vincenzo Bellini|Carl Maria von Weber|George Gershwin|Maurice Ravel
+Chi ha composto "Boléro"?|Maurice Ravel|Carl Maria von Weber|George Gershwin|Ludwig van Beethoven
+Chi ha composto "Rapsodia in blu"?|George Gershwin|Vincenzo Bellini|Giacomo Puccini|Claudio Monteverdi
+Chi ha composto "La sagra della primavera"?|Igor Stravinskij|Edvard Grieg|Gaetano Donizetti|Ruggero Leoncavallo
+Chi ha composto "Messiah"?|Georg Friedrich Händel|Charles Gounod|Gaetano Donizetti|Giuseppe Verdi
+Chi ha composto "Peer Gynt"?|Edvard Grieg|Richard Wagner|Charles Gounod|Georg Friedrich Händel
+Chi ha composto "I pianeti"?|Gustav Holst|Edvard Grieg|Carl Maria von Weber|Giuseppe Verdi`,
 "Strumenti: come si suonano?":`
-Che tipo di strumento è il violoncello?|A corde|A percussione|A tastiera|A fiato
-Che tipo di strumento è il clarinetto?|A fiato|A percussione|A corde|A tastiera
-Che tipo di strumento è i timpani?|A percussione|A fiato|A corde|A tastiera
-Che tipo di strumento è il contrabbasso?|A corde|A fiato|A tastiera|A percussione
-Che tipo di strumento è l'oboe?|A fiato|A corde|A tastiera|A percussione
-Che tipo di strumento è il gong?|A percussione|A tastiera|A corde|A fiato
-Che tipo di strumento è il sitar?|A corde|A percussione|A fiato|A tastiera
-Che tipo di strumento è il didgeridoo?|A fiato|A tastiera|A percussione|A corde
+Che tipo di strumento è il violoncello?|A corde|A tastiera|A percussione|A fiato
+Che tipo di strumento è il clarinetto?|A fiato|A corde|A tastiera|A percussione
+Che tipo di strumento è i timpani?|A percussione|A corde|A tastiera|A fiato
+Che tipo di strumento è il contrabbasso?|A corde|A tastiera|A fiato|A percussione
+Che tipo di strumento è l'oboe?|A fiato|A corde|A percussione|A tastiera
+Che tipo di strumento è il gong?|A percussione|A fiato|A corde|A tastiera
+Che tipo di strumento è il sitar?|A corde|A fiato|A percussione|A tastiera
+Che tipo di strumento è il didgeridoo?|A fiato|A tastiera|A corde|A percussione
 *Che tipo di strumento è il tamburo?|A percussione|A corde|A fiato|A tastiera
-*Che tipo di strumento è la chitarra?|A corde|A fiato|A percussione|A tastiera
-*Che tipo di strumento è la tromba?|A fiato|A percussione|A tastiera|A corde
-*Che tipo di strumento è il violino?|A corde|A tastiera|A percussione|A fiato
-*Che tipo di strumento è il flauto dolce?|A fiato|A tastiera|A percussione|A corde
-*Che tipo di strumento è le maracas?|A percussione|A tastiera|A corde|A fiato
+*Che tipo di strumento è la chitarra?|A corde|A percussione|A tastiera|A fiato
+*Che tipo di strumento è la tromba?|A fiato|A tastiera|A percussione|A corde
+*Che tipo di strumento è il violino?|A corde|A fiato|A tastiera|A percussione
+*Che tipo di strumento è il flauto dolce?|A fiato|A percussione|A corde|A tastiera
+*Che tipo di strumento è le maracas?|A percussione|A fiato|A tastiera|A corde
 *Che tipo di strumento è l'arpa?|A corde|A percussione|A fiato|A tastiera
-*Che tipo di strumento è il triangolo?|A percussione|A tastiera|A fiato|A corde
-*Che tipo di strumento è il sassofono?|A fiato|A tastiera|A percussione|A corde
-*Che tipo di strumento è l'ukulele?|A corde|A tastiera|A percussione|A fiato
-*Che tipo di strumento è lo xilofono?|A percussione|A tastiera|A corde|A fiato
-*Che tipo di strumento è il trombone?|A fiato|A tastiera|A percussione|A corde`}},
+*Che tipo di strumento è il triangolo?|A percussione|A corde|A fiato|A tastiera
+*Che tipo di strumento è il sassofono?|A fiato|A corde|A percussione|A tastiera
+*Che tipo di strumento è l'ukulele?|A corde|A tastiera|A fiato|A percussione
+*Che tipo di strumento è lo xilofono?|A percussione|A corde|A tastiera|A fiato
+*Che tipo di strumento è il trombone?|A fiato|A percussione|A corde|A tastiera`}},
 
 {cat:"Sport", ico:"⚽", temi:{
 "Calcio":`
@@ -1114,201 +1117,207 @@ In quale anno fu fondata la FIFA?|1904|1896|1912|1930
 Quale squadra vinse la prima Coppa dei Campioni, nel 1956?|Real Madrid|Reims|Milan|Benfica
 Chi saltò 8,95 metri nel lungo nel 1991?|Mike Powell|Carl Lewis|Bob Beamon|Robert Emmiyan`,
 "Campioni e sport":`
-In quale sport è celebre Cristiano Ronaldo?|Calcio|Scherma|Canoa|Pattinaggio su ghiaccio
-In quale sport è celebre Lionel Messi?|Calcio|Sci alpino|Scacchi|Vela
-In quale sport è celebre Michael Jordan?|Pallacanestro|Scacchi|Ginnastica|Tennis
-In quale sport è celebre Usain Bolt?|Atletica leggera|Automobilismo|Football americano|Pallacanestro
-In quale sport è celebre Rafael Nadal?|Tennis|Atletica leggera|Rugby|Calcio
-In quale sport è celebre Valentino Rossi?|Motociclismo|Sci di fondo|Atletica leggera|Scherma
-In quale sport è celebre Michael Schumacher?|Automobilismo|Tennis|Slittino|Pugilato
-In quale sport è celebre Muhammad Ali?|Pugilato|Vela|Alpinismo|Baseball
-In quale sport è celebre Federica Pellegrini?|Nuoto|Rugby|Calcio|Tuffi
-In quale sport è celebre Marco Pantani?|Ciclismo|Canoa|Skateboard|Motociclismo
-In quale sport è celebre Alberto Tomba?|Sci alpino|Pugilato|Rugby|Surf
-In quale sport è celebre Roger Federer?|Tennis|Pugilato|Biathlon|Surf
-In quale sport è celebre LeBron James?|Pallacanestro|Atletica leggera|Biathlon|Scacchi
-In quale sport è celebre Kobe Bryant?|Pallacanestro|Sci di fondo|Atletica leggera|Slittino
-In quale sport è celebre Michael Phelps?|Nuoto|Slittino|Sci di fondo|Tuffi
-In quale sport è celebre Tiger Woods?|Golf|Bob|Tuffi|Sci alpino
-In quale sport è celebre Mike Tyson?|Pugilato|Calcio|Tuffi|Rugby
-In quale sport è celebre Jury Chechi?|Ginnastica|Sci di fondo|Atletica leggera|Freccette
-In quale sport è celebre Vanessa Ferrari?|Ginnastica|Ciclismo|Scacchi|Automobilismo
-In quale sport è celebre Simone Biles?|Ginnastica|Nuoto|Pattinaggio su ghiaccio|Pallacanestro
-In quale sport è celebre Valentina Vezzali?|Scherma|Pugilato|Canoa|Pallacanestro
-In quale sport è celebre Bebe Vio?|Scherma|Slittino|Automobilismo|Tuffi
-In quale sport è celebre Paola Egonu?|Pallavolo|Automobilismo|Ciclismo|Football americano
-In quale sport è celebre Ivan Zaytsev?|Pallavolo|Pallacanestro|Scherma|Canottaggio
-In quale sport è celebre Gregorio Paltrinieri?|Nuoto|Pattinaggio su ghiaccio|Ciclismo|Vela
-In quale sport è celebre Sofia Goggia?|Sci alpino|Pallacanestro|Skateboard|Bob
-In quale sport è celebre Arianna Fontana?|Pattinaggio su ghiaccio|Slittino|Calcio|Biathlon
-In quale sport è celebre Carolina Kostner?|Pattinaggio su ghiaccio|Slittino|Automobilismo|Golf
-In quale sport è celebre Lindsey Vonn?|Sci alpino|Tennis|Canottaggio|Baseball
-In quale sport è celebre Serena Williams?|Tennis|Pallacanestro|Sci alpino|Football americano
-In quale sport è celebre Francesca Schiavone?|Tennis|Ginnastica|Skateboard|Tuffi
-In quale sport è celebre Flavia Pennetta?|Tennis|Canottaggio|Automobilismo|Sci di fondo
-In quale sport è celebre Pietro Mennea?|Atletica leggera|Surf|Bob|Rugby
-In quale sport è celebre Sara Simeoni?|Atletica leggera|Surf|Sci di fondo|Pattinaggio su ghiaccio
-In quale sport è celebre Carl Lewis?|Atletica leggera|Canottaggio|Nuoto|Slittino
-In quale sport è celebre Marcell Jacobs?|Atletica leggera|Scacchi|Vela|Slittino
-In quale sport è celebre Gianmarco Tamberi?|Atletica leggera|Sci alpino|Canoa|Rugby
-In quale sport è celebre Lewis Hamilton?|Automobilismo|Alpinismo|Nuoto|Pallavolo
-In quale sport è celebre Ayrton Senna?|Automobilismo|Sci di fondo|Pallacanestro|Baseball
-In quale sport è celebre Niki Lauda?|Automobilismo|Bob|Pugilato|Scacchi
-In quale sport è celebre Giacomo Agostini?|Motociclismo|Tennis|Canoa|Baseball
-In quale sport è celebre Marc Márquez?|Motociclismo|Alpinismo|Ciclismo|Rugby
-In quale sport è celebre Francesco Bagnaia?|Motociclismo|Tuffi|Pugilato|Pattinaggio su ghiaccio
-In quale sport è celebre Felice Gimondi?|Ciclismo|Surf|Canoa|Football americano
-In quale sport è celebre Vincenzo Nibali?|Ciclismo|Football americano|Rugby|Freccette
-In quale sport è celebre Tadej Pogačar?|Ciclismo|Freccette|Biathlon|Rugby
-In quale sport è celebre Filippo Ganna?|Ciclismo|Sci di fondo|Golf|Football americano
-In quale sport è celebre Dino Meneghin?|Pallacanestro|Rugby|Alpinismo|Scherma
-In quale sport è celebre Danilo Gallinari?|Pallacanestro|Pallavolo|Sci di fondo|Ciclismo
-In quale sport è celebre Magic Johnson?|Pallacanestro|Golf|Canottaggio|Automobilismo
-In quale sport è celebre Primo Carnera?|Pugilato|Motociclismo|Atletica leggera|Automobilismo
-In quale sport è celebre Nino Benvenuti?|Pugilato|Calcio|Baseball|Golf
-In quale sport è celebre Patrizio Oliva?|Pugilato|Hockey su ghiaccio|Pallacanestro|Baseball
-In quale sport è celebre Tania Cagnotto?|Tuffi|Pallavolo|Vela|Nuoto
-In quale sport è celebre Klaus Dibiasi?|Tuffi|Freccette|Pugilato|Sci alpino
-In quale sport è celebre Greg Louganis?|Tuffi|Pallavolo|Skateboard|Canottaggio
-In quale sport è celebre Francesco Molinari?|Golf|Freccette|Rugby|Scacchi
-In quale sport è celebre Martín Castrogiovanni?|Rugby|Tuffi|Freccette|Football americano
-In quale sport è celebre Sergio Parisse?|Rugby|Alpinismo|Football americano|Motociclismo
-In quale sport è celebre Jonah Lomu?|Rugby|Automobilismo|Biathlon|Tuffi
-In quale sport è celebre Stefania Belmondo?|Sci di fondo|Skateboard|Scacchi|Pattinaggio su ghiaccio
-In quale sport è celebre Manuela Di Centa?|Sci di fondo|Freccette|Hockey su ghiaccio|Pallacanestro
-In quale sport è celebre Dorothea Wierer?|Biathlon|Canottaggio|Hockey su ghiaccio|Golf
-In quale sport è celebre Armin Zöggeler?|Slittino|Baseball|Pallacanestro|Pugilato
-In quale sport è celebre Eugenio Monti?|Bob|Sci di fondo|Baseball|Pallacanestro
-In quale sport è celebre Giuseppe Abbagnale?|Canottaggio|Atletica leggera|Canoa|Hockey su ghiaccio
-In quale sport è celebre Josefa Idem?|Canoa|Freccette|Pallacanestro|Football americano
-In quale sport è celebre Alex Schwazer?|Atletica leggera|Skateboard|Hockey su ghiaccio|Calcio
-In quale sport è celebre Alessandra Sensini?|Vela|Rugby|Surf|Golf
-In quale sport è celebre Garri Kasparov?|Scacchi|Sci alpino|Tennis|Slittino
-In quale sport è celebre Magnus Carlsen?|Scacchi|Pallacanestro|Bob|Pugilato
-In quale sport è celebre Phil Taylor?|Freccette|Atletica leggera|Calcio|Slittino
-In quale sport è celebre Wayne Gretzky?|Hockey su ghiaccio|Rugby|Freccette|Surf
-In quale sport è celebre Babe Ruth?|Baseball|Slittino|Tennis|Bob
-In quale sport è celebre Tom Brady?|Football americano|Baseball|Scherma|Atletica leggera
-In quale sport è celebre Kelly Slater?|Surf|Hockey su ghiaccio|Golf|Freccette
-In quale sport è celebre Tony Hawk?|Skateboard|Tuffi|Rugby|Surf
-In quale sport è celebre Reinhold Messner?|Alpinismo|Ginnastica|Atletica leggera|Freccette
-In quale sport è celebre Walter Bonatti?|Alpinismo|Motociclismo|Atletica leggera|Pallavolo`,
+In quale sport è celebre Cristiano Ronaldo?|Calcio|Skateboard|Automobilismo|Scacchi
+In quale sport è celebre Lionel Messi?|Calcio|Ginnastica|Sci alpino|Canoa
+In quale sport è celebre Michael Jordan?|Pallacanestro|Skateboard|Bob|Biathlon
+In quale sport è celebre Usain Bolt?|Atletica leggera|Baseball|Ginnastica|Scherma
+In quale sport è celebre Rafael Nadal?|Tennis|Pallavolo|Sci di fondo|Pallacanestro
+In quale sport è celebre Valentino Rossi?|Motociclismo|Ciclismo|Atletica leggera|Scacchi
+In quale sport è celebre Michael Schumacher?|Automobilismo|Surf|Scacchi|Slittino
+In quale sport è celebre Muhammad Ali?|Pugilato|Nuoto|Canoa|Skateboard
+In quale sport è celebre Federica Pellegrini?|Nuoto|Golf|Hockey su ghiaccio|Pallavolo
+In quale sport è celebre Marco Pantani?|Ciclismo|Pallacanestro|Football americano|Motociclismo
+In quale sport è celebre Alberto Tomba?|Sci alpino|Sci di fondo|Surf|Automobilismo
+In quale sport è celebre Roger Federer?|Tennis|Calcio|Motociclismo|Sci di fondo
+In quale sport è celebre LeBron James?|Pallacanestro|Golf|Pattinaggio su ghiaccio|Calcio
+In quale sport è celebre Kobe Bryant?|Pallacanestro|Canoa|Hockey su ghiaccio|Automobilismo
+In quale sport è celebre Michael Phelps?|Nuoto|Calcio|Ciclismo|Canoa
+In quale sport è celebre Tiger Woods?|Golf|Freccette|Pallacanestro|Ginnastica
+In quale sport è celebre Mike Tyson?|Pugilato|Pallacanestro|Tuffi|Scherma
+In quale sport è celebre Jury Chechi?|Ginnastica|Sci alpino|Ciclismo|Rugby
+In quale sport è celebre Vanessa Ferrari?|Ginnastica|Hockey su ghiaccio|Automobilismo|Pallavolo
+In quale sport è celebre Simone Biles?|Ginnastica|Atletica leggera|Calcio|Ciclismo
+In quale sport è celebre Valentina Vezzali?|Scherma|Canottaggio|Surf|Automobilismo
+In quale sport è celebre Bebe Vio?|Scherma|Tennis|Skateboard|Automobilismo
+In quale sport è celebre Paola Egonu?|Pallavolo|Motociclismo|Ciclismo|Biathlon
+In quale sport è celebre Ivan Zaytsev?|Pallavolo|Sci alpino|Motociclismo|Atletica leggera
+In quale sport è celebre Gregorio Paltrinieri?|Nuoto|Rugby|Motociclismo|Bob
+In quale sport è celebre Sofia Goggia?|Sci alpino|Ciclismo|Alpinismo|Bob
+In quale sport è celebre Arianna Fontana?|Pattinaggio su ghiaccio|Football americano|Bob|Biathlon
+In quale sport è celebre Carolina Kostner?|Pattinaggio su ghiaccio|Automobilismo|Surf|Biathlon
+In quale sport è celebre Lindsey Vonn?|Sci alpino|Baseball|Tennis|Motociclismo
+In quale sport è celebre Serena Williams?|Tennis|Pugilato|Skateboard|Calcio
+In quale sport è celebre Francesca Schiavone?|Tennis|Scherma|Freccette|Golf
+In quale sport è celebre Flavia Pennetta?|Tennis|Sci alpino|Ciclismo|Surf
+In quale sport è celebre Pietro Mennea?|Atletica leggera|Alpinismo|Golf|Pugilato
+In quale sport è celebre Sara Simeoni?|Atletica leggera|Ciclismo|Pattinaggio su ghiaccio|Nuoto
+In quale sport è celebre Carl Lewis?|Atletica leggera|Surf|Tuffi|Hockey su ghiaccio
+In quale sport è celebre Marcell Jacobs?|Atletica leggera|Freccette|Hockey su ghiaccio|Pattinaggio su ghiaccio
+In quale sport è celebre Gianmarco Tamberi?|Atletica leggera|Skateboard|Freccette|Alpinismo
+In quale sport è celebre Lewis Hamilton?|Automobilismo|Biathlon|Canottaggio|Nuoto
+In quale sport è celebre Ayrton Senna?|Automobilismo|Tuffi|Tennis|Golf
+In quale sport è celebre Niki Lauda?|Automobilismo|Bob|Sci alpino|Calcio
+In quale sport è celebre Giacomo Agostini?|Motociclismo|Canottaggio|Atletica leggera|Freccette
+In quale sport è celebre Marc Márquez?|Motociclismo|Sci alpino|Biathlon|Ciclismo
+In quale sport è celebre Francesco Bagnaia?|Motociclismo|Tuffi|Ciclismo|Baseball
+In quale sport è celebre Felice Gimondi?|Ciclismo|Bob|Nuoto|Tennis
+In quale sport è celebre Vincenzo Nibali?|Ciclismo|Sci alpino|Nuoto|Pattinaggio su ghiaccio
+In quale sport è celebre Tadej Pogačar?|Ciclismo|Biathlon|Hockey su ghiaccio|Pallacanestro
+In quale sport è celebre Filippo Ganna?|Ciclismo|Sci di fondo|Pattinaggio su ghiaccio|Surf
+In quale sport è celebre Dino Meneghin?|Pallacanestro|Automobilismo|Bob|Canoa
+In quale sport è celebre Danilo Gallinari?|Pallacanestro|Surf|Automobilismo|Football americano
+In quale sport è celebre Magic Johnson?|Pallacanestro|Pattinaggio su ghiaccio|Skateboard|Atletica leggera
+In quale sport è celebre Primo Carnera?|Pugilato|Pallavolo|Bob|Golf
+In quale sport è celebre Nino Benvenuti?|Pugilato|Golf|Biathlon|Baseball
+In quale sport è celebre Patrizio Oliva?|Pugilato|Motociclismo|Baseball|Canoa
+In quale sport è celebre Tania Cagnotto?|Tuffi|Slittino|Hockey su ghiaccio|Bob
+In quale sport è celebre Klaus Dibiasi?|Tuffi|Tennis|Sci di fondo|Automobilismo
+In quale sport è celebre Greg Louganis?|Tuffi|Pallacanestro|Nuoto|Ciclismo
+In quale sport è celebre Francesco Molinari?|Golf|Pattinaggio su ghiaccio|Rugby|Pallacanestro
+In quale sport è celebre Martín Castrogiovanni?|Rugby|Canoa|Scacchi|Canottaggio
+In quale sport è celebre Sergio Parisse?|Rugby|Freccette|Pallavolo|Tuffi
+In quale sport è celebre Jonah Lomu?|Rugby|Pallavolo|Slittino|Canottaggio
+In quale sport è celebre Stefania Belmondo?|Sci di fondo|Motociclismo|Sci alpino|Pallavolo
+In quale sport è celebre Manuela Di Centa?|Sci di fondo|Sci alpino|Pallacanestro|Pallavolo
+In quale sport è celebre Dorothea Wierer?|Biathlon|Hockey su ghiaccio|Atletica leggera|Pallacanestro
+In quale sport è celebre Armin Zöggeler?|Slittino|Rugby|Motociclismo|Hockey su ghiaccio
+In quale sport è celebre Eugenio Monti?|Bob|Skateboard|Football americano|Nuoto
+In quale sport è celebre Giuseppe Abbagnale?|Canottaggio|Pattinaggio su ghiaccio|Tuffi|Tennis
+In quale sport è celebre Josefa Idem?|Canoa|Calcio|Nuoto|Golf
+In quale sport è celebre Alex Schwazer?|Atletica leggera|Automobilismo|Biathlon|Pattinaggio su ghiaccio
+In quale sport è celebre Garri Kasparov?|Scacchi|Golf|Tuffi|Sci di fondo
+In quale sport è celebre Magnus Carlsen?|Scacchi|Sci di fondo|Nuoto|Sci alpino
+In quale sport è celebre Phil Taylor?|Freccette|Slittino|Sci alpino|Rugby
+In quale sport è celebre Wayne Gretzky?|Hockey su ghiaccio|Scherma|Scacchi|Rugby
+In quale sport è celebre Babe Ruth?|Baseball|Ciclismo|Surf|Hockey su ghiaccio
+In quale sport è celebre Tom Brady?|Football americano|Calcio|Pattinaggio su ghiaccio|Hockey su ghiaccio
+In quale sport è celebre Kelly Slater?|Surf|Canoa|Slittino|Tennis
+In quale sport è celebre Tony Hawk?|Skateboard|Pugilato|Tuffi|Surf
+In quale sport è celebre Reinhold Messner?|Alpinismo|Biathlon|Football americano|Pugilato
+In quale sport è celebre Walter Bonatti?|Alpinismo|Tennis|Ginnastica|Canoa`,
 "Olimpiadi: anno e città":`
-Quale città ospitò le Olimpiadi estive del 2024?|Parigi|Sydney|Lillehammer|Città del Messico
-Quale città ospitò le Olimpiadi estive del 2012?|Londra|Seul|Vancouver|Monaco di Baviera
-Quale città ospitò le Olimpiadi estive del 2016?|Rio de Janeiro|Parigi|Pyeongchang|Montréal
-Quale città ospitò le Olimpiadi estive del 2008?|Pechino|Albertville|Calgary|Sydney
-Quale città ospitò le Olimpiadi estive del 1992?|Barcellona|Rio de Janeiro|Monaco di Baviera|Montréal
-Quale città ospitò le Olimpiadi estive del 2004?|Atene|Albertville|Parigi|Vancouver
-Quale città ospitò le Olimpiadi estive del 2000?|Sydney|Anversa|Vancouver|Seul
-Quale città ospitò le Olimpiadi estive del 1996?|Atlanta|Pyeongchang|Montréal|Stoccolma
-Quale città ospitò le Olimpiadi estive del 1988?|Seul|Vancouver|Los Angeles|Nagano
-Quale città ospitò le Olimpiadi estive del 1984?|Los Angeles|Cortina d'Ampezzo|Berlino|Calgary
-Quale città ospitò le Olimpiadi estive del 1980?|Mosca|Amsterdam|Sarajevo|Pyeongchang
-Quale città ospitò le Olimpiadi estive del 1976?|Montréal|Helsinki|Città del Messico|Berlino
-Quale città ospitò le Olimpiadi estive del 1972?|Monaco di Baviera|Barcellona|Anversa|Melbourne
-Quale città ospitò le Olimpiadi estive del 1968?|Città del Messico|Monaco di Baviera|Melbourne|Tokyo
-Quale città ospitò le Olimpiadi estive del 1964?|Tokyo|Stoccolma|Città del Messico|Montréal
-Quale città ospitò le Olimpiadi estive del 1936?|Berlino|Salt Lake City|Helsinki|Montréal
-Quale città ospitò le Olimpiadi invernali del 1956?|Cortina d'Ampezzo|Amsterdam|Helsinki|Londra
-Quale città ospitò le Olimpiadi invernali del 2014?|Soči|Pechino|Cortina d'Ampezzo|Los Angeles
-Quale città ospitò le Olimpiadi invernali del 2018?|Pyeongchang|Tokyo|Anversa|Soči
-Quale città ospitò le Olimpiadi invernali del 2010?|Vancouver|Atene|Salt Lake City|Calgary
-Quale città ospitò le Olimpiadi estive del 1956?|Melbourne|Los Angeles|Berlino|Pechino
-Quale città ospitò le Olimpiadi estive del 1952?|Helsinki|Tokyo|Montréal|Vancouver
-Quale città ospitò le Olimpiadi estive del 1928?|Amsterdam|Cortina d'Ampezzo|Sarajevo|Albertville
-Quale città ospitò le Olimpiadi estive del 1920?|Anversa|Helsinki|Calgary|Chamonix
-Quale città ospitò le Olimpiadi estive del 1912?|Stoccolma|Monaco di Baviera|Amsterdam|Pechino
-Quale città ospitò le Olimpiadi invernali del 1994?|Lillehammer|Cortina d'Ampezzo|Los Angeles|Amsterdam
-Quale città ospitò le Olimpiadi invernali del 1992?|Albertville|Rio de Janeiro|Città del Messico|Atlanta
-Quale città ospitò le Olimpiadi invernali del 1998?|Nagano|Lillehammer|Melbourne|Rio de Janeiro
-Quale città ospitò le Olimpiadi invernali del 2002?|Salt Lake City|Tokyo|Los Angeles|Lillehammer
-Quale città ospitò le Olimpiadi invernali del 1984?|Sarajevo|Rio de Janeiro|Pyeongchang|Stoccolma
-Quale città ospitò le Olimpiadi invernali del 1988?|Calgary|Montréal|Los Angeles|Seul
-Quale città ospitò le Olimpiadi invernali del 1924?|Chamonix|Salt Lake City|Soči|Atene`,
+Quale città ospitò le Olimpiadi estive del 2024?|Parigi|Melbourne|Soči|Nagano
+Quale città ospitò le Olimpiadi estive del 2012?|Londra|Pyeongchang|Nagano|Atene
+Quale città ospitò le Olimpiadi estive del 2016?|Rio de Janeiro|Chamonix|Sarajevo|Melbourne
+Quale città ospitò le Olimpiadi estive del 2008?|Pechino|Mosca|Cortina d'Ampezzo|Anversa
+Quale città ospitò le Olimpiadi estive del 1992?|Barcellona|Londra|Amsterdam|Nagano
+Quale città ospitò le Olimpiadi estive del 2004?|Atene|Chamonix|Amsterdam|Monaco di Baviera
+Quale città ospitò le Olimpiadi estive del 2000?|Sydney|Vancouver|Atlanta|Nagano
+Quale città ospitò le Olimpiadi estive del 1996?|Atlanta|Salt Lake City|Londra|Parigi
+Quale città ospitò le Olimpiadi estive del 1988?|Seul|Montréal|Stoccolma|Parigi
+Quale città ospitò le Olimpiadi estive del 1984?|Los Angeles|Sydney|Melbourne|Berlino
+Quale città ospitò le Olimpiadi estive del 1980?|Mosca|Salt Lake City|Londra|Monaco di Baviera
+Quale città ospitò le Olimpiadi estive del 1976?|Montréal|Città del Messico|Amsterdam|Los Angeles
+Quale città ospitò le Olimpiadi estive del 1972?|Monaco di Baviera|Melbourne|Pyeongchang|Mosca
+Quale città ospitò le Olimpiadi estive del 1968?|Città del Messico|Pyeongchang|Amsterdam|Parigi
+Quale città ospitò le Olimpiadi estive del 1964?|Tokyo|Atlanta|Monaco di Baviera|Pyeongchang
+Quale città ospitò le Olimpiadi estive del 1936?|Berlino|Pechino|Rio de Janeiro|Sydney
+Quale città ospitò le Olimpiadi invernali del 1956?|Cortina d'Ampezzo|Montréal|Stoccolma|Londra
+Quale città ospitò le Olimpiadi invernali del 2014?|Soči|Sydney|Montréal|Nagano
+Quale città ospitò le Olimpiadi invernali del 2018?|Pyeongchang|Stoccolma|Helsinki|Sarajevo
+Quale città ospitò le Olimpiadi invernali del 2010?|Vancouver|Nagano|Città del Messico|Atene
+Quale città ospitò le Olimpiadi estive del 1956?|Melbourne|Salt Lake City|Soči|Nagano
+Quale città ospitò le Olimpiadi estive del 1952?|Helsinki|Calgary|Mosca|Atlanta
+Quale città ospitò le Olimpiadi estive del 1928?|Amsterdam|Helsinki|Sarajevo|Cortina d'Ampezzo
+Quale città ospitò le Olimpiadi estive del 1920?|Anversa|Vancouver|Tokyo|Lillehammer
+Quale città ospitò le Olimpiadi estive del 1912?|Stoccolma|Calgary|Monaco di Baviera|Nagano
+Quale città ospitò le Olimpiadi invernali del 1994?|Lillehammer|Londra|Vancouver|Helsinki
+Quale città ospitò le Olimpiadi invernali del 1992?|Albertville|Melbourne|Los Angeles|Atlanta
+Quale città ospitò le Olimpiadi invernali del 1998?|Nagano|Rio de Janeiro|Atene|Città del Messico
+Quale città ospitò le Olimpiadi invernali del 2002?|Salt Lake City|Calgary|Amsterdam|Sarajevo
+Quale città ospitò le Olimpiadi invernali del 1984?|Sarajevo|Londra|Montréal|Barcellona
+Quale città ospitò le Olimpiadi invernali del 1988?|Calgary|Montréal|Albertville|Salt Lake City
+Quale città ospitò le Olimpiadi invernali del 1924?|Chamonix|Lillehammer|Amsterdam|Atlanta`,
 "Mondiali anno per anno":`
-Chi vinse il Mondiale di calcio del 2006?|Italia|Paesi Bassi|Spagna|Germania Ovest
-Chi vinse il Mondiale di calcio del 1982?|Italia|Germania Ovest|Uruguay|Brasile
-Chi vinse il Mondiale di calcio del 2018?|Francia|Danimarca|Portogallo|Italia
-Chi vinse il Mondiale di calcio del 2002?|Brasile|Portogallo|Argentina|Spagna
-Chi vinse il Mondiale di calcio del 1998?|Francia|Spagna|Cecoslovacchia|Italia
-Chi vinse il Mondiale di calcio del 1994?|Brasile|Spagna|Uruguay|Inghilterra
-Chi vinse il Mondiale di calcio del 1990?|Germania Ovest|Brasile|Cecoslovacchia|Uruguay
-Chi vinse il Mondiale di calcio del 1986?|Argentina|Brasile|Germania Ovest|Italia
-Chi vinse il Mondiale di calcio del 1978?|Argentina|Danimarca|Paesi Bassi|Francia
-Chi vinse il Mondiale di calcio del 1974?|Germania Ovest|Spagna|Uruguay|Brasile
-Chi vinse il Mondiale di calcio del 1970?|Brasile|Paesi Bassi|Argentina|Germania Ovest
-Chi vinse il Mondiale di calcio del 1966?|Inghilterra|Cecoslovacchia|Uruguay|Spagna
-Chi vinse il Mondiale di calcio del 1958?|Brasile|Argentina|Francia|Cecoslovacchia
-Chi vinse il Mondiale di calcio del 1954?|Germania Ovest|Brasile|Paesi Bassi|Francia
-Chi vinse il Mondiale di calcio del 1950?|Uruguay|Argentina|Brasile|Spagna
-Chi vinse il Mondiale di calcio del 1938?|Italia|Spagna|Portogallo|Cecoslovacchia
-Chi vinse il Mondiale di calcio del 1934?|Italia|Portogallo|Germania Ovest|Inghilterra
-Chi vinse l'Europeo di calcio del 2016?|Portogallo|Argentina|Francia|Italia
-Chi vinse l'Europeo di calcio del 2012?|Spagna|Danimarca|Uruguay|Germania Ovest
-Chi vinse l'Europeo di calcio del 2000?|Francia|Uruguay|Danimarca|Spagna
-Chi vinse l'Europeo di calcio del 1992?|Danimarca|Germania Ovest|Paesi Bassi|Uruguay
-Chi vinse l'Europeo di calcio del 1988?|Paesi Bassi|Cecoslovacchia|Brasile|Uruguay
-Chi vinse l'Europeo di calcio del 1968?|Italia|Portogallo|Argentina|Spagna
-Chi vinse l'Europeo di calcio del 1976?|Cecoslovacchia|Germania Ovest|Uruguay|Paesi Bassi
-Chi vinse l'Europeo di calcio del 2024?|Spagna|Danimarca|Paesi Bassi|Francia`,
+Chi vinse il Mondiale di calcio del 2006?|Italia|Brasile|Portogallo|Spagna
+Chi vinse il Mondiale di calcio del 1982?|Italia|Germania Ovest|Spagna|Uruguay
+Chi vinse il Mondiale di calcio del 2018?|Francia|Cecoslovacchia|Inghilterra|Italia
+Chi vinse il Mondiale di calcio del 2002?|Brasile|Danimarca|Spagna|Germania Ovest
+Chi vinse il Mondiale di calcio del 1998?|Francia|Germania Ovest|Italia|Spagna
+Chi vinse il Mondiale di calcio del 1994?|Brasile|Uruguay|Portogallo|Spagna
+Chi vinse il Mondiale di calcio del 1990?|Germania Ovest|Argentina|Danimarca|Uruguay
+Chi vinse il Mondiale di calcio del 1986?|Argentina|Uruguay|Portogallo|Germania Ovest
+Chi vinse il Mondiale di calcio del 1978?|Argentina|Portogallo|Spagna|Cecoslovacchia
+Chi vinse il Mondiale di calcio del 1974?|Germania Ovest|Brasile|Francia|Uruguay
+Chi vinse il Mondiale di calcio del 1970?|Brasile|Cecoslovacchia|Paesi Bassi|Inghilterra
+Chi vinse il Mondiale di calcio del 1966?|Inghilterra|Uruguay|Italia|Paesi Bassi
+Chi vinse il Mondiale di calcio del 1958?|Brasile|Spagna|Danimarca|Portogallo
+Chi vinse il Mondiale di calcio del 1954?|Germania Ovest|Francia|Inghilterra|Danimarca
+Chi vinse il Mondiale di calcio del 1950?|Uruguay|Portogallo|Inghilterra|Danimarca
+Chi vinse il Mondiale di calcio del 1938?|Italia|Danimarca|Brasile|Inghilterra
+Chi vinse il Mondiale di calcio del 1934?|Italia|Portogallo|Danimarca|Cecoslovacchia
+Chi vinse l'Europeo di calcio del 2016?|Portogallo|Cecoslovacchia|Inghilterra|Francia
+Chi vinse l'Europeo di calcio del 2012?|Spagna|Italia|Germania Ovest|Cecoslovacchia
+Chi vinse l'Europeo di calcio del 2000?|Francia|Italia|Brasile|Portogallo
+Chi vinse l'Europeo di calcio del 1992?|Danimarca|Inghilterra|Paesi Bassi|Argentina
+Chi vinse l'Europeo di calcio del 1988?|Paesi Bassi|Argentina|Spagna|Cecoslovacchia
+Chi vinse l'Europeo di calcio del 1968?|Italia|Inghilterra|Brasile|Paesi Bassi
+Chi vinse l'Europeo di calcio del 1976?|Cecoslovacchia|Italia|Paesi Bassi|Brasile
+Chi vinse l'Europeo di calcio del 2024?|Spagna|Francia|Germania Ovest|Cecoslovacchia`,
 "Stadi e città":`
-In quale città si trova questo stadio o impianto: San Siro?|Milano|Città del Messico|Brescia|Genova
-In quale città si trova questo stadio o impianto: Diego Armando Maradona?|Napoli|Milano|Dortmund|Verona
-In quale città si trova questo stadio o impianto: Wembley?|Londra|Cremona|Glasgow|Porto
-In quale città si trova questo stadio o impianto: Camp Nou?|Barcellona|Parma|Modena|Dortmund
-In quale città si trova questo stadio o impianto: Santiago Bernabéu?|Madrid|Dortmund|Buenos Aires|Londra
-In quale città si trova questo stadio o impianto: Mario Rigamonti?|Brescia|Lisbona|Firenze|Città del Messico
-In quale città si trova questo stadio o impianto: Artemio Franchi?|Firenze|Lisbona|Barcellona|Cremona
-In quale città si trova questo stadio o impianto: Marcantonio Bentegodi?|Verona|Parma|Madrid|Manchester
-In quale città si trova questo stadio o impianto: Renato Dall'Ara?|Bologna|Modena|Amsterdam|Salerno
-In quale città si trova questo stadio o impianto: Luigi Ferraris?|Genova|Firenze|Amsterdam|Rotterdam
-In quale città si trova questo stadio o impianto: Allianz Arena?|Monaco di Baviera|Rotterdam|Napoli|Porto
-In quale città si trova questo stadio o impianto: Maracanã?|Rio de Janeiro|Buenos Aires|Amsterdam|New York
-In quale città si trova questo stadio o impianto: Anfield?|Liverpool|Bologna|Parma|Brescia
-In quale città si trova questo stadio o impianto: Old Trafford?|Manchester|Glasgow|Porto|Londra
-In quale città si trova questo stadio o impianto: Parco dei Principi?|Parigi|Barcellona|Verona|Napoli
-In quale città si trova questo stadio o impianto: Signal Iduna Park?|Dortmund|Bari|Salerno|Cremona
-In quale città si trova questo stadio o impianto: Johan Cruijff Arena?|Amsterdam|Marsiglia|Genova|Cremona
-In quale città si trova questo stadio o impianto: La Bombonera?|Buenos Aires|Salerno|Brescia|Bari
-In quale città si trova questo stadio o impianto: San Nicola?|Bari|Glasgow|Madrid|Cremona
-In quale città si trova questo stadio o impianto: Arechi?|Salerno|Liverpool|Parigi|Amsterdam
-In quale città si trova questo stadio o impianto: Via del mare?|Lecce|Amsterdam|Cremona|New York
-In quale città si trova questo stadio o impianto: Renzo Barbera?|Palermo|Crotone|Dortmund|Monaco di Baviera
-In quale città si trova questo stadio o impianto: Madison Square Garden?|New York|Parma|Dortmund|Monaco di Baviera
-In quale città si trova questo stadio o impianto: Ennio Tardini?|Parma|Londra|Amsterdam|Bologna
-In quale città si trova questo stadio o impianto: Alberto Braglia?|Modena|Città del Messico|Genova|Milano
-In quale città si trova questo stadio o impianto: Ezio Scida?|Crotone|Cremona|Città del Messico|Manchester
-In quale città si trova questo stadio o impianto: Giovanni Zini?|Cremona|Salerno|Genova|Liverpool
-In quale città si trova questo stadio o impianto: Celtic Park?|Glasgow|Parma|Brescia|Lisbona
-In quale città si trova questo stadio o impianto: Da Luz?|Lisbona|Amsterdam|Manchester|Rotterdam
-In quale città si trova questo stadio o impianto: Do Dragão?|Porto|Palermo|Brescia|Città del Messico
-In quale città si trova questo stadio o impianto: De Kuip?|Rotterdam|Liverpool|Lisbona|Salerno
-In quale città si trova questo stadio o impianto: Azteca?|Città del Messico|Salerno|Palermo|Liverpool
-In quale città si trova questo stadio o impianto: Mestalla?|Valencia|Lisbona|Monaco di Baviera|Bologna
-In quale città si trova questo stadio o impianto: Vélodrome?|Marsiglia|Brescia|Genova|Città del Messico`,
+In quale città si trova questo stadio o impianto: San Siro?|Milano|Bologna|Palermo|Amsterdam
+In quale città si trova questo stadio o impianto: Diego Armando Maradona?|Napoli|Porto|Cremona|Manchester
+In quale città si trova questo stadio o impianto: Wembley?|Londra|Crotone|Rotterdam|Monaco di Baviera
+In quale città si trova questo stadio o impianto: Camp Nou?|Barcellona|Napoli|Bologna|Rotterdam
+In quale città si trova questo stadio o impianto: Santiago Bernabéu?|Madrid|Rotterdam|Parma|Modena
+In quale città si trova questo stadio o impianto: Mario Rigamonti?|Brescia|Napoli|Manchester|Dortmund
+In quale città si trova questo stadio o impianto: Artemio Franchi?|Firenze|Barcellona|Parma|Brescia
+In quale città si trova questo stadio o impianto: Marcantonio Bentegodi?|Verona|Lisbona|Liverpool|Bologna
+In quale città si trova questo stadio o impianto: Renato Dall'Ara?|Bologna|Bari|Porto|Manchester
+In quale città si trova questo stadio o impianto: Luigi Ferraris?|Genova|Parma|Palermo|Brescia
+In quale città si trova questo stadio o impianto: Allianz Arena?|Monaco di Baviera|Bari|Glasgow|Napoli
+In quale città si trova questo stadio o impianto: Maracanã?|Rio de Janeiro|Modena|Porto|Londra
+In quale città si trova questo stadio o impianto: Anfield?|Liverpool|Barcellona|Città del Messico|Rotterdam
+In quale città si trova questo stadio o impianto: Old Trafford?|Manchester|Milano|Rotterdam|Salerno
+In quale città si trova questo stadio o impianto: Parco dei Principi?|Parigi|Rio de Janeiro|Porto|Salerno
+In quale città si trova questo stadio o impianto: Signal Iduna Park?|Dortmund|Città del Messico|Modena|Buenos Aires
+In quale città si trova questo stadio o impianto: Johan Cruijff Arena?|Amsterdam|Barcellona|Cremona|Londra
+In quale città si trova questo stadio o impianto: La Bombonera?|Buenos Aires|Marsiglia|Glasgow|Valencia
+In quale città si trova questo stadio o impianto: San Nicola?|Bari|Napoli|Verona|Firenze
+In quale città si trova questo stadio o impianto: Arechi?|Salerno|Lecce|Modena|Rotterdam
+In quale città si trova questo stadio o impianto: Via del mare?|Lecce|Napoli|Liverpool|Madrid
+In quale città si trova questo stadio o impianto: Renzo Barbera?|Palermo|Parigi|Crotone|Verona
+In quale città si trova questo stadio o impianto: Madison Square Garden?|New York|Valencia|Bologna|Parma
+In quale città si trova questo stadio o impianto: Ennio Tardini?|Parma|Buenos Aires|Londra|Valencia
+In quale città si trova questo stadio o impianto: Alberto Braglia?|Modena|Porto|Città del Messico|Valencia
+In quale città si trova questo stadio o impianto: Ezio Scida?|Crotone|Verona|Bari|Rio de Janeiro
+In quale città si trova questo stadio o impianto: Giovanni Zini?|Cremona|Manchester|Palermo|Milano
+In quale città si trova questo stadio o impianto: Celtic Park?|Glasgow|Parma|Amsterdam|Madrid
+In quale città si trova questo stadio o impianto: Da Luz?|Lisbona|New York|Bologna|Amsterdam
+In quale città si trova questo stadio o impianto: Do Dragão?|Porto|Brescia|Palermo|Marsiglia
+In quale città si trova questo stadio o impianto: De Kuip?|Rotterdam|Parigi|Verona|Rio de Janeiro
+In quale città si trova questo stadio o impianto: Azteca?|Città del Messico|Dortmund|Monaco di Baviera|New York
+In quale città si trova questo stadio o impianto: Mestalla?|Valencia|Parma|Brescia|Barcellona
+In quale città si trova questo stadio o impianto: Vélodrome?|Marsiglia|Rio de Janeiro|Milano|Salerno`,
 "Con che cosa si gioca?":`
-Quale sport si pratica con la mazza e diciotto buche?|Golf|Nuoto|Judo|Sci
-Quale sport si pratica con la palla ovale?|Rugby|Hockey su ghiaccio|Badminton|Judo
-Quale sport si pratica con la mazza e il guantone in un campo a diamante?|Baseball|Pugilato|Pattinaggio|Nuoto
-Quale sport si pratica con il volano?|Badminton|Scherma|Ciclismo|Pugilato
-Quale sport si pratica con la pagaia?|Canoa|Ciclismo|Tennis|Equitazione
-Quale sport si pratica con la stecca e le biglie?|Biliardo|Pallacanestro|Pattinaggio|Judo
-Quale sport si pratica con la stick e il disco chiamato puck?|Hockey su ghiaccio|Badminton|Pugilato|Nuoto
-*Quale sport si pratica con la racchetta e la pallina gialla?|Tennis|Badminton|Ciclismo|Pattinaggio
-*Quale sport si pratica con gli sci?|Sci|Badminton|Tennis|Surf
-*Quale sport si pratica con il pallone e i canestri?|Pallacanestro|Rugby|Sci|Judo
-*Quale sport si pratica con la cuffia e gli occhialini in acqua?|Nuoto|Golf|Pallacanestro|Tennis
-*Quale sport si pratica con la bicicletta?|Ciclismo|Nuoto|Calcio|Equitazione
-*Quale sport si pratica con i guantoni sul ring?|Pugilato|Canoa|Hockey su ghiaccio|Nuoto
-*Quale sport si pratica con i pattini sul ghiaccio?|Pattinaggio|Sci|Tennis|Golf
-*Quale sport si pratica con la tavola sulle onde?|Surf|Tiro con l'arco|Rugby|Sci
-*Quale sport si pratica con il cavallo e gli ostacoli?|Equitazione|Canoa|Judo|Rugby
-*Quale sport si pratica con l'arco e le frecce?|Tiro con l'arco|Sci|Baseball|Golf
-*Quale sport si pratica con il pallone e due porte con la rete?|Calcio|Baseball|Judo|Hockey su ghiaccio
-*Quale sport si pratica con il tappetino e il kimono chiamato judogi?|Judo|Pallavolo|Golf|Sci
-*Quale sport si pratica con la rete alta e il pallone colpito con le mani?|Pallavolo|Judo|Calcio|Tennis
-*Quale sport si pratica con la spada e la maschera?|Scherma|Pugilato|Golf|Tiro con l'arco`}},
+Quale sport si pratica con la mazza e diciotto buche?|Golf|Tennis|Pugilato|Surf
+Quale sport si pratica con la palla ovale?|Rugby|Surf|Pattinaggio|Nuoto
+Quale sport si pratica con la mazza e il guantone in un campo a diamante?|Baseball|Hockey su ghiaccio|Biliardo|Calcio
+Quale sport si pratica con il volano?|Badminton|Pallavolo|Surf|Pattinaggio
+Quale sport si pratica con la pagaia?|Canoa|Tiro con l'arco|Baseball|Rugby
+Quale sport si pratica con la stecca e le biglie?|Biliardo|Tennis|Surf|Calcio
+Quale sport si pratica con la stick e il disco chiamato puck?|Hockey su ghiaccio|Pattinaggio|Golf|Pugilato
+*Quale sport si pratica con la racchetta e la pallina gialla?|Tennis|Surf|Rugby|Hockey su ghiaccio
+*Quale sport si pratica con gli sci?|Sci|Nuoto|Biliardo|Surf
+*Quale sport si pratica con il pallone e i canestri?|Pallacanestro|Scherma|Ciclismo|Pallavolo
+*Quale sport si pratica con la cuffia e gli occhialini in acqua?|Nuoto|Pallavolo|Scherma|Surf
+*Quale sport si pratica con la bicicletta?|Ciclismo|Hockey su ghiaccio|Judo|Scherma
+*Quale sport si pratica con i guantoni sul ring?|Pugilato|Biliardo|Pattinaggio|Tiro con l'arco
+*Quale sport si pratica con i pattini sul ghiaccio?|Pattinaggio|Judo|Badminton|Canoa
+*Quale sport si pratica con la tavola sulle onde?|Surf|Judo|Golf|Nuoto
+*Quale sport si pratica con il cavallo e gli ostacoli?|Equitazione|Pugilato|Calcio|Judo
+*Quale sport si pratica con l'arco e le frecce?|Tiro con l'arco|Pugilato|Biliardo|Rugby
+*Quale sport si pratica con il pallone e due porte con la rete?|Calcio|Badminton|Biliardo|Tennis
+*Quale sport si pratica con il tappetino e il kimono chiamato judogi?|Judo|Biliardo|Rugby|Baseball
+*Quale sport si pratica con la rete alta e il pallone colpito con le mani?|Pallavolo|Golf|Ciclismo|Canoa
+*Quale sport si pratica con la spada e la maschera?|Scherma|Nuoto|Golf|Hockey su ghiaccio`,
+"Mondiale 2026":`
+Quale nazionale ha vinto il Mondiale di calcio del 2026?|Spagna|Argentina|Francia|Inghilterra
+Quale nazionale ha perso la finale del Mondiale del 2026?|Argentina|Spagna|Francia|Brasile
+In quali tre Paesi si è giocato il Mondiale del 2026?|Stati Uniti, Messico e Canada|Spagna, Portogallo e Marocco|Brasile, Argentina e Cile|Qatar, Emirati e Oman
+Chi ha segnato il gol decisivo della finale del 2026?|Ferran Torres|Lamine Yamal|Lionel Messi|Kylian Mbappé
+Quante squadre hanno partecipato al Mondiale del 2026?|48|32|24|64
+Chi è stato il capocannoniere del Mondiale del 2026?|Kylian Mbappé|Lionel Messi|Lamine Yamal|Harry Kane`}},
 
 {cat:"Geografia", ico:"🌍", temi:{
 "Italia":`
@@ -1433,210 +1442,208 @@ Con quanti Stati confina la Germania?|Nove|Sette|Otto|Dieci
 Qual è il comune più alto d'Italia?|Sestriere|Livigno|Courmayeur|Cogne
 Quale Paese ha più fusi orari, contando i territori d'oltremare?|Francia|Russia|Stati Uniti|Regno Unito`,
 "Capitali: Paese per Paese":`
-Qual è la capitale di questo Paese: Giappone?|Tokyo|Algeri|Dakar|Vienna
-Qual è la capitale di questo Paese: Russia?|Mosca|Antananarivo|Vaduz|Hanoi
-Qual è la capitale di questo Paese: Germania?|Berlino|Santiago del Cile|Budapest|Tripoli
-Qual è la capitale di questo Paese: India?|Nuova Delhi|Tegucigalpa|Sofia|Algeri
-Qual è la capitale di questo Paese: Cina?|Pechino|Ulan Bator|Reykjavík|Kingston
-Qual è la capitale di questo Paese: Grecia?|Atene|Ulan Bator|Bruxelles|Doha
-Qual è la capitale di questo Paese: Portogallo?|Lisbona|Santiago del Cile|Bucarest|Nicosia
-Qual è la capitale di questo Paese: Austria?|Vienna|Berna|Naypyidaw|Ulan Bator
-Qual è la capitale di questo Paese: Belgio?|Bruxelles|La Valletta|Bucarest|Copenaghen
-Qual è la capitale di questo Paese: Svizzera?|Berna|Santiago del Cile|Bucarest|Caracas
-Qual è la capitale di questo Paese: Egitto?|Il Cairo|Nuova Delhi|Bruxelles|Addis Abeba
-Qual è la capitale di questo Paese: Messico?|Città del Messico|Antananarivo|Belgrado|Tokyo
-Qual è la capitale di questo Paese: Finlandia?|Helsinki|Riad|Kampala|Quito
-Qual è la capitale di questo Paese: Polonia?|Varsavia|Bucarest|Praga|Managua
-Qual è la capitale di questo Paese: Ucraina?|Kiev|Montevideo|Il Cairo|Lisbona
-Qual è la capitale di questo Paese: Albania?|Tirana|Luanda|Kampala|Bangkok
-Qual è la capitale di questo Paese: Cile?|Santiago del Cile|Bamako|Reykjavík|Naypyidaw
-Qual è la capitale di questo Paese: Iran?|Teheran|Copenaghen|Amman|Nuova Delhi
-Qual è la capitale di questo Paese: Algeria?|Algeri|Tripoli|Montevideo|Kuala Lumpur
-Qual è la capitale di questo Paese: Argentina?|Buenos Aires|Vientiane|Podgorica|Minsk
-Qual è la capitale di questo Paese: Vietnam?|Hanoi|Praga|Dacca|Riad
-Qual è la capitale di questo Paese: Svezia?|Stoccolma|Chișinău|Nicosia|Beirut
-Qual è la capitale di questo Paese: Norvegia?|Oslo|Sofia|Phnom Penh|Giacarta
-Qual è la capitale di questo Paese: Danimarca?|Copenaghen|Giacarta|Sarajevo|Amman
-Qual è la capitale di questo Paese: Colombia?|Bogotà|Tegucigalpa|Vilnius|Teheran
-Qual è la capitale di questo Paese: Indonesia?|Giacarta|Oslo|Khartum|Vienna
-Qual è la capitale di questo Paese: Afghanistan?|Kabul|Budapest|Città del Messico|Kingston
-Qual è la capitale di questo Paese: Azerbaigian?|Baku|Beirut|Ulan Bator|Naypyidaw
-Qual è la capitale di questo Paese: Bulgaria?|Sofia|La Valletta|Lubiana|Algeri
-Qual è la capitale di questo Paese: Bielorussia?|Minsk|Bogotà|Antananarivo|Vaduz
-Qual è la capitale di questo Paese: Ungheria?|Budapest|Dakar|Asmara|Algeri
-Qual è la capitale di questo Paese: Pakistan?|Islamabad|Windhoek|Ulan Bator|Tripoli
-Qual è la capitale di questo Paese: Croazia?|Zagabria|Budapest|Stoccolma|Nuova Delhi
-Qual è la capitale di questo Paese: Armenia?|Erevan|Addis Abeba|Kuala Lumpur|Hanoi
-Qual è la capitale di questo Paese: Islanda?|Reykjavík|Skopje|Berlino|Ulan Bator
-Qual è la capitale di questo Paese: Corea del Sud?|Seul|Belgrado|Vilnius|Città del Messico
-Qual è la capitale di questo Paese: Thailandia?|Bangkok|Bogotà|Amsterdam|Nicosia
-Qual è la capitale di questo Paese: Repubblica Ceca?|Praga|Montevideo|Vilnius|Mosca
-Qual è la capitale di questo Paese: Estonia?|Tallinn|Tokyo|Sarajevo|Baku
-Qual è la capitale di questo Paese: Lituania?|Vilnius|Belgrado|Naypyidaw|Minsk
-Qual è la capitale di questo Paese: Iraq?|Baghdad|Praga|Riga|Chișinău
-Qual è la capitale di questo Paese: Arabia Saudita?|Riad|Accra|Damasco|Bruxelles
-Qual è la capitale di questo Paese: Georgia?|Tbilisi|Kabul|Bruxelles|Reykjavík
-Qual è la capitale di questo Paese: Serbia?|Belgrado|Yaoundé|Damasco|Santiago del Cile
-Qual è la capitale di questo Paese: Etiopia?|Addis Abeba|Hanoi|Belgrado|Vilnius
-Qual è la capitale di questo Paese: Bangladesh?|Dacca|Accra|Copenaghen|Harare
-Qual è la capitale di questo Paese: Romania?|Bucarest|Phnom Penh|Bangkok|Yaoundé
-Qual è la capitale di questo Paese: Venezuela?|Caracas|Addis Abeba|Algeri|Skopje
-Qual è la capitale di questo Paese: Irlanda?|Dublino|Algeri|Podgorica|Vilnius
-Qual è la capitale di questo Paese: Malaysia?|Kuala Lumpur|Quito|Sofia|Skopje
-Qual è la capitale di questo Paese: Bosnia ed Erzegovina?|Sarajevo|Giacarta|Tbilisi|Nicosia
-Qual è la capitale di questo Paese: Slovacchia?|Bratislava|Lubiana|Pechino|Erevan
-Qual è la capitale di questo Paese: Siria?|Damasco|Algeri|Città del Messico|Caracas
-Qual è la capitale di questo Paese: Lettonia?|Riga|Chișinău|Lima|Bogotà
-Qual è la capitale di questo Paese: Filippine?|Manila|Phnom Penh|Tripoli|Il Cairo
-Qual è la capitale di questo Paese: Sudan?|Khartum|Minsk|Manila|Bamako
-Qual è la capitale di questo Paese: Libia?|Tripoli|Nicosia|Copenaghen|Reykjavík
-Qual è la capitale di questo Paese: Cambogia?|Phnom Penh|Tegucigalpa|Dodoma|Amsterdam
-Qual è la capitale di questo Paese: Perù?|Lima|Kabul|Managua|Phnom Penh
-Qual è la capitale di questo Paese: Moldavia?|Chișinău|Berna|Naypyidaw|Amsterdam
-Qual è la capitale di questo Paese: Slovenia?|Lubiana|Baku|Il Cairo|Bangkok
-Qual è la capitale di questo Paese: Libano?|Beirut|Helsinki|Baghdad|Atene
-Qual è la capitale di questo Paese: Tunisia?|Tunisi|Berna|Asmara|Mascate
-Qual è la capitale di questo Paese: Malta?|La Valletta|Kigali|Tripoli|Oslo
-Qual è la capitale di questo Paese: Macedonia del Nord?|Skopje|Zagabria|Kampala|Mascate
-Qual è la capitale di questo Paese: Cipro?|Nicosia|Beirut|Amman|Baku
-Qual è la capitale di questo Paese: Ghana?|Accra|Tunisi|Berlino|Harare
-Qual è la capitale di questo Paese: Angola?|Luanda|Sofia|Seul|Tokyo
-Qual è la capitale di questo Paese: Somalia?|Mogadiscio|Zagabria|Stoccolma|Doha
-Qual è la capitale di questo Paese: Uruguay?|Montevideo|Antananarivo|Dublino|Buenos Aires
-Qual è la capitale di questo Paese: Nepal?|Katmandu|Bogotà|Kabul|Città del Messico
-Qual è la capitale di questo Paese: Montenegro?|Podgorica|Sofia|Minsk|Quito
-Qual è la capitale di questo Paese: Mongolia?|Ulan Bator|Asunción|Amsterdam|Bamako
-Qual è la capitale di questo Paese: Tanzania?|Dodoma|Accra|Città del Messico|Addis Abeba
-Qual è la capitale di questo Paese: Zimbabwe?|Harare|Algeri|Bucarest|Vaduz
-Qual è la capitale di questo Paese: Madagascar?|Antananarivo|Riad|Baghdad|Nuova Delhi
-Qual è la capitale di questo Paese: Myanmar?|Naypyidaw|Skopje|Lisbona|Lubiana
-Qual è la capitale di questo Paese: Laos?|Vientiane|Amsterdam|Dodoma|Buenos Aires
-Qual è la capitale di questo Paese: Emirati Arabi Uniti?|Abu Dhabi|Montevideo|Varsavia|Dakar
-Qual è la capitale di questo Paese: Namibia?|Windhoek|Skopje|Vienna|La Valletta
-Qual è la capitale di questo Paese: Ecuador?|Quito|Addis Abeba|Amsterdam|Windhoek
-Qual è la capitale di questo Paese: Giordania?|Amman|Bucarest|Praga|Mascate
-Qual è la capitale di questo Paese: Liechtenstein?|Vaduz|Vilnius|Bucarest|Harare
-Qual è la capitale di questo Paese: Camerun?|Yaoundé|Copenaghen|Luanda|Reykjavík
-Qual è la capitale di questo Paese: Paraguay?|Asunción|Berlino|Dacca|Tallinn
-Qual è la capitale di questo Paese: Mali?|Bamako|Baghdad|Helsinki|Nicosia
-Qual è la capitale di questo Paese: Cuba?|L'Avana|Bratislava|Bogotà|Caracas
-Qual è la capitale di questo Paese: Uganda?|Kampala|Montevideo|Varsavia|Santiago del Cile
-Qual è la capitale di questo Paese: Senegal?|Dakar|Manila|Santiago del Cile|La Valletta
-Qual è la capitale di questo Paese: Eritrea?|Asmara|Podgorica|Belgrado|Tallinn
-Qual è la capitale di questo Paese: Ruanda?|Kigali|Bucarest|L'Avana|Phnom Penh
-Qual è la capitale di questo Paese: Qatar?|Doha|Riga|Abu Dhabi|Baku
-Qual è la capitale di questo Paese: Giamaica?|Kingston|Mascate|Copenaghen|Vienna
-Qual è la capitale di questo Paese: Honduras?|Tegucigalpa|Khartum|Minsk|Dakar
-Qual è la capitale di questo Paese: Nicaragua?|Managua|Vilnius|Harare|Yaoundé
-Qual è la capitale di questo Paese: Oman?|Mascate|Budapest|Sarajevo|Kiev
-Qual è la capitale di questo Paese: Paesi Bassi?|Amsterdam|Bratislava|Doha|Bucarest`,
+Qual è la capitale di questo Paese: Giappone?|Tokyo|Vilnius|Teheran|Algeri
+Qual è la capitale di questo Paese: Russia?|Mosca|Lima|Beirut|Pechino
+Qual è la capitale di questo Paese: Germania?|Berlino|Kigali|Antananarivo|Phnom Penh
+Qual è la capitale di questo Paese: India?|Nuova Delhi|Baghdad|Teheran|Dacca
+Qual è la capitale di questo Paese: Cina?|Pechino|Berlino|L'Avana|Katmandu
+Qual è la capitale di questo Paese: Grecia?|Atene|Doha|La Valletta|Teheran
+Qual è la capitale di questo Paese: Portogallo?|Lisbona|Belgrado|Bamako|Buenos Aires
+Qual è la capitale di questo Paese: Austria?|Vienna|Dakar|Vientiane|Dublino
+Qual è la capitale di questo Paese: Belgio?|Bruxelles|Quito|Berlino|Tegucigalpa
+Qual è la capitale di questo Paese: Svizzera?|Berna|Tripoli|Kiev|Naypyidaw
+Qual è la capitale di questo Paese: Egitto?|Il Cairo|Caracas|Dacca|Pechino
+Qual è la capitale di questo Paese: Messico?|Città del Messico|Lubiana|Algeri|Baku
+Qual è la capitale di questo Paese: Finlandia?|Helsinki|Budapest|Berna|Naypyidaw
+Qual è la capitale di questo Paese: Polonia?|Varsavia|Dodoma|Addis Abeba|Nicosia
+Qual è la capitale di questo Paese: Ucraina?|Kiev|Amman|Budapest|Tokyo
+Qual è la capitale di questo Paese: Albania?|Tirana|Baku|Doha|Hanoi
+Qual è la capitale di questo Paese: Cile?|Santiago del Cile|Sarajevo|Harare|Il Cairo
+Qual è la capitale di questo Paese: Iran?|Teheran|Phnom Penh|Tokyo|Baghdad
+Qual è la capitale di questo Paese: Algeria?|Algeri|Kingston|Chișinău|Yaoundé
+Qual è la capitale di questo Paese: Argentina?|Buenos Aires|Beirut|Managua|Copenaghen
+Qual è la capitale di questo Paese: Vietnam?|Hanoi|Lisbona|Zagabria|Quito
+Qual è la capitale di questo Paese: Svezia?|Stoccolma|Asunción|Bratislava|Manila
+Qual è la capitale di questo Paese: Norvegia?|Oslo|Asunción|Yaoundé|Belgrado
+Qual è la capitale di questo Paese: Danimarca?|Copenaghen|Dacca|Chișinău|Tripoli
+Qual è la capitale di questo Paese: Colombia?|Bogotà|Dublino|Managua|Buenos Aires
+Qual è la capitale di questo Paese: Afghanistan?|Kabul|Bratislava|Manila|Podgorica
+Qual è la capitale di questo Paese: Azerbaigian?|Baku|Luanda|Dublino|Beirut
+Qual è la capitale di questo Paese: Bulgaria?|Sofia|Riga|Stoccolma|Bratislava
+Qual è la capitale di questo Paese: Bielorussia?|Minsk|Zagabria|Nicosia|Chișinău
+Qual è la capitale di questo Paese: Ungheria?|Budapest|Mosca|Asunción|Bucarest
+Qual è la capitale di questo Paese: Pakistan?|Islamabad|Dacca|Dublino|Il Cairo
+Qual è la capitale di questo Paese: Croazia?|Zagabria|Teheran|Yaoundé|Sarajevo
+Qual è la capitale di questo Paese: Armenia?|Erevan|Nicosia|Città del Messico|Yaoundé
+Qual è la capitale di questo Paese: Islanda?|Reykjavík|Sarajevo|Città del Messico|Riad
+Qual è la capitale di questo Paese: Corea del Sud?|Seul|Dakar|Dacca|Kuala Lumpur
+Qual è la capitale di questo Paese: Thailandia?|Bangkok|Doha|Tallinn|Berna
+Qual è la capitale di questo Paese: Repubblica Ceca?|Praga|Bucarest|Algeri|Reykjavík
+Qual è la capitale di questo Paese: Estonia?|Tallinn|Luanda|Sarajevo|Bruxelles
+Qual è la capitale di questo Paese: Lituania?|Vilnius|Naypyidaw|Lubiana|Bucarest
+Qual è la capitale di questo Paese: Iraq?|Baghdad|Tirana|Tegucigalpa|Bangkok
+Qual è la capitale di questo Paese: Arabia Saudita?|Riad|Damasco|Khartum|Manila
+Qual è la capitale di questo Paese: Georgia?|Tbilisi|Manila|Islamabad|Vienna
+Qual è la capitale di questo Paese: Serbia?|Belgrado|Yaoundé|L'Avana|Nuova Delhi
+Qual è la capitale di questo Paese: Etiopia?|Addis Abeba|Dodoma|Phnom Penh|Santiago del Cile
+Qual è la capitale di questo Paese: Bangladesh?|Dacca|Hanoi|Tbilisi|La Valletta
+Qual è la capitale di questo Paese: Romania?|Bucarest|Caracas|Kabul|Reykjavík
+Qual è la capitale di questo Paese: Venezuela?|Caracas|Algeri|Lima|Kiev
+Qual è la capitale di questo Paese: Irlanda?|Dublino|Baku|Stoccolma|Manila
+Qual è la capitale di questo Paese: Malaysia?|Kuala Lumpur|Doha|Tegucigalpa|Buenos Aires
+Qual è la capitale di questo Paese: Bosnia ed Erzegovina?|Sarajevo|Pechino|Kampala|Vilnius
+Qual è la capitale di questo Paese: Slovacchia?|Bratislava|Katmandu|Vaduz|Mogadiscio
+Qual è la capitale di questo Paese: Siria?|Damasco|Baku|Tbilisi|Tegucigalpa
+Qual è la capitale di questo Paese: Lettonia?|Riga|Yaoundé|Kuala Lumpur|Islamabad
+Qual è la capitale di questo Paese: Filippine?|Manila|Il Cairo|Kabul|Dodoma
+Qual è la capitale di questo Paese: Sudan?|Khartum|Skopje|Tirana|Amsterdam
+Qual è la capitale di questo Paese: Libia?|Tripoli|Abu Dhabi|Riga|Il Cairo
+Qual è la capitale di questo Paese: Cambogia?|Phnom Penh|Khartum|Tripoli|Caracas
+Qual è la capitale di questo Paese: Perù?|Lima|Oslo|Kuala Lumpur|Tripoli
+Qual è la capitale di questo Paese: Moldavia?|Chișinău|Accra|La Valletta|Phnom Penh
+Qual è la capitale di questo Paese: Slovenia?|Lubiana|Atene|Yaoundé|Mascate
+Qual è la capitale di questo Paese: Libano?|Beirut|Città del Messico|Vilnius|Il Cairo
+Qual è la capitale di questo Paese: Tunisia?|Tunisi|Managua|Sofia|Riad
+Qual è la capitale di questo Paese: Malta?|La Valletta|Mogadiscio|Managua|Quito
+Qual è la capitale di questo Paese: Macedonia del Nord?|Skopje|Addis Abeba|Tripoli|Asmara
+Qual è la capitale di questo Paese: Cipro?|Nicosia|Luanda|L'Avana|Sarajevo
+Qual è la capitale di questo Paese: Ghana?|Accra|Lisbona|Nuova Delhi|Baku
+Qual è la capitale di questo Paese: Angola?|Luanda|Addis Abeba|Riga|Sarajevo
+Qual è la capitale di questo Paese: Somalia?|Mogadiscio|Algeri|Bamako|Amsterdam
+Qual è la capitale di questo Paese: Uruguay?|Montevideo|Lima|Baghdad|Atene
+Qual è la capitale di questo Paese: Nepal?|Katmandu|Sofia|Stoccolma|Quito
+Qual è la capitale di questo Paese: Montenegro?|Podgorica|Lubiana|Montevideo|Damasco
+Qual è la capitale di questo Paese: Mongolia?|Ulan Bator|Berlino|Sofia|Dublino
+Qual è la capitale di questo Paese: Tanzania?|Dodoma|Katmandu|Stoccolma|Budapest
+Qual è la capitale di questo Paese: Zimbabwe?|Harare|Asmara|Sofia|Podgorica
+Qual è la capitale di questo Paese: Madagascar?|Antananarivo|Mogadiscio|Quito|Podgorica
+Qual è la capitale di questo Paese: Myanmar?|Naypyidaw|Asunción|Bucarest|Tunisi
+Qual è la capitale di questo Paese: Laos?|Vientiane|Belgrado|Reykjavík|Santiago del Cile
+Qual è la capitale di questo Paese: Emirati Arabi Uniti?|Abu Dhabi|Vienna|Sofia|Tallinn
+Qual è la capitale di questo Paese: Namibia?|Windhoek|Skopje|Nicosia|Kiev
+Qual è la capitale di questo Paese: Ecuador?|Quito|Copenaghen|Caracas|Vientiane
+Qual è la capitale di questo Paese: Giordania?|Amman|Helsinki|Riga|Mogadiscio
+Qual è la capitale di questo Paese: Liechtenstein?|Vaduz|Kigali|Praga|Budapest
+Qual è la capitale di questo Paese: Camerun?|Yaoundé|Damasco|Dacca|Lisbona
+Qual è la capitale di questo Paese: Paraguay?|Asunción|Reykjavík|Kiev|Yaoundé
+Qual è la capitale di questo Paese: Mali?|Bamako|Caracas|Lima|Tallinn
+Qual è la capitale di questo Paese: Cuba?|L'Avana|Bamako|Asmara|Chișinău
+Qual è la capitale di questo Paese: Uganda?|Kampala|Skopje|Tokyo|Nicosia
+Qual è la capitale di questo Paese: Senegal?|Dakar|Tripoli|Addis Abeba|Mogadiscio
+Qual è la capitale di questo Paese: Eritrea?|Asmara|Helsinki|Bogotà|Antananarivo
+Qual è la capitale di questo Paese: Ruanda?|Kigali|Accra|Budapest|Kiev
+Qual è la capitale di questo Paese: Qatar?|Doha|Mogadiscio|Vienna|Kuala Lumpur
+Qual è la capitale di questo Paese: Giamaica?|Kingston|Asunción|Dacca|Kiev
+Qual è la capitale di questo Paese: Honduras?|Tegucigalpa|Kampala|Doha|Harare
+Qual è la capitale di questo Paese: Nicaragua?|Managua|Bogotà|Seul|Bruxelles
+Qual è la capitale di questo Paese: Oman?|Mascate|Tripoli|Budapest|Asmara
+Qual è la capitale di questo Paese: Paesi Bassi?|Amsterdam|Vilnius|Doha|Chișinău`,
 "Di chi è questa capitale?":`
-Di quale Paese è la capitale Helsinki?|Finlandia|Azerbaigian|Danimarca|Ghana
-Di quale Paese è la capitale Varsavia?|Polonia|Vietnam|Iran|Irlanda
-Di quale Paese è la capitale Tirana?|Albania|Angola|Danimarca|Ruanda
-Di quale Paese è la capitale Teheran?|Iran|Azerbaigian|Bulgaria|Danimarca
-Di quale Paese è la capitale Hanoi?|Vietnam|Corea del Sud|Liechtenstein|Lettonia
-Di quale Paese è la capitale Stoccolma?|Svezia|Ecuador|Ruanda|Romania
-Di quale Paese è la capitale Oslo?|Norvegia|Venezuela|Slovacchia|Corea del Sud
-Di quale Paese è la capitale Copenaghen?|Danimarca|Bulgaria|Albania|Angola
-Di quale Paese è la capitale Bogotà?|Colombia|Liechtenstein|Corea del Sud|Bulgaria
-Di quale Paese è la capitale Giacarta?|Indonesia|Svezia|Liechtenstein|Ungheria
-Di quale Paese è la capitale Sofia?|Bulgaria|Uruguay|Estonia|Indonesia
-Di quale Paese è la capitale Minsk?|Bielorussia|Ungheria|Lituania|Ruanda
-Di quale Paese è la capitale Budapest?|Ungheria|Qatar|Albania|Lituania
-Di quale Paese è la capitale Zagabria?|Croazia|Ungheria|Romania|Figi
-Di quale Paese è la capitale Seul?|Corea del Sud|Uruguay|Ghana|Lettonia
-Di quale Paese è la capitale Tallinn?|Estonia|Ungheria|Angola|Perù
-Di quale Paese è la capitale Vilnius?|Lituania|Romania|Danimarca|Bielorussia
-Di quale Paese è la capitale Riga?|Lettonia|Slovacchia|Danimarca|Albania
-Di quale Paese è la capitale Belgrado?|Serbia|Libano|Oman|Colombia
-Di quale Paese è la capitale Bucarest?|Romania|Figi|Ungheria|Irlanda
-Di quale Paese è la capitale Caracas?|Venezuela|Namibia|Corea del Sud|Slovenia
-Di quale Paese è la capitale Dublino?|Irlanda|Norvegia|Ruanda|Vietnam
-Di quale Paese è la capitale Bratislava?|Slovacchia|Slovenia|Qatar|Uruguay
-Di quale Paese è la capitale Damasco?|Siria|Iran|Bulgaria|Slovenia
-Di quale Paese è la capitale Manila?|Filippine|Perù|Liechtenstein|Ecuador
-Di quale Paese è la capitale Lima?|Perù|Iran|Slovenia|Filippine
-Di quale Paese è la capitale Lubiana?|Slovenia|Bulgaria|Lettonia|Qatar
-Di quale Paese è la capitale Beirut?|Libano|Norvegia|Lituania|Croazia
-Di quale Paese è la capitale Montevideo?|Uruguay|Venezuela|Ecuador|Slovenia
-Di quale Paese è la capitale Quito?|Ecuador|Romania|Colombia|Irlanda
-Di quale Paese è la capitale Vaduz?|Liechtenstein|Norvegia|Serbia|Slovenia
-Di quale Paese è la capitale Kigali?|Ruanda|Zambia|Ecuador|Norvegia
-Di quale Paese è la capitale Accra?|Ghana|Azerbaigian|Slovacchia|Ungheria
-Di quale Paese è la capitale Lusaka?|Zambia|Irlanda|Bulgaria|Lettonia
-Di quale Paese è la capitale Suva?|Figi|Indonesia|Iran|Colombia
-Di quale Paese è la capitale Luanda?|Angola|Lituania|Svezia|Iran
-Di quale Paese è la capitale Windhoek?|Namibia|Libano|Slovenia|Estonia
-Di quale Paese è la capitale Doha?|Qatar|Perù|Lituania|Filippine
-Di quale Paese è la capitale Mascate?|Oman|Ghana|Ruanda|Ecuador
-Di quale Paese è la capitale Baku?|Azerbaigian|Figi|Ungheria|Danimarca`,
+Di quale Paese è la capitale Helsinki?|Finlandia|Vietnam|Figi|Bielorussia
+Di quale Paese è la capitale Varsavia?|Polonia|Namibia|Perù|Ungheria
+Di quale Paese è la capitale Tirana?|Albania|Siria|Ecuador|Irlanda
+Di quale Paese è la capitale Teheran?|Iran|Namibia|Croazia|Norvegia
+Di quale Paese è la capitale Hanoi?|Vietnam|Serbia|Slovenia|Romania
+Di quale Paese è la capitale Stoccolma?|Svezia|Lettonia|Corea del Sud|Namibia
+Di quale Paese è la capitale Oslo?|Norvegia|Angola|Filippine|Ecuador
+Di quale Paese è la capitale Copenaghen?|Danimarca|Angola|Bielorussia|Croazia
+Di quale Paese è la capitale Bogotà?|Colombia|Albania|Norvegia|Serbia
+Di quale Paese è la capitale Sofia?|Bulgaria|Filippine|Colombia|Estonia
+Di quale Paese è la capitale Minsk?|Bielorussia|Finlandia|Slovenia|Filippine
+Di quale Paese è la capitale Budapest?|Ungheria|Oman|Croazia|Uruguay
+Di quale Paese è la capitale Zagabria?|Croazia|Liechtenstein|Angola|Serbia
+Di quale Paese è la capitale Seul?|Corea del Sud|Slovenia|Svezia|Vietnam
+Di quale Paese è la capitale Tallinn?|Estonia|Serbia|Slovenia|Ruanda
+Di quale Paese è la capitale Vilnius?|Lituania|Bulgaria|Irlanda|Corea del Sud
+Di quale Paese è la capitale Riga?|Lettonia|Angola|Lituania|Filippine
+Di quale Paese è la capitale Belgrado?|Serbia|Irlanda|Ghana|Perù
+Di quale Paese è la capitale Bucarest?|Romania|Angola|Lituania|Libano
+Di quale Paese è la capitale Caracas?|Venezuela|Figi|Lituania|Angola
+Di quale Paese è la capitale Dublino?|Irlanda|Venezuela|Ungheria|Ghana
+Di quale Paese è la capitale Bratislava?|Slovacchia|Norvegia|Danimarca|Figi
+Di quale Paese è la capitale Damasco?|Siria|Perù|Norvegia|Romania
+Di quale Paese è la capitale Manila?|Filippine|Venezuela|Serbia|Danimarca
+Di quale Paese è la capitale Lima?|Perù|Corea del Sud|Croazia|Vietnam
+Di quale Paese è la capitale Lubiana?|Slovenia|Serbia|Slovacchia|Norvegia
+Di quale Paese è la capitale Beirut?|Libano|Iran|Oman|Ruanda
+Di quale Paese è la capitale Montevideo?|Uruguay|Libano|Croazia|Serbia
+Di quale Paese è la capitale Quito?|Ecuador|Angola|Iran|Croazia
+Di quale Paese è la capitale Vaduz?|Liechtenstein|Iran|Lettonia|Ungheria
+Di quale Paese è la capitale Kigali?|Ruanda|Iran|Uruguay|Zambia
+Di quale Paese è la capitale Accra?|Ghana|Albania|Estonia|Ruanda
+Di quale Paese è la capitale Lusaka?|Zambia|Bielorussia|Danimarca|Irlanda
+Di quale Paese è la capitale Suva?|Figi|Estonia|Liechtenstein|Filippine
+Di quale Paese è la capitale Luanda?|Angola|Ruanda|Siria|Albania
+Di quale Paese è la capitale Windhoek?|Namibia|Siria|Libano|Colombia
+Di quale Paese è la capitale Doha?|Qatar|Norvegia|Romania|Libano
+Di quale Paese è la capitale Mascate?|Oman|Ecuador|Svezia|Perù
+Di quale Paese è la capitale Baku?|Azerbaigian|Iran|Serbia|Qatar`,
 "Città e regioni d'Italia":`
-In quale regione si trova Verona?|Veneto|Sicilia|Emilia-Romagna|Marche
-In quale regione si trova Bari?|Puglia|Basilicata|Toscana|Umbria
-In quale regione si trova Pisa?|Toscana|Lazio|Umbria|Veneto
-In quale regione si trova Catania?|Sicilia|Friuli-Venezia Giulia|Lazio|Basilicata
-In quale regione si trova Rimini?|Emilia-Romagna|Piemonte|Trentino-Alto Adige|Marche
-In quale regione si trova Bergamo?|Lombardia|Friuli-Venezia Giulia|Toscana|Basilicata
-In quale regione si trova Salerno?|Campania|Marche|Puglia|Lombardia
-In quale regione si trova Alghero?|Sardegna|Marche|Puglia|Trentino-Alto Adige
-In quale regione si trova Novara?|Piemonte|Trentino-Alto Adige|Basilicata|Emilia-Romagna
-In quale regione si trova La Spezia?|Liguria|Molise|Trentino-Alto Adige|Lombardia
-In quale regione si trova Udine?|Friuli-Venezia Giulia|Umbria|Marche|Piemonte
-In quale regione si trova Bolzano?|Trentino-Alto Adige|Valle d'Aosta|Sardegna|Umbria
-In quale regione si trova Terni?|Umbria|Lombardia|Emilia-Romagna|Abruzzo
-In quale regione si trova Pesaro?|Marche|Molise|Campania|Friuli-Venezia Giulia
-In quale regione si trova Viterbo?|Lazio|Sicilia|Valle d'Aosta|Sardegna
-In quale regione si trova Pescara?|Abruzzo|Veneto|Puglia|Lombardia
-In quale regione si trova Isernia?|Molise|Sicilia|Trentino-Alto Adige|Calabria
-In quale regione si trova Cosenza?|Calabria|Umbria|Basilicata|Trentino-Alto Adige
-In quale regione si trova Potenza?|Basilicata|Molise|Friuli-Venezia Giulia|Lazio
-In quale regione si trova Lecce?|Puglia|Liguria|Lombardia|Veneto
-In quale regione si trova Assisi?|Umbria|Basilicata|Marche|Abruzzo
-In quale regione si trova Mantova?|Lombardia|Valle d'Aosta|Basilicata|Sardegna
-In quale regione si trova Cuneo?|Piemonte|Molise|Toscana|Lombardia
-In quale regione si trova Trapani?|Sicilia|Abruzzo|Puglia|Liguria
-In quale regione si trova Caserta?|Campania|Valle d'Aosta|Veneto|Liguria
-In quale regione si trova Nuoro?|Sardegna|Toscana|Basilicata|Emilia-Romagna
-In quale regione si trova Lucca?|Toscana|Piemonte|Lombardia|Sardegna
-In quale regione si trova Ferrara?|Emilia-Romagna|Lombardia|Valle d'Aosta|Puglia
-In quale regione si trova Rovigo?|Veneto|Sicilia|Umbria|Campania
-In quale regione si trova Savona?|Liguria|Campania|Piemonte|Molise
-In quale regione si trova Frosinone?|Lazio|Sardegna|Puglia|Piemonte
-In quale regione si trova Teramo?|Abruzzo|Calabria|Friuli-Venezia Giulia|Campania
-In quale regione si trova Fermo?|Marche|Umbria|Puglia|Toscana
-In quale regione si trova Vibo Valentia?|Calabria|Lazio|Toscana|Piemonte
-In quale regione si trova Termoli?|Molise|Piemonte|Toscana|Veneto
-In quale regione si trova Foggia?|Puglia|Sicilia|Calabria|Molise
-In quale regione si trova Ragusa?|Sicilia|Lombardia|Toscana|Friuli-Venezia Giulia
-In quale regione si trova Avellino?|Campania|Basilicata|Molise|Sardegna
-In quale regione si trova Oristano?|Sardegna|Umbria|Molise|Veneto
-In quale regione si trova Grosseto?|Toscana|Calabria|Abruzzo|Lazio
-In quale regione si trova Piacenza?|Emilia-Romagna|Toscana|Friuli-Venezia Giulia|Lazio
-In quale regione si trova Belluno?|Veneto|Sardegna|Valle d'Aosta|Toscana
-In quale regione si trova Verbania?|Piemonte|Calabria|Lombardia|Valle d'Aosta
-In quale regione si trova Sondrio?|Lombardia|Lazio|Calabria|Valle d'Aosta
-In quale regione si trova Gorizia?|Friuli-Venezia Giulia|Valle d'Aosta|Molise|Puglia
-In quale regione si trova Cortina d'Ampezzo?|Veneto|Molise|Umbria|Sardegna
-In quale regione si trova Courmayeur?|Valle d'Aosta|Sardegna|Molise|Umbria
-In quale regione si trova Taormina?|Sicilia|Marche|Campania|Molise
-In quale regione si trova Amalfi?|Campania|Piemonte|Lazio|Sardegna
-In quale regione si trova Porto Cervo?|Sardegna|Molise|Friuli-Venezia Giulia|Emilia-Romagna
-In quale regione si trova Portofino?|Liguria|Lombardia|Puglia|Sicilia
-In quale regione si trova Sorrento?|Campania|Emilia-Romagna|Trentino-Alto Adige|Abruzzo
-In quale regione si trova Alberobello?|Puglia|Toscana|Sicilia|Valle d'Aosta
-In quale regione si trova Urbino?|Marche|Liguria|Trentino-Alto Adige|Valle d'Aosta
-In quale regione si trova Orvieto?|Umbria|Toscana|Piemonte|Lazio
-In quale regione si trova San Gimignano?|Toscana|Liguria|Sardegna|Abruzzo
-In quale regione si trova Tropea?|Calabria|Abruzzo|Basilicata|Sicilia
-In quale regione si trova Cefalù?|Sicilia|Molise|Emilia-Romagna|Calabria
-In quale regione si trova Ostuni?|Puglia|Abruzzo|Lazio|Liguria
-In quale regione si trova Merano?|Trentino-Alto Adige|Calabria|Molise|Marche
-In quale regione si trova Jesolo?|Veneto|Emilia-Romagna|Molise|Umbria
-In quale regione si trova Spoleto?|Umbria|Molise|Emilia-Romagna|Sardegna
-In quale regione si trova Tivoli?|Lazio|Basilicata|Valle d'Aosta|Sardegna
-In quale regione si trova Maratea?|Basilicata|Abruzzo|Lombardia|Puglia
-In quale regione si trova Aosta?|Valle d'Aosta|Sardegna|Liguria|Lazio`}},
+In quale regione si trova Verona?|Veneto|Liguria|Friuli-Venezia Giulia|Sardegna
+In quale regione si trova Bari?|Puglia|Piemonte|Liguria|Emilia-Romagna
+In quale regione si trova Pisa?|Toscana|Marche|Calabria|Emilia-Romagna
+In quale regione si trova Catania?|Sicilia|Friuli-Venezia Giulia|Molise|Marche
+In quale regione si trova Rimini?|Emilia-Romagna|Puglia|Sardegna|Valle d'Aosta
+In quale regione si trova Bergamo?|Lombardia|Calabria|Lazio|Molise
+In quale regione si trova Salerno?|Campania|Friuli-Venezia Giulia|Veneto|Abruzzo
+In quale regione si trova Alghero?|Sardegna|Calabria|Piemonte|Toscana
+In quale regione si trova Novara?|Piemonte|Calabria|Lombardia|Veneto
+In quale regione si trova La Spezia?|Liguria|Lombardia|Veneto|Piemonte
+In quale regione si trova Udine?|Friuli-Venezia Giulia|Piemonte|Emilia-Romagna|Trentino-Alto Adige
+In quale regione si trova Bolzano?|Trentino-Alto Adige|Toscana|Emilia-Romagna|Lazio
+In quale regione si trova Terni?|Umbria|Campania|Friuli-Venezia Giulia|Calabria
+In quale regione si trova Pesaro?|Marche|Umbria|Piemonte|Abruzzo
+In quale regione si trova Viterbo?|Lazio|Valle d'Aosta|Calabria|Emilia-Romagna
+In quale regione si trova Pescara?|Abruzzo|Veneto|Trentino-Alto Adige|Sicilia
+In quale regione si trova Isernia?|Molise|Toscana|Puglia|Lombardia
+In quale regione si trova Cosenza?|Calabria|Basilicata|Sicilia|Marche
+In quale regione si trova Potenza?|Basilicata|Lombardia|Emilia-Romagna|Sardegna
+In quale regione si trova Lecce?|Puglia|Toscana|Friuli-Venezia Giulia|Abruzzo
+In quale regione si trova Assisi?|Umbria|Valle d'Aosta|Calabria|Friuli-Venezia Giulia
+In quale regione si trova Mantova?|Lombardia|Marche|Umbria|Abruzzo
+In quale regione si trova Cuneo?|Piemonte|Umbria|Molise|Puglia
+In quale regione si trova Trapani?|Sicilia|Campania|Umbria|Trentino-Alto Adige
+In quale regione si trova Caserta?|Campania|Umbria|Abruzzo|Liguria
+In quale regione si trova Nuoro?|Sardegna|Piemonte|Lazio|Trentino-Alto Adige
+In quale regione si trova Lucca?|Toscana|Veneto|Liguria|Campania
+In quale regione si trova Ferrara?|Emilia-Romagna|Toscana|Lazio|Sardegna
+In quale regione si trova Rovigo?|Veneto|Basilicata|Trentino-Alto Adige|Calabria
+In quale regione si trova Savona?|Liguria|Emilia-Romagna|Calabria|Valle d'Aosta
+In quale regione si trova Frosinone?|Lazio|Puglia|Veneto|Toscana
+In quale regione si trova Teramo?|Abruzzo|Friuli-Venezia Giulia|Piemonte|Marche
+In quale regione si trova Fermo?|Marche|Molise|Liguria|Abruzzo
+In quale regione si trova Vibo Valentia?|Calabria|Molise|Puglia|Lazio
+In quale regione si trova Termoli?|Molise|Piemonte|Umbria|Friuli-Venezia Giulia
+In quale regione si trova Foggia?|Puglia|Sardegna|Piemonte|Lazio
+In quale regione si trova Ragusa?|Sicilia|Abruzzo|Friuli-Venezia Giulia|Veneto
+In quale regione si trova Avellino?|Campania|Veneto|Sardegna|Umbria
+In quale regione si trova Oristano?|Sardegna|Calabria|Puglia|Valle d'Aosta
+In quale regione si trova Grosseto?|Toscana|Trentino-Alto Adige|Calabria|Campania
+In quale regione si trova Piacenza?|Emilia-Romagna|Basilicata|Campania|Sicilia
+In quale regione si trova Belluno?|Veneto|Friuli-Venezia Giulia|Liguria|Umbria
+In quale regione si trova Verbania?|Piemonte|Calabria|Puglia|Trentino-Alto Adige
+In quale regione si trova Sondrio?|Lombardia|Basilicata|Lazio|Friuli-Venezia Giulia
+In quale regione si trova Gorizia?|Friuli-Venezia Giulia|Basilicata|Lombardia|Umbria
+In quale regione si trova Cortina d'Ampezzo?|Veneto|Sicilia|Toscana|Liguria
+In quale regione si trova Courmayeur?|Valle d'Aosta|Piemonte|Trentino-Alto Adige|Basilicata
+In quale regione si trova Taormina?|Sicilia|Marche|Puglia|Toscana
+In quale regione si trova Amalfi?|Campania|Trentino-Alto Adige|Sicilia|Valle d'Aosta
+In quale regione si trova Porto Cervo?|Sardegna|Calabria|Trentino-Alto Adige|Puglia
+In quale regione si trova Portofino?|Liguria|Toscana|Molise|Valle d'Aosta
+In quale regione si trova Sorrento?|Campania|Liguria|Lombardia|Marche
+In quale regione si trova Alberobello?|Puglia|Trentino-Alto Adige|Molise|Friuli-Venezia Giulia
+In quale regione si trova Urbino?|Marche|Emilia-Romagna|Lombardia|Molise
+In quale regione si trova Orvieto?|Umbria|Lazio|Valle d'Aosta|Molise
+In quale regione si trova San Gimignano?|Toscana|Umbria|Campania|Lazio
+In quale regione si trova Tropea?|Calabria|Sardegna|Lazio|Piemonte
+In quale regione si trova Cefalù?|Sicilia|Friuli-Venezia Giulia|Piemonte|Marche
+In quale regione si trova Ostuni?|Puglia|Emilia-Romagna|Lazio|Marche
+In quale regione si trova Merano?|Trentino-Alto Adige|Campania|Veneto|Puglia
+In quale regione si trova Jesolo?|Veneto|Sicilia|Abruzzo|Umbria
+In quale regione si trova Spoleto?|Umbria|Liguria|Lazio|Basilicata
+In quale regione si trova Tivoli?|Lazio|Umbria|Campania|Basilicata
+In quale regione si trova Maratea?|Basilicata|Liguria|Sardegna|Valle d'Aosta
+In quale regione si trova Aosta?|Valle d'Aosta|Lombardia|Emilia-Romagna|Campania`}},
 
 {cat:"Storia", ico:"🏛️", temi:{
 "Antica Roma":`
@@ -1761,172 +1768,169 @@ Chi era detto "il re di maggio" in Italia?|Umberto II|Vittorio Emanuele III|Amed
 Quale faraone impose il culto di Aton?|Akhenaton|Ramses II|Seti I|Thutmose III
 Quale navigatore europeo doppiò per primo il Capo di Buona Speranza?|Bartolomeo Diaz|Vasco da Gama|Enrico il Navigatore|Pedro Cabral`,
 "In che anno accadde?":`
-In quale anno accadde: la scoperta dell'America?|1492|1506|1514|1457
-In quale anno accadde: lo sbarco sulla Luna?|1969|1965|1971|1978
-In quale anno accadde: la caduta del Muro di Berlino?|1989|1977|1985|1992
-In quale anno accadde: l'attacco alle Torri Gemelle?|2001|1992|1996|2005
-In quale anno accadde: la presa della Bastiglia?|1789|1796|1785|1799
-In quale anno accadde: la battaglia di Waterloo?|1815|1837|1785|1845
-In quale anno accadde: l'attacco a Pearl Harbor?|1941|1932|1944|1929
-In quale anno accadde: la battaglia di Hastings?|1066|1116|1074|1044
-In quale anno accadde: la battaglia di Austerlitz?|1805|1827|1809|1815
-In quale anno accadde: la battaglia di Poitiers contro gli Arabi?|732|682|746|740
-In quale anno accadde: la battaglia di Lepanto?|1571|1578|1575|1549
-In quale anno accadde: la dichiarazione d'indipendenza americana?|1776|1766|1780|1769
-In quale anno accadde: lo sbarco in Normandia?|1944|1941|1953|1949
-In quale anno accadde: lo sbarco in Sicilia degli Alleati?|1943|1942|1948|1936
-In quale anno accadde: la Rivoluzione d'ottobre in Russia?|1917|1924|1910|1912
-In quale anno accadde: l'attentato di Sarajevo?|1914|1902|1926|1923
-In quale anno accadde: la breccia di Porta Pia?|1870|1840|1866|1874
-In quale anno accadde: la marcia su Roma?|1922|1920|1921|1918
-In quale anno accadde: l'incoronazione di Napoleone a imperatore?|1804|1819|1808|1782
-In quale anno accadde: la morte di Napoleone?|1821|1836|1791|1817
-In quale anno accadde: la firma dei Patti Lateranensi?|1929|1932|1938|1927
-In quale anno accadde: il disastro del Vajont?|1963|1966|1964|1965
-In quale anno accadde: il terremoto dell'Irpinia?|1980|1975|1973|1977
-In quale anno accadde: il terremoto dell'Aquila?|2009|2011|2000|2007
-In quale anno accadde: il terremoto di Messina?|1908|1905|1911|1912
-In quale anno accadde: l'alluvione di Firenze?|1966|1965|1978|1973
-In quale anno accadde: il disastro nucleare di Chernobyl?|1986|1977|1991|1988
-In quale anno accadde: il primo uomo nello spazio?|1961|1957|1964|1959
-In quale anno accadde: la crisi dei missili di Cuba?|1962|1966|1955|1971
-In quale anno accadde: l'assassinio di Kennedy?|1963|1964|1958|1956
-In quale anno accadde: l'assassinio di Martin Luther King?|1968|1972|1964|1963
-In quale anno accadde: il rapimento di Aldo Moro?|1978|1980|1977|1973
-In quale anno accadde: le stragi di Capaci e via D'Amelio?|1992|1991|2004|1999
-In quale anno accadde: la liberazione di Nelson Mandela dal carcere?|1990|1997|1985|1978
-In quale anno accadde: lo scioglimento dell'Unione Sovietica?|1991|1984|1996|1987
-In quale anno accadde: la fondazione delle Nazioni Unite?|1945|1952|1948|1944
-In quale anno accadde: i Trattati di Roma?|1957|1959|1948|1956
-In quale anno accadde: l'elezione di papa Francesco?|2013|2020|2025|2004
-In quale anno accadde: l'elezione di papa Giovanni Paolo II?|1978|1974|1982|1966
-In quale anno accadde: l'elezione del primo presidente nero degli Stati Uniti?|2008|2009|2017|2006
-In quale anno accadde: il crollo di Wall Street?|1929|1938|1925|1936
-In quale anno accadde: l'inizio della Guerra civile spagnola?|1936|1927|1935|1945
-In quale anno accadde: l'inizio della Guerra civile americana?|1861|1871|1851|1865
-In quale anno accadde: l'abolizione della schiavitù negli Stati Uniti?|1865|1858|1875|1895
-In quale anno accadde: l'apertura del Canale di Suez?|1869|1839|1891|1865
-In quale anno accadde: l'apertura del Canale di Panama?|1914|1910|1923|1902
-In quale anno accadde: il sacco di Roma dei lanzichenecchi?|1527|1557|1542|1512
-In quale anno accadde: la battaglia di Azincourt?|1415|1407|1450|1429
-In quale anno accadde: la battaglia di Mohács?|1526|1548|1504|1530
-In quale anno accadde: la battaglia di Borodino?|1812|1816|1842|1808
-In quale anno accadde: l'assedio finale di Vienna da parte dei Turchi?|1683|1698|1687|1705
-In quale anno accadde: la battaglia del Little Bighorn?|1876|1861|1883|1866
-In quale anno accadde: la Pace di Vestfalia?|1648|1663|1618|1658
-In quale anno accadde: lo schiaffo di Anagni?|1303|1317|1281|1311
-In quale anno accadde: la congiura dei Pazzi?|1478|1470|1492|1428
-In quale anno accadde: il grande incendio di Londra?|1666|1656|1688|1659
-In quale anno accadde: il primo giubileo della Chiesa?|1300|1265|1335|1322
-In quale anno accadde: la discesa in Italia di Carlo VIII?|1494|1472|1544|1502
-In quale anno accadde: le Cinque giornate di Milano?|1848|1852|1818|1844
-In quale anno accadde: la battaglia di Solferino?|1859|1837|1844|1874
-In quale anno accadde: l'indipendenza dell'India?|1947|1954|1940|1949
-In quale anno accadde: la Rivoluzione cubana di Fidel Castro?|1959|1954|1960|1964
-In quale anno accadde: il primo trapianto di cuore?|1967|1970|1962|1955
-In quale anno accadde: la nascita della pecora Dolly?|1996|1984|1999|2005`,
+In quale anno accadde: la scoperta dell'America?|1492|1500|1442|1514
+In quale anno accadde: lo sbarco sulla Luna?|1969|1981|1970|1973
+In quale anno accadde: la caduta del Muro di Berlino?|1989|1984|1985|1977
+In quale anno accadde: l'attacco alle Torri Gemelle?|2001|1989|2004|2010
+In quale anno accadde: la presa della Bastiglia?|1789|1819|1785|1767
+In quale anno accadde: la battaglia di Waterloo?|1815|1793|1811|1785
+In quale anno accadde: l'attacco a Pearl Harbor?|1941|1939|1937|1943
+In quale anno accadde: la battaglia di Hastings?|1066|1088|1052|1101
+In quale anno accadde: la battaglia di Austerlitz?|1805|1812|1790|1798
+In quale anno accadde: la battaglia di Poitiers contro gli Arabi?|732|697|767|682
+In quale anno accadde: la battaglia di Lepanto?|1571|1578|1549|1581
+In quale anno accadde: la dichiarazione d'indipendenza americana?|1776|1786|1783|1780
+In quale anno accadde: lo sbarco in Normandia?|1944|1946|1941|1956
+In quale anno accadde: lo sbarco in Sicilia degli Alleati?|1943|1955|1936|1952
+In quale anno accadde: la Rivoluzione d'ottobre in Russia?|1917|1921|1912|1914
+In quale anno accadde: l'attentato di Sarajevo?|1914|1915|1916|1911
+In quale anno accadde: la breccia di Porta Pia?|1870|1863|1840|1877
+In quale anno accadde: la marcia su Roma?|1922|1917|1924|1934
+In quale anno accadde: l'incoronazione di Napoleone a imperatore?|1804|1789|1774|1834
+In quale anno accadde: la morte di Napoleone?|1821|1831|1836|1811
+In quale anno accadde: la firma dei Patti Lateranensi?|1929|1922|1928|1925
+In quale anno accadde: il disastro del Vajont?|1963|1958|1956|1960
+In quale anno accadde: il terremoto dell'Irpinia?|1980|1968|1992|1987
+In quale anno accadde: il terremoto dell'Aquila?|2009|2002|2012|2008
+In quale anno accadde: il terremoto di Messina?|1908|1904|1906|1911
+In quale anno accadde: l'alluvione di Firenze?|1966|1965|1963|1964
+In quale anno accadde: il disastro nucleare di Chernobyl?|1986|1989|1982|1983
+In quale anno accadde: il primo uomo nello spazio?|1961|1964|1954|1968
+In quale anno accadde: la crisi dei missili di Cuba?|1962|1961|1967|1958
+In quale anno accadde: l'assassinio del presidente John Kennedy?|1963|1968|1954|1956
+In quale anno accadde: l'assassinio di Martin Luther King?|1968|1972|1977|1973
+In quale anno accadde: il rapimento di Aldo Moro?|1978|1976|1979|1983
+In quale anno accadde: le stragi di Capaci e via D'Amelio?|1992|1985|2001|2004
+In quale anno accadde: la liberazione di Nelson Mandela dal carcere?|1990|1978|1981|1989
+In quale anno accadde: lo scioglimento dell'Unione Sovietica?|1991|1992|1990|1996
+In quale anno accadde: la fondazione delle Nazioni Unite?|1945|1944|1948|1942
+In quale anno accadde: i Trattati di Roma?|1957|1966|1969|1961
+In quale anno accadde: l'elezione di papa Francesco?|2013|2020|2001|2010
+In quale anno accadde: l'elezione di papa Giovanni Paolo II?|1978|1974|1979|1975
+In quale anno accadde: l'elezione del primo presidente nero degli Stati Uniti?|2008|2010|2015|2007
+In quale anno accadde: il crollo di Wall Street?|1929|1920|1941|1933
+In quale anno accadde: l'inizio della Guerra civile spagnola?|1936|1939|1941|1927
+In quale anno accadde: l'inizio della Guerra civile americana?|1861|1851|1865|1891
+In quale anno accadde: l'abolizione della schiavitù negli Stati Uniti?|1865|1835|1855|1875
+In quale anno accadde: l'apertura del Canale di Suez?|1869|1847|1854|1879
+In quale anno accadde: l'apertura del Canale di Panama?|1914|1917|1913|1918
+In quale anno accadde: il sacco di Roma dei lanzichenecchi?|1527|1549|1497|1557
+In quale anno accadde: la battaglia di Azincourt?|1415|1380|1429|1365
+In quale anno accadde: la battaglia di Mohács?|1526|1556|1533|1516
+In quale anno accadde: la battaglia di Borodino?|1812|1834|1816|1822
+In quale anno accadde: l'assedio finale di Vienna da parte dei Turchi?|1683|1653|1690|1661
+In quale anno accadde: la battaglia del Little Bighorn?|1876|1880|1883|1854
+In quale anno accadde: la Pace di Vestfalia?|1648|1638|1652|1641
+In quale anno accadde: lo schiaffo di Anagni?|1303|1289|1353|1325
+In quale anno accadde: la congiura dei Pazzi?|1478|1470|1500|1443
+In quale anno accadde: il grande incendio di Londra?|1666|1688|1644|1651
+In quale anno accadde: il primo giubileo della Chiesa?|1300|1250|1350|1335
+In quale anno accadde: la discesa in Italia di Carlo VIII?|1494|1444|1486|1502
+In quale anno accadde: le Cinque giornate di Milano?|1848|1844|1838|1863
+In quale anno accadde: la battaglia di Solferino?|1859|1863|1874|1837
+In quale anno accadde: l'indipendenza dell'India?|1947|1952|1938|1935
+In quale anno accadde: la Rivoluzione cubana di Fidel Castro?|1959|1958|1962|1968
+In quale anno accadde: il primo trapianto di cuore?|1967|1965|1970|1968
+In quale anno accadde: la nascita della pecora Dolly?|1996|1998|1991|1989`,
 "Chi era costui?":`
-Chi era Napoleone Bonaparte?|Un generale e imperatore francese|Il capo di una rivolta a Napoli|L'ultimo zar di Russia|Un frate predicatore a Firenze
-Chi era Cristoforo Colombo?|Un navigatore genovese|Un generale e imperatore francese|Un re di Sparta|Un rivoluzionario argentino
-Chi era Cleopatra?|Una regina d'Egitto|Un ammiraglio inglese|Il primo ministro britannico nella Seconda guerra mondiale|Un riformatore religioso del XII secolo
-Chi era Gandhi?|La guida dell'indipendenza indiana|Una regina d'Egitto|Il cancelliere che unificò la Germania|Un imperatore romano tornato al paganesimo
-Chi era Garibaldi?|Il condottiero dei Mille|Il condottiero ucciso a Gavinana|Un imperatore azteco|Un sovrano inca
-Chi era Horatio Nelson?|Un ammiraglio inglese|Il capo di una rivolta a Napoli|Il cancelliere che unificò la Germania|Una matematica di Alessandria
-Chi era Attila?|Il re degli Unni|Una matematica di Alessandria|L'imperatrice moglie di Giustiniano|Il capo di una rivolta a Napoli
-Chi era Gengis Khan?|Il fondatore dell'Impero mongolo|Il gladiatore che guidò la rivolta degli schiavi|Una matematica di Alessandria|Una regina di Francia nata a Firenze
-Chi era Otto von Bismarck?|Il cancelliere che unificò la Germania|Il sultano che riconquistò Gerusalemme|Il gladiatore che guidò la rivolta degli schiavi|Un re di Sparta
-Chi era Winston Churchill?|Il primo ministro britannico nella Seconda guerra mondiale|Una regina di Francia nata a Firenze|Uno statista di Atene|Un rivoluzionario argentino
-Chi era Nicola II?|L'ultimo zar di Russia|La ragazza ebrea autrice di un celebre diario|Il condottiero dei Mille|Uno statista di Atene
-Chi era Robespierre?|Un protagonista del Terrore in Francia|Una protagonista della Repubblica napoletana|L'ultimo zar di Russia|Un imperatore romano tornato al paganesimo
-Chi era Maria Antonietta?|Una regina di Francia ghigliottinata|Una matematica di Alessandria|Un eroe delle Dieci giornate di Brescia|Un rivoluzionario argentino
-Chi era Elisabetta I?|La regina inglese che sconfisse l'Invincibile Armata|Un generale e imperatore francese|Il condottiero dei Mille|Un re dell'Epiro
-Chi era Enrico VIII?|Il re inglese dalle sei mogli|Una regina di Francia ghigliottinata|Una regina d'Egitto|Il sultano che riconquistò Gerusalemme
-Chi era Luigi XIV?|Il Re Sole|Un sovrano inca|Un frate predicatore a Firenze|Un imperatore azteco
-Chi era Spartaco?|Il gladiatore che guidò la rivolta degli schiavi|Un capo sioux|Il re degli Unni|La regina inglese che sconfisse l'Invincibile Armata
-Chi era Pericle?|Uno statista di Atene|Un re di Sparta|Il condottiero dei Mille|La ragazza ebrea autrice di un celebre diario
-Chi era Leonida?|Un re di Sparta|L'imperatrice moglie di Giustiniano|Un conquistatore dell'Asia centrale|Una regina d'Egitto
-Chi era Pirro?|Un re dell'Epiro|Un frate predicatore a Firenze|La regina inglese che sconfisse l'Invincibile Armata|Il cancelliere che unificò la Germania
-Chi era Ernesto Che Guevara?|Un rivoluzionario argentino|Uno statista di Atene|Il gladiatore che guidò la rivolta degli schiavi|Un re dell'Epiro
-Chi era Lawrence d'Arabia?|Un ufficiale britannico tra gli Arabi|Un rivoluzionario argentino|Un conquistatore dell'Asia centrale|Il condottiero ucciso a Gavinana
-Chi era Rosa Parks?|L'attivista che rifiutò di cedere il posto sull'autobus|Il condottiero dei Mille|Una regina d'Egitto|Il re degli Unni
-Chi era Anna Frank?|La ragazza ebrea autrice di un celebre diario|Il soldato eroe dell'assedio di Torino|Un conquistatore dell'Asia centrale|Un rivoluzionario argentino
-Chi era Montezuma?|Un imperatore azteco|Una regina di Francia nata a Firenze|Un protagonista del Terrore in Francia|Un imperatore romano tornato al paganesimo
-Chi era Atahualpa?|Un sovrano inca|L'ultimo zar di Russia|Il gladiatore che guidò la rivolta degli schiavi|Una regina di Francia nata a Firenze
-Chi era Toro Seduto?|Un capo sioux|Un imperatore romano tornato al paganesimo|Un imperatore azteco|L'attivista che rifiutò di cedere il posto sull'autobus
-Chi era Ipazia?|Una matematica di Alessandria|Il Re Sole|L'imperatrice moglie di Giustiniano|Il condottiero ucciso a Gavinana
-Chi era Giuliano l'Apostata?|Un imperatore romano tornato al paganesimo|Una matematica di Alessandria|Una protagonista della Repubblica napoletana|Il soldato eroe dell'assedio di Torino
-Chi era Teodora?|L'imperatrice moglie di Giustiniano|Un imperatore romano tornato al paganesimo|Un ufficiale britannico tra gli Arabi|Una regina d'Egitto
-Chi era Saladino?|Il sultano che riconquistò Gerusalemme|Un conquistatore dell'Asia centrale|La guida dell'indipendenza indiana|Il gladiatore che guidò la rivolta degli schiavi
-Chi era Tamerlano?|Un conquistatore dell'Asia centrale|Un imperatore azteco|Un riformatore religioso del XII secolo|Uno statista di Atene
-Chi era Caterina de' Medici?|Una regina di Francia nata a Firenze|Un imperatore azteco|Una regina d'Egitto|Un ammiraglio inglese
-Chi era Cola di Rienzo?|Un tribuno romano del Trecento|Il Re Sole|Il capo di una rivolta a Napoli|Un capo sioux
-Chi era Girolamo Savonarola?|Un frate predicatore a Firenze|Un sovrano inca|Il soldato eroe dell'assedio di Torino|Il fondatore dell'Impero mongolo
-Chi era Masaniello?|Il capo di una rivolta a Napoli|Una regina di Francia ghigliottinata|Il re degli Unni|Il sultano che riconquistò Gerusalemme
-Chi era Eleonora Pimentel Fonseca?|Una protagonista della Repubblica napoletana|Uno statista di Atene|Il condottiero ucciso a Gavinana|Un ufficiale britannico tra gli Arabi
-Chi era Pietro Micca?|Il soldato eroe dell'assedio di Torino|Il condottiero dei Mille|Una protagonista della Repubblica napoletana|Un re di Sparta
-Chi era Tito Speri?|Un eroe delle Dieci giornate di Brescia|La guida dell'indipendenza indiana|Il sultano che riconquistò Gerusalemme|Un ufficiale britannico tra gli Arabi
-Chi era Arnaldo da Brescia?|Un riformatore religioso del XII secolo|La guida dell'indipendenza indiana|Il condottiero ucciso a Gavinana|La regina inglese che sconfisse l'Invincibile Armata
-Chi era Francesco Ferrucci?|Il condottiero ucciso a Gavinana|Un frate predicatore a Firenze|Il condottiero dei Mille|Il Re Sole`,
+Chi era Napoleone Bonaparte?|Un generale e imperatore francese|Un navigatore genovese|Un ufficiale britannico tra gli Arabi|Il cancelliere che unificò la Germania
+Chi era Cristoforo Colombo?|Un navigatore genovese|Il primo ministro britannico nella Seconda guerra mondiale|Un riformatore religioso del XII secolo|Un imperatore azteco
+Chi era Cleopatra?|Una regina d'Egitto|Il gladiatore che guidò la rivolta degli schiavi|Un rivoluzionario argentino|L'ultimo zar di Russia
+Chi era Gandhi?|La guida dell'indipendenza indiana|Una regina di Francia nata a Firenze|Un eroe delle Dieci giornate di Brescia|Il fondatore dell'Impero mongolo
+Chi era Garibaldi?|Il condottiero dei Mille|Un protagonista del Terrore in Francia|L'attivista che rifiutò di cedere il posto sull'autobus|Un riformatore religioso del XII secolo
+Chi era Horatio Nelson?|Un ammiraglio inglese|Una regina d'Egitto|Il condottiero dei Mille|Il gladiatore che guidò la rivolta degli schiavi
+Chi era Attila?|Il re degli Unni|Un capo sioux|Un protagonista del Terrore in Francia|Un frate predicatore a Firenze
+Chi era Gengis Khan?|Il fondatore dell'Impero mongolo|Il sultano che riconquistò Gerusalemme|L'ultimo zar di Russia|Un sovrano inca
+Chi era Otto von Bismarck?|Il cancelliere che unificò la Germania|Un re dell'Epiro|Il capo di una rivolta a Napoli|Una regina d'Egitto
+Chi era Winston Churchill?|Il primo ministro britannico nella Seconda guerra mondiale|Una regina di Francia ghigliottinata|Un riformatore religioso del XII secolo|Il fondatore dell'Impero mongolo
+Chi era Nicola II?|L'ultimo zar di Russia|Un navigatore genovese|Il soldato eroe dell'assedio di Torino|Una regina d'Egitto
+Chi era Robespierre?|Un protagonista del Terrore in Francia|Un riformatore religioso del XII secolo|Una regina d'Egitto|Un rivoluzionario argentino
+Chi era Maria Antonietta?|Una regina di Francia ghigliottinata|Uno statista di Atene|Il condottiero ucciso a Gavinana|L'imperatrice moglie di Giustiniano
+Chi era Elisabetta I?|La regina inglese che sconfisse l'Invincibile Armata|Una regina di Francia nata a Firenze|Il Re Sole|Il fondatore dell'Impero mongolo
+Chi era Enrico VIII?|Il re inglese dalle sei mogli|Un capo sioux|Un conquistatore dell'Asia centrale|Il sultano che riconquistò Gerusalemme
+Chi era Luigi XIV?|Il Re Sole|Un imperatore romano tornato al paganesimo|Il capo di una rivolta a Napoli|Un rivoluzionario argentino
+Chi era Spartaco?|Il gladiatore che guidò la rivolta degli schiavi|Un riformatore religioso del XII secolo|Il re degli Unni|Il cancelliere che unificò la Germania
+Chi era Pericle?|Uno statista di Atene|Una protagonista della Repubblica napoletana|Una matematica di Alessandria|Un ammiraglio inglese
+Chi era Leonida?|Un re di Sparta|Il primo ministro britannico nella Seconda guerra mondiale|Il sultano che riconquistò Gerusalemme|Il condottiero dei Mille
+Chi era Pirro?|Un re dell'Epiro|Una regina di Francia ghigliottinata|Un sovrano inca|Il soldato eroe dell'assedio di Torino
+Chi era Ernesto Che Guevara?|Un rivoluzionario argentino|Il primo ministro britannico nella Seconda guerra mondiale|L'ultimo zar di Russia|Un re di Sparta
+Chi era Lawrence d'Arabia?|Un ufficiale britannico tra gli Arabi|Un protagonista del Terrore in Francia|Un rivoluzionario argentino|Un conquistatore dell'Asia centrale
+Chi era Rosa Parks?|L'attivista che rifiutò di cedere il posto sull'autobus|Un generale e imperatore francese|La guida dell'indipendenza indiana|Una matematica di Alessandria
+Chi era Anna Frank?|La ragazza ebrea autrice di un celebre diario|Un frate predicatore a Firenze|Un imperatore azteco|Una protagonista della Repubblica napoletana
+Chi era Montezuma?|Un imperatore azteco|Un tribuno romano del Trecento|Il condottiero ucciso a Gavinana|Un ufficiale britannico tra gli Arabi
+Chi era Atahualpa?|Un sovrano inca|Un re dell'Epiro|Il fondatore dell'Impero mongolo|Un ammiraglio inglese
+Chi era Toro Seduto?|Un capo sioux|Il Re Sole|Il soldato eroe dell'assedio di Torino|Un ammiraglio inglese
+Chi era Ipazia?|Una matematica di Alessandria|Il condottiero dei Mille|Un ammiraglio inglese|Una regina di Francia ghigliottinata
+Chi era Giuliano l'Apostata?|Un imperatore romano tornato al paganesimo|Un imperatore azteco|Un ufficiale britannico tra gli Arabi|Uno statista di Atene
+Chi era Teodora?|L'imperatrice moglie di Giustiniano|La guida dell'indipendenza indiana|Un eroe delle Dieci giornate di Brescia|Un frate predicatore a Firenze
+Chi era Saladino?|Il sultano che riconquistò Gerusalemme|Il condottiero ucciso a Gavinana|Un re di Sparta|Un frate predicatore a Firenze
+Chi era Tamerlano?|Un conquistatore dell'Asia centrale|Un imperatore romano tornato al paganesimo|Un navigatore genovese|Un capo sioux
+Chi era Caterina de' Medici?|Una regina di Francia nata a Firenze|Il Re Sole|Il sultano che riconquistò Gerusalemme|Il primo ministro britannico nella Seconda guerra mondiale
+Chi era Cola di Rienzo?|Un tribuno romano del Trecento|Il condottiero dei Mille|Un sovrano inca|Il condottiero ucciso a Gavinana
+Chi era Girolamo Savonarola?|Un frate predicatore a Firenze|Il capo di una rivolta a Napoli|Un re dell'Epiro|Il fondatore dell'Impero mongolo
+Chi era Masaniello?|Il capo di una rivolta a Napoli|Un sovrano inca|Il re degli Unni|Un protagonista del Terrore in Francia
+Chi era Eleonora Pimentel Fonseca?|Una protagonista della Repubblica napoletana|Un sovrano inca|L'attivista che rifiutò di cedere il posto sull'autobus|Un ufficiale britannico tra gli Arabi
+Chi era Pietro Micca?|Il soldato eroe dell'assedio di Torino|Una matematica di Alessandria|Una regina di Francia nata a Firenze|Il gladiatore che guidò la rivolta degli schiavi
+Chi era Tito Speri?|Un eroe delle Dieci giornate di Brescia|Il capo di una rivolta a Napoli|Un navigatore genovese|Una matematica di Alessandria
+Chi era Arnaldo da Brescia?|Un riformatore religioso del XII secolo|L'attivista che rifiutò di cedere il posto sull'autobus|Un re dell'Epiro|Il sultano che riconquistò Gerusalemme
+Chi era Francesco Ferrucci?|Il condottiero ucciso a Gavinana|Un re dell'Epiro|Il fondatore dell'Impero mongolo|Un ufficiale britannico tra gli Arabi`,
 "Inventori e invenzioni":`
-Chi è legato a questa invenzione o impresa: la lampadina a incandescenza commerciale?|Thomas Edison|Antonio Meucci|I fratelli Wright|László Bíró
-Chi è legato a questa invenzione o impresa: la stampa a caratteri mobili in Europa?|Johannes Gutenberg|Benjamin Franklin|Alfred Nobel|Giovanni Caselli
-Chi è legato a questa invenzione o impresa: il cinematografo?|I fratelli Lumière|Rudolf Diesel|Alfred Nobel|Alessandro Volta
-Chi è legato a questa invenzione o impresa: la mongolfiera?|I fratelli Montgolfier|Guglielmo Marconi|I fratelli Lumière|Karl Benz
-Chi è legato a questa invenzione o impresa: il primo aereo a motore?|I fratelli Wright|James Watt|Adolphe Sax|George de Mestral
-Chi è legato a questa invenzione o impresa: il parafulmine?|Benjamin Franklin|Henry Ford|Johannes Gutenberg|Adolphe Sax
-Chi è legato a questa invenzione o impresa: il telegrafo con il codice a punti e linee?|Samuel Morse|Henry Ford|James Watt|Samuel Colt
-Chi è legato a questa invenzione o impresa: l'alfabeto in rilievo per ciechi?|Louis Braille|Tim Berners-Lee|Alessandro Volta|James Watt
-Chi è legato a questa invenzione o impresa: il telettrofono?|Antonio Meucci|Rudolf Diesel|Thomas Edison|I fratelli Wright
-Chi è legato a questa invenzione o impresa: la radio?|Guglielmo Marconi|László Bíró|Karl Benz|Alfonso Bialetti
-Chi è legato a questa invenzione o impresa: la dinamite e i premi che portano il suo nome?|Alfred Nobel|Samuel Colt|James Watt|Giovanni Caselli
-Chi è legato a questa invenzione o impresa: il World Wide Web?|Tim Berners-Lee|Samuel Colt|Louis Braille|Samuel Morse
-Chi è legato a questa invenzione o impresa: la macchina a vapore perfezionata?|James Watt|I fratelli Montgolfier|Samuel Colt|Alfonso Bialetti
-Chi è legato a questa invenzione o impresa: la moka per il caffè?|Alfonso Bialetti|Tim Berners-Lee|I fratelli Wright|Rudolf Diesel
-Chi è legato a questa invenzione o impresa: il sassofono?|Adolphe Sax|Karl Benz|Guglielmo Marconi|Louis Braille
-Chi è legato a questa invenzione o impresa: la penna a sfera?|László Bíró|George de Mestral|Samuel Morse|Henry Ford
-Chi è legato a questa invenzione o impresa: il velcro?|George de Mestral|Rudolf Diesel|Guglielmo Marconi|Alfonso Bialetti
-Chi è legato a questa invenzione o impresa: l'elicottero moderno a rotore singolo?|Igor Sikorskij|László Bíró|George de Mestral|Adolphe Sax
-Chi è legato a questa invenzione o impresa: il motore diesel?|Rudolf Diesel|Johannes Gutenberg|James Watt|Tim Berners-Lee
-Chi è legato a questa invenzione o impresa: la prima automobile a benzina brevettata?|Karl Benz|Igor Sikorskij|Tim Berners-Lee|Johannes Gutenberg
-Chi è legato a questa invenzione o impresa: la catena di montaggio per l'automobile?|Henry Ford|James Watt|Samuel Colt|Giovanni Caselli
-Chi è legato a questa invenzione o impresa: il revolver?|Samuel Colt|Rudolf Diesel|James Watt|Giovanni Caselli
-Chi è legato a questa invenzione o impresa: la pila a colonna?|Alessandro Volta|George de Mestral|Adolphe Sax|Antonio Meucci
-Chi è legato a questa invenzione o impresa: il pantelegrafo?|Giovanni Caselli|Adolphe Sax|James Watt|I fratelli Lumière`,
+Chi è legato a questa invenzione o impresa: la lampadina a incandescenza commerciale?|Thomas Edison|Giovanni Caselli|Karl Benz|Benjamin Franklin
+Chi è legato a questa invenzione o impresa: la stampa a caratteri mobili in Europa?|Johannes Gutenberg|I fratelli Montgolfier|Alfonso Bialetti|Adolphe Sax
+Chi è legato a questa invenzione o impresa: il cinematografo?|I fratelli Lumière|Johannes Gutenberg|Louis Braille|Henry Ford
+Chi è legato a questa invenzione o impresa: la mongolfiera?|I fratelli Montgolfier|Alessandro Volta|Karl Benz|Samuel Morse
+Chi è legato a questa invenzione o impresa: il primo aereo a motore?|I fratelli Wright|James Watt|I fratelli Montgolfier|I fratelli Lumière
+Chi è legato a questa invenzione o impresa: il parafulmine?|Benjamin Franklin|Giovanni Caselli|Alessandro Volta|Rudolf Diesel
+Chi è legato a questa invenzione o impresa: il telegrafo con il codice a punti e linee?|Samuel Morse|Antonio Meucci|László Bíró|Alessandro Volta
+Chi è legato a questa invenzione o impresa: l'alfabeto in rilievo per ciechi?|Louis Braille|I fratelli Lumière|Benjamin Franklin|George de Mestral
+Chi è legato a questa invenzione o impresa: il telettrofono?|Antonio Meucci|George de Mestral|Alfonso Bialetti|I fratelli Wright
+Chi è legato a questa invenzione o impresa: la radio?|Guglielmo Marconi|Benjamin Franklin|Antonio Meucci|Alfonso Bialetti
+Chi è legato a questa invenzione o impresa: la dinamite e i premi che portano il suo nome?|Alfred Nobel|Henry Ford|Adolphe Sax|Louis Braille
+Chi è legato a questa invenzione o impresa: il World Wide Web?|Tim Berners-Lee|Guglielmo Marconi|I fratelli Montgolfier|I fratelli Lumière
+Chi è legato a questa invenzione o impresa: la macchina a vapore perfezionata?|James Watt|Samuel Morse|Alfred Nobel|Adolphe Sax
+Chi è legato a questa invenzione o impresa: la moka per il caffè?|Alfonso Bialetti|Rudolf Diesel|I fratelli Montgolfier|I fratelli Wright
+Chi è legato a questa invenzione o impresa: il sassofono?|Adolphe Sax|Guglielmo Marconi|Tim Berners-Lee|László Bíró
+Chi è legato a questa invenzione o impresa: la penna a sfera?|László Bíró|Benjamin Franklin|I fratelli Lumière|Louis Braille
+Chi è legato a questa invenzione o impresa: il velcro?|George de Mestral|Samuel Colt|Samuel Morse|Giovanni Caselli
+Chi è legato a questa invenzione o impresa: l'elicottero moderno a rotore singolo?|Igor Sikorskij|Alfred Nobel|Rudolf Diesel|László Bíró
+Chi è legato a questa invenzione o impresa: il motore diesel?|Rudolf Diesel|Guglielmo Marconi|Antonio Meucci|Samuel Morse
+Chi è legato a questa invenzione o impresa: la prima automobile a benzina brevettata?|Karl Benz|I fratelli Montgolfier|Alessandro Volta|I fratelli Lumière
+Chi è legato a questa invenzione o impresa: la catena di montaggio per l'automobile?|Henry Ford|Thomas Edison|Guglielmo Marconi|Samuel Colt
+Chi è legato a questa invenzione o impresa: il revolver?|Samuel Colt|Benjamin Franklin|Alfred Nobel|Alessandro Volta
+Chi è legato a questa invenzione o impresa: la pila a colonna?|Alessandro Volta|I fratelli Montgolfier|László Bíró|Thomas Edison
+Chi è legato a questa invenzione o impresa: il pantelegrafo?|Giovanni Caselli|Benjamin Franklin|Samuel Colt|Igor Sikorskij`,
 "Date e secoli":`
-In quale secolo visse Dante Alighieri, morto nel 1321?|Tra XIII e XIV secolo|Tra XV e XVI secolo|VI secolo|IV secolo a.C.
-In quale secolo visse Leonardo da Vinci?|Tra XV e XVI secolo|V secolo a.C.|Tra VIII e IX secolo|Tra XVI e XVII secolo
-In quale secolo visse Napoleone?|Tra XVIII e XIX secolo|IV secolo a.C.|Tra XIII e XIV secolo|VI secolo
-In quale secolo visse Giulio Cesare?|I secolo a.C.|XVIII secolo|XIX secolo|IV secolo a.C.
-In quale secolo visse Carlo Magno?|Tra VIII e IX secolo|XVIII secolo|Tra XIII e XIV secolo|IV secolo a.C.
-In quale secolo visse Galileo Galilei?|Tra XVI e XVII secolo|VI secolo|Tra XVIII e XIX secolo|Tra VIII e IX secolo
-In quale secolo visse Alessandro Magno?|IV secolo a.C.|Tra XV e XVI secolo|Tra XVIII e XIX secolo|Tra XII e XIII secolo
-In quale secolo visse Giuseppe Verdi?|XIX secolo|IV secolo a.C.|Tra XV e XVI secolo|XVIII secolo
-In quale secolo visse Marco Polo, nato nel 1254?|Tra XIII e XIV secolo|Tra XVIII e XIX secolo|Tra VIII e IX secolo|Tra XVI e XVII secolo
-In quale secolo visse Federico II di Svevia, nato nel 1194?|Tra XII e XIII secolo|Tra XV e XVI secolo|I secolo a.C.|VI secolo
-In quale secolo visse Socrate?|V secolo a.C.|I secolo a.C.|Tra XIII e XIV secolo|Tra XVIII e XIX secolo
-In quale secolo visse Mozart?|XVIII secolo|Tra XVI e XVII secolo|Tra XII e XIII secolo|XIX secolo
-In quale secolo visse Giustiniano?|VI secolo|Tra XVIII e XIX secolo|Tra XVI e XVII secolo|I secolo a.C.
-In quale secolo visse Caravaggio?|Tra XVI e XVII secolo|Tra XIII e XIV secolo|IV secolo a.C.|Tra XVIII e XIX secolo
-In quale secolo visse Giotto?|Tra XIII e XIV secolo|Tra XV e XVI secolo|Tra XVIII e XIX secolo|XVIII secolo`,
+In quale secolo visse Dante Alighieri, morto nel 1321?|Tra XIII e XIV secolo|V secolo a.C.|Tra XII e XIII secolo|IV secolo a.C.
+In quale secolo visse Leonardo da Vinci?|Tra XV e XVI secolo|Tra XVIII e XIX secolo|I secolo a.C.|V secolo a.C.
+In quale secolo visse Napoleone?|Tra XVIII e XIX secolo|Tra VIII e IX secolo|Tra XII e XIII secolo|XVIII secolo
+In quale secolo visse Giulio Cesare?|I secolo a.C.|XVIII secolo|Tra VIII e IX secolo|Tra XV e XVI secolo
+In quale secolo visse Carlo Magno?|Tra VIII e IX secolo|Tra XVI e XVII secolo|XVIII secolo|Tra XVIII e XIX secolo
+In quale secolo visse Galileo Galilei?|Tra XVI e XVII secolo|IV secolo a.C.|Tra VIII e IX secolo|Tra XIII e XIV secolo
+In quale secolo visse Alessandro Magno?|IV secolo a.C.|XVIII secolo|V secolo a.C.|I secolo a.C.
+In quale secolo visse Marco Polo, nato nel 1254?|Tra XIII e XIV secolo|Tra XII e XIII secolo|IV secolo a.C.|Tra XVI e XVII secolo
+In quale secolo visse Federico II di Svevia, nato nel 1194?|Tra XII e XIII secolo|Tra XVI e XVII secolo|Tra VIII e IX secolo|I secolo a.C.
+In quale secolo visse Socrate?|V secolo a.C.|Tra XV e XVI secolo|IV secolo a.C.|I secolo a.C.
+In quale secolo visse Mozart?|XVIII secolo|V secolo a.C.|Tra XV e XVI secolo|IV secolo a.C.
+In quale secolo visse Caravaggio?|Tra XVI e XVII secolo|Tra XVIII e XIX secolo|IV secolo a.C.|Tra XIII e XIV secolo
+In quale secolo visse Giotto?|Tra XIII e XIV secolo|XVIII secolo|V secolo a.C.|Tra VIII e IX secolo`,
 "Popoli e luoghi":`
-Quale popolo o civiltà è legato a: le piramidi di Giza?|Egizi|Persiani|Romani|Nabatei
-Quale popolo o civiltà è legato a: il Colosseo?|Romani|Babilonesi|Persiani|Minoici
-Quale popolo o civiltà è legato a: il Partenone?|Greci|Babilonesi|Persiani|Vichinghi
-Quale popolo o civiltà è legato a: Machu Picchu?|Inca|Micenei|Persiani|Aztechi
-Quale popolo o civiltà è legato a: Chichén Itzá?|Maya|Babilonesi|Vichinghi|Nabatei
-Quale popolo o civiltà è legato a: Tenochtitlán?|Aztechi|Nuragici|Vichinghi|Minoici
-Quale popolo o civiltà è legato a: la necropoli di Cerveteri?|Etruschi|Inca|Babilonesi|Persiani
-Quale popolo o civiltà è legato a: i nuraghi?|Nuragici|Aztechi|Inca|Babilonesi
-Quale popolo o civiltà è legato a: le navi con la testa di drago?|Vichinghi|Babilonesi|Maya|Micenei
-Quale popolo o civiltà è legato a: la scrittura cuneiforme?|Sumeri|Persiani|Minoici|Fenici
-Quale popolo o civiltà è legato a: l'alfabeto di 22 consonanti nato sul mare?|Fenici|Persiani|Nabatei|Popoli andini preincaici
-Quale popolo o civiltà è legato a: il palazzo di Cnosso?|Minoici|Inca|Maya|Fenici
-Quale popolo o civiltà è legato a: le incisioni della Val Camonica?|Camuni|Fenici|Sumeri|Maya
-Quale popolo o civiltà è legato a: la Porta dei Leoni?|Micenei|Fenici|Babilonesi|Vichinghi
-Quale popolo o civiltà è legato a: i giardini pensili della leggenda?|Babilonesi|Inca|Sumeri|Nuragici
-Quale popolo o civiltà è legato a: Persepoli?|Persiani|Nabatei|Camuni|Popoli andini preincaici
-Quale popolo o civiltà è legato a: Petra?|Nabatei|Egizi|Aztechi|Sumeri
-Quale popolo o civiltà è legato a: Tiwanaku?|Popoli andini preincaici|Fenici|Sumeri|Micenei`,
+Quale popolo o civiltà è legato a: le piramidi di Giza?|Egizi|Fenici|Maya|Minoici
+Quale popolo o civiltà è legato a: il Colosseo?|Romani|Nabatei|Aztechi|Egizi
+Quale popolo o civiltà è legato a: il Partenone?|Greci|Nabatei|Maya|Romani
+Quale popolo o civiltà è legato a: Machu Picchu?|Inca|Egizi|Minoici|Romani
+Quale popolo o civiltà è legato a: Chichén Itzá?|Maya|Camuni|Babilonesi|Nuragici
+Quale popolo o civiltà è legato a: Tenochtitlán?|Aztechi|Micenei|Minoici|Fenici
+Quale popolo o civiltà è legato a: la necropoli di Cerveteri?|Etruschi|Nuragici|Popoli andini preincaici|Camuni
+Quale popolo o civiltà è legato a: i nuraghi?|Nuragici|Maya|Babilonesi|Minoici
+Quale popolo o civiltà è legato a: le navi con la testa di drago?|Vichinghi|Maya|Camuni|Babilonesi
+Quale popolo o civiltà è legato a: l'alfabeto di 22 consonanti nato sul mare?|Fenici|Persiani|Popoli andini preincaici|Greci
+Quale popolo o civiltà è legato a: il palazzo di Cnosso?|Minoici|Etruschi|Persiani|Fenici
+Quale popolo o civiltà è legato a: le incisioni della Val Camonica?|Camuni|Etruschi|Popoli andini preincaici|Nuragici
+Quale popolo o civiltà è legato a: la Porta dei Leoni?|Micenei|Egizi|Romani|Vichinghi
+Quale popolo o civiltà è legato a: i giardini pensili della leggenda?|Babilonesi|Vichinghi|Egizi|Greci
+Quale popolo o civiltà è legato a: Persepoli?|Persiani|Aztechi|Egizi|Etruschi
+Quale popolo o civiltà è legato a: Petra?|Nabatei|Vichinghi|Etruschi|Aztechi
+Quale popolo o civiltà è legato a: Tiwanaku?|Popoli andini preincaici|Minoici|Babilonesi|Aztechi`,
 "Monumenti e chi li volle":`
 Sotto quali imperatori fu costruito il Colosseo?|I Flavi|I Severi|I Giulio-Claudi|Gli Antonini
 A quale popolo si devono le piramidi di Giza?|Egizi|Maya|Fenici|Babilonesi
@@ -1942,7 +1946,7 @@ Quale imperatore fece erigere il vallo in Britannia?|Adriano|Nerone|Augusto|Dioc
 A quale imperatore è dedicata la colonna con le guerre in Dacia?|Traiano|Tito|Claudio|Caracalla
 Chi progettò il colonnato di piazza San Pietro?|Bernini|Borromini|Michelangelo|Raffaello
 Per volere di quale zar nacque San Pietroburgo?|Pietro il Grande|Ivan il Terribile|Nicola II|Alessandro I
-Quale imperatore fece costruire la basilica di Santa Sofia a Costantinopoli?|Giustiniano|Costantino|Teodosio|Eraclio
+Quale imperatore fece costruire l'attuale Santa Sofia a Costantinopoli, nel VI secolo?|Giustiniano|Costantino|Teodosio|Eraclio
 In quale città si trovava il faro, meraviglia del mondo antico?|Alessandria d'Egitto|Atene|Cartagine|Rodi
 Quale meraviglia antica si trovava a Rodi?|Il Colosso|Il Mausoleo|Il Tempio di Artemide|La statua di Zeus
 Quale imperatore si ritirò nel palazzo di Spalato?|Diocleziano|Galerio|Aureliano|Massenzio
@@ -1950,21 +1954,21 @@ Chi fece costruire il Vittoriale degli Italiani?|Gabriele D'Annunzio|Benito Muss
 Quale regina dei Longobardi ha il suo tesoro a Monza?|Teodolinda|Amalasunta|Ermengarda|Rosmunda
 A quale re di Caria era dedicato il Mausoleo?|Mausolo|Creso|Mitridate|Attalo`,
 "Guerre e battaglie":`
-In quale guerra o periodo si colloca lo sbarco in Normandia?|Seconda guerra mondiale|Guerre napoleoniche|Prima guerra mondiale|Guerra del Peloponneso
-In quale guerra o periodo si colloca la disfatta di Caporetto?|Prima guerra mondiale|Rivoluzione francese|Guerra dei cent'anni|Guerre napoleoniche
-In quale guerra o periodo si colloca Annibale che valica le Alpi con gli elefanti?|Guerre puniche|Guerra dei cent'anni|Guerre napoleoniche|Guerre persiane
-In quale guerra o periodo si colloca il cavallo di legno?|Guerra di Troia|Guerre napoleoniche|Guerra di Crimea|Guerra fredda
-In quale guerra o periodo si colloca la presa della Bastiglia?|Rivoluzione francese|Guerra del Peloponneso|Guerra di Troia|Guerre napoleoniche
-In quale guerra o periodo si colloca la battaglia di Waterloo?|Guerre napoleoniche|Guerre puniche|Guerra dei cent'anni|Guerra di Troia
-In quale guerra o periodo si colloca Giovanna d'Arco?|Guerra dei cent'anni|Guerra dei trent'anni|Guerra del Peloponneso|Seconda guerra mondiale
-In quale guerra o periodo si colloca la battaglia di Gettysburg?|Guerra civile americana|Guerre napoleoniche|Guerra del Peloponneso|Rivoluzione francese
-In quale guerra o periodo si colloca la battaglia di Stalingrado?|Seconda guerra mondiale|Guerra del Peloponneso|Guerra dei cent'anni|Guerra di Crimea
-In quale guerra o periodo si colloca la battaglia delle Termopili?|Guerre persiane|Guerra di Crimea|Guerra fredda|Guerre puniche
-In quale guerra o periodo si colloca la crisi dei missili di Cuba?|Guerra fredda|Guerre napoleoniche|Guerre puniche|Guerra di Crimea
-In quale guerra o periodo si colloca la battaglia del Piave?|Prima guerra mondiale|Guerre persiane|Rivoluzione francese|Guerre puniche
-In quale guerra o periodo si colloca la battaglia di Balaklava?|Guerra di Crimea|Prima guerra mondiale|Guerre persiane|Guerra dei trent'anni
-In quale guerra o periodo si colloca la defenestrazione di Praga?|Guerra dei trent'anni|Guerre puniche|Guerra di Troia|Guerra di Crimea
-In quale guerra o periodo si colloca la battaglia di Egospotami?|Guerra del Peloponneso|Seconda guerra mondiale|Guerra di Troia|Guerra dei trent'anni`}},
+In quale guerra o periodo si colloca lo sbarco in Normandia?|Seconda guerra mondiale|Guerra di Crimea|Guerra dei trent'anni|Guerre napoleoniche
+In quale guerra o periodo si colloca la disfatta di Caporetto?|Prima guerra mondiale|Guerre napoleoniche|Guerra di Troia|Seconda guerra mondiale
+In quale guerra o periodo si colloca Annibale che valica le Alpi con gli elefanti?|Guerre puniche|Prima guerra mondiale|Guerre persiane|Rivoluzione francese
+In quale guerra o periodo si colloca il cavallo di legno?|Guerra di Troia|Rivoluzione francese|Guerra dei cent'anni|Guerre puniche
+In quale guerra o periodo si colloca la presa della Bastiglia?|Rivoluzione francese|Guerra dei cent'anni|Guerra di Crimea|Seconda guerra mondiale
+In quale guerra o periodo si colloca la battaglia di Waterloo?|Guerre napoleoniche|Guerra di Crimea|Guerre puniche|Prima guerra mondiale
+In quale guerra o periodo si colloca Giovanna d'Arco?|Guerra dei cent'anni|Rivoluzione francese|Guerre puniche|Guerra civile americana
+In quale guerra o periodo si colloca la battaglia di Gettysburg?|Guerra civile americana|Rivoluzione francese|Guerra di Crimea|Guerra dei trent'anni
+In quale guerra o periodo si colloca la battaglia di Stalingrado?|Seconda guerra mondiale|Guerra dei cent'anni|Guerre persiane|Rivoluzione francese
+In quale guerra o periodo si colloca la battaglia delle Termopili?|Guerre persiane|Guerra dei cent'anni|Guerra civile americana|Guerra fredda
+In quale guerra o periodo si colloca la crisi dei missili di Cuba?|Guerra fredda|Guerre persiane|Guerre napoleoniche|Guerra dei cent'anni
+In quale guerra o periodo si colloca la battaglia del Piave?|Prima guerra mondiale|Guerra di Crimea|Guerra dei trent'anni|Guerre napoleoniche
+In quale guerra o periodo si colloca la battaglia di Balaklava?|Guerra di Crimea|Guerra dei cent'anni|Rivoluzione francese|Guerra civile americana
+In quale guerra o periodo si colloca la defenestrazione di Praga?|Guerra dei trent'anni|Rivoluzione francese|Guerra di Troia|Guerra dei cent'anni
+In quale guerra o periodo si colloca la battaglia di Egospotami?|Guerra del Peloponneso|Guerra di Crimea|Guerre persiane|Guerra fredda`}},
 
 {cat:"Scienza e natura", ico:"🔬", temi:{
 "Animali":`
@@ -2058,7 +2062,7 @@ Qual è il punto più profondo degli oceani?|Fossa delle Marianne|Fossa di Porto
 "Cani, gatti e animali di casa":`
 Quante vite ha il gatto secondo il detto italiano?|Sette|Nove|Tre|Dodici
 Qual è la razza di cane simbolo dei salvataggi con la botticella?|San Bernardo|Terranova|Alano|Labrador
-Quale cane fu il primo essere vivente in orbita attorno alla Terra?|Laika|Belka|Lassie|Rex
+Quale cane fu il primo animale in orbita attorno alla Terra?|Laika|Belka|Lassie|Rex
 Di quale razza era Lassie?|Collie|Pastore tedesco|Setter|Beagle
 Di quale razza era il commissario Rex?|Pastore tedesco|Rottweiler|Dobermann|Husky
 Come si chiama la femmina del coniglio?|Coniglia|Lepre|Coniglina selvatica|Cavia
@@ -2089,202 +2093,202 @@ Quale vitamina è l'acido ascorbico?|C|A|D|B12
 Chi propose la tavola periodica nel 1869?|Dmitrij Mendeleev|Antoine Lavoisier|John Dalton|Amedeo Avogadro
 Quale scienziata italiana vinse il Nobel nel 1986?|Rita Levi-Montalcini|Margherita Hack|Fabiola Gianotti|Maria Montessori`,
 "Simboli chimici":`
-Qual è il simbolo chimico di questo elemento: idrogeno?|H|Mg|Cl|Ag
-Qual è il simbolo chimico di questo elemento: ossigeno?|O|Cr|U|Cu
-Qual è il simbolo chimico di questo elemento: carbonio?|C|Co|K|Br
-Qual è il simbolo chimico di questo elemento: azoto?|N|Ti|As|K
-Qual è il simbolo chimico di questo elemento: ferro?|Fe|Sb|I|S
-Qual è il simbolo chimico di questo elemento: rame?|Cu|P|Br|K
-Qual è il simbolo chimico di questo elemento: argento?|Ag|Br|Li|Cu
-Qual è il simbolo chimico di questo elemento: elio?|He|Sn|Na|As
-Qual è il simbolo chimico di questo elemento: litio?|Li|Ca|Cr|Pb
-Qual è il simbolo chimico di questo elemento: sodio?|Na|Pt|Cr|B
-Qual è il simbolo chimico di questo elemento: potassio?|K|Li|N|Zn
-Qual è il simbolo chimico di questo elemento: calcio?|Ca|Mn|Br|U
-Qual è il simbolo chimico di questo elemento: zolfo?|S|P|Cr|Cu
-Qual è il simbolo chimico di questo elemento: cloro?|Cl|Ra|I|Cu
-Qual è il simbolo chimico di questo elemento: piombo?|Pb|Sn|Li|Cr
-Qual è il simbolo chimico di questo elemento: stagno?|Sn|I|U|Ti
-Qual è il simbolo chimico di questo elemento: zinco?|Zn|Cu|Sb|Ti
-Qual è il simbolo chimico di questo elemento: alluminio?|Al|C|Li|Cr
-Qual è il simbolo chimico di questo elemento: silicio?|Si|F|Pb|Mg
-Qual è il simbolo chimico di questo elemento: fosforo?|P|Pt|C|Ba
-Qual è il simbolo chimico di questo elemento: magnesio?|Mg|As|F|P
-Qual è il simbolo chimico di questo elemento: mercurio?|Hg|Cr|N|Ti
-Qual è il simbolo chimico di questo elemento: platino?|Pt|H|Mn|Ar
-Qual è il simbolo chimico di questo elemento: uranio?|U|Li|Co|C
-Qual è il simbolo chimico di questo elemento: iodio?|I|Pb|Ne|Pt
-Qual è il simbolo chimico di questo elemento: nichel?|Ni|Pu|Pb|Ra
-Qual è il simbolo chimico di questo elemento: neon?|Ne|Ba|S|Co
-Qual è il simbolo chimico di questo elemento: antimonio?|Sb|Mg|Br|Ag
-Qual è il simbolo chimico di questo elemento: manganese?|Mn|Pu|Cu|Ti
-Qual è il simbolo chimico di questo elemento: cromo?|Cr|B|Si|Br
-Qual è il simbolo chimico di questo elemento: arsenico?|As|Hg|Mn|Al
-Qual è il simbolo chimico di questo elemento: bario?|Ba|Pt|Al|Ca
-Qual è il simbolo chimico di questo elemento: cobalto?|Co|U|Cu|Pb
-Qual è il simbolo chimico di questo elemento: titanio?|Ti|Cr|Cu|Ba
-Qual è il simbolo chimico di questo elemento: radio?|Ra|Zn|Cr|Hg
-Qual è il simbolo chimico di questo elemento: plutonio?|Pu|Ba|B|K
-Qual è il simbolo chimico di questo elemento: argon?|Ar|As|S|K
-Qual è il simbolo chimico di questo elemento: fluoro?|F|I|Cl|Co
-Qual è il simbolo chimico di questo elemento: boro?|B|Br|Cr|Ag
-Qual è il simbolo chimico di questo elemento: bromo?|Br|F|P|Cl`,
+Qual è il simbolo chimico di questo elemento: idrogeno?|H|Ni|Hg|Ba
+Qual è il simbolo chimico di questo elemento: ossigeno?|O|Cr|Ca|K
+Qual è il simbolo chimico di questo elemento: carbonio?|C|F|Zn|Li
+Qual è il simbolo chimico di questo elemento: azoto?|N|He|S|Ne
+Qual è il simbolo chimico di questo elemento: ferro?|Fe|Cr|Br|Ni
+Qual è il simbolo chimico di questo elemento: rame?|Cu|Co|Ne|K
+Qual è il simbolo chimico di questo elemento: argento?|Ag|K|As|Sb
+Qual è il simbolo chimico di questo elemento: elio?|He|B|Pb|Ra
+Qual è il simbolo chimico di questo elemento: litio?|Li|Zn|K|Si
+Qual è il simbolo chimico di questo elemento: sodio?|Na|B|Ba|Si
+Qual è il simbolo chimico di questo elemento: potassio?|K|Pu|Mn|Na
+Qual è il simbolo chimico di questo elemento: calcio?|Ca|F|Li|Cl
+Qual è il simbolo chimico di questo elemento: zolfo?|S|Li|As|N
+Qual è il simbolo chimico di questo elemento: cloro?|Cl|U|Ti|Sb
+Qual è il simbolo chimico di questo elemento: piombo?|Pb|Ne|He|Br
+Qual è il simbolo chimico di questo elemento: stagno?|Sn|Al|Cl|Li
+Qual è il simbolo chimico di questo elemento: zinco?|Zn|H|Hg|Si
+Qual è il simbolo chimico di questo elemento: alluminio?|Al|Pu|Ne|Zn
+Qual è il simbolo chimico di questo elemento: silicio?|Si|Pt|Ba|U
+Qual è il simbolo chimico di questo elemento: fosforo?|P|Ba|Li|Al
+Qual è il simbolo chimico di questo elemento: magnesio?|Mg|Hg|Ca|Na
+Qual è il simbolo chimico di questo elemento: mercurio?|Hg|B|Co|Mg
+Qual è il simbolo chimico di questo elemento: platino?|Pt|Cl|Mn|B
+Qual è il simbolo chimico di questo elemento: uranio?|U|Li|Ti|Fe
+Qual è il simbolo chimico di questo elemento: iodio?|I|N|U|Cr
+Qual è il simbolo chimico di questo elemento: nichel?|Ni|Fe|K|Cr
+Qual è il simbolo chimico di questo elemento: neon?|Ne|Pu|Zn|Sn
+Qual è il simbolo chimico di questo elemento: antimonio?|Sb|P|Pt|C
+Qual è il simbolo chimico di questo elemento: manganese?|Mn|Al|Mg|Sb
+Qual è il simbolo chimico di questo elemento: cromo?|Cr|Al|Ti|Ni
+Qual è il simbolo chimico di questo elemento: arsenico?|As|Ag|H|F
+Qual è il simbolo chimico di questo elemento: bario?|Ba|H|Ne|N
+Qual è il simbolo chimico di questo elemento: cobalto?|Co|N|Mg|Si
+Qual è il simbolo chimico di questo elemento: titanio?|Ti|Ra|Cr|K
+Qual è il simbolo chimico di questo elemento: radio?|Ra|Fe|As|Li
+Qual è il simbolo chimico di questo elemento: plutonio?|Pu|Hg|Ti|Mn
+Qual è il simbolo chimico di questo elemento: argon?|Ar|Si|Hg|Li
+Qual è il simbolo chimico di questo elemento: fluoro?|F|As|Si|Ra
+Qual è il simbolo chimico di questo elemento: boro?|B|Pu|Mg|S
+Qual è il simbolo chimico di questo elemento: bromo?|Br|Ne|Cu|Fe`,
 "Che elemento è?":`
-A quale elemento corrisponde il simbolo H?|Idrogeno|Alluminio|Antimonio|Elio
-A quale elemento corrisponde il simbolo O?|Ossigeno|Piombo|Fosforo|Arsenico
-A quale elemento corrisponde il simbolo C?|Carbonio|Elio|Sodio|Alluminio
-A quale elemento corrisponde il simbolo Fe?|Ferro|Elio|Calcio|Ossigeno
-A quale elemento corrisponde il simbolo Na?|Sodio|Radon|Cloro|Ferro
-A quale elemento corrisponde il simbolo K?|Potassio|Uranio|Bromo|Argento
-A quale elemento corrisponde il simbolo Ca?|Calcio|Cromo|Argento|Zinco
-A quale elemento corrisponde il simbolo Pb?|Piombo|Stagno|Rame|Magnesio
-A quale elemento corrisponde il simbolo Sn?|Stagno|Potassio|Antimonio|Radon
-A quale elemento corrisponde il simbolo Ag?|Argento|Calcio|Idrogeno|Neon
-A quale elemento corrisponde il simbolo Cu?|Rame|Idrogeno|Elio|Carbonio
-A quale elemento corrisponde il simbolo He?|Elio|Zinco|Radon|Stagno
-A quale elemento corrisponde il simbolo S?|Zolfo|Arsenico|Stagno|Bromo
-A quale elemento corrisponde il simbolo Cl?|Cloro|Ossigeno|Magnesio|Arsenico
-A quale elemento corrisponde il simbolo Al?|Alluminio|Radon|Litio|Antimonio
-A quale elemento corrisponde il simbolo P?|Fosforo|Rame|Stagno|Alluminio
-A quale elemento corrisponde il simbolo N?|Azoto|Fosforo|Piombo|Silicio
-A quale elemento corrisponde il simbolo Mg?|Magnesio|Carbonio|Cobalto|Neon
-A quale elemento corrisponde il simbolo Hg?|Mercurio|Carbonio|Rame|Calcio
-A quale elemento corrisponde il simbolo Zn?|Zinco|Silicio|Radon|Tungsteno
-A quale elemento corrisponde il simbolo Ni?|Nichel|Platino|Cloro|Antimonio
-A quale elemento corrisponde il simbolo U?|Uranio|Neon|Platino|Mercurio
-A quale elemento corrisponde il simbolo Pt?|Platino|Stagno|Arsenico|Ferro
-A quale elemento corrisponde il simbolo Si?|Silicio|Ossigeno|Uranio|Calcio
-A quale elemento corrisponde il simbolo Sb?|Antimonio|Fosforo|Litio|Idrogeno
-A quale elemento corrisponde il simbolo Mn?|Manganese|Calcio|Alluminio|Arsenico
-A quale elemento corrisponde il simbolo Cr?|Cromo|Mercurio|Cobalto|Idrogeno
-A quale elemento corrisponde il simbolo As?|Arsenico|Idrogeno|Rame|Neon
-A quale elemento corrisponde il simbolo Co?|Cobalto|Potassio|Idrogeno|Ferro
-A quale elemento corrisponde il simbolo Ti?|Titanio|Zinco|Elio|Litio
-A quale elemento corrisponde il simbolo Li?|Litio|Ossigeno|Zinco|Azoto
-A quale elemento corrisponde il simbolo Br?|Bromo|Silicio|Idrogeno|Cobalto
-A quale elemento corrisponde il simbolo Ne?|Neon|Zinco|Tungsteno|Arsenico
-A quale elemento corrisponde il simbolo W?|Tungsteno|Manganese|Zinco|Neon
-A quale elemento corrisponde il simbolo Rn?|Radon|Uranio|Arsenico|Elio`,
+A quale elemento corrisponde il simbolo H?|Idrogeno|Azoto|Tungsteno|Argento
+A quale elemento corrisponde il simbolo O?|Ossigeno|Fosforo|Platino|Titanio
+A quale elemento corrisponde il simbolo C?|Carbonio|Silicio|Potassio|Rame
+A quale elemento corrisponde il simbolo Fe?|Ferro|Stagno|Zolfo|Zinco
+A quale elemento corrisponde il simbolo Na?|Sodio|Rame|Mercurio|Cloro
+A quale elemento corrisponde il simbolo K?|Potassio|Rame|Zolfo|Alluminio
+A quale elemento corrisponde il simbolo Ca?|Calcio|Cromo|Antimonio|Zolfo
+A quale elemento corrisponde il simbolo Pb?|Piombo|Tungsteno|Cromo|Zinco
+A quale elemento corrisponde il simbolo Sn?|Stagno|Nichel|Radon|Calcio
+A quale elemento corrisponde il simbolo Ag?|Argento|Silicio|Fosforo|Bromo
+A quale elemento corrisponde il simbolo Cu?|Rame|Radon|Zolfo|Cobalto
+A quale elemento corrisponde il simbolo He?|Elio|Cromo|Radon|Carbonio
+A quale elemento corrisponde il simbolo S?|Zolfo|Cromo|Zinco|Uranio
+A quale elemento corrisponde il simbolo Cl?|Cloro|Calcio|Tungsteno|Elio
+A quale elemento corrisponde il simbolo Al?|Alluminio|Bromo|Calcio|Litio
+A quale elemento corrisponde il simbolo P?|Fosforo|Magnesio|Neon|Sodio
+A quale elemento corrisponde il simbolo N?|Azoto|Arsenico|Cloro|Elio
+A quale elemento corrisponde il simbolo Mg?|Magnesio|Argento|Bromo|Elio
+A quale elemento corrisponde il simbolo Hg?|Mercurio|Litio|Argento|Manganese
+A quale elemento corrisponde il simbolo Zn?|Zinco|Potassio|Titanio|Carbonio
+A quale elemento corrisponde il simbolo Ni?|Nichel|Platino|Silicio|Zolfo
+A quale elemento corrisponde il simbolo U?|Uranio|Elio|Ossigeno|Piombo
+A quale elemento corrisponde il simbolo Pt?|Platino|Elio|Cobalto|Neon
+A quale elemento corrisponde il simbolo Si?|Silicio|Piombo|Platino|Cobalto
+A quale elemento corrisponde il simbolo Sb?|Antimonio|Zinco|Cloro|Tungsteno
+A quale elemento corrisponde il simbolo Mn?|Manganese|Nichel|Litio|Tungsteno
+A quale elemento corrisponde il simbolo Cr?|Cromo|Potassio|Platino|Stagno
+A quale elemento corrisponde il simbolo As?|Arsenico|Uranio|Radon|Litio
+A quale elemento corrisponde il simbolo Co?|Cobalto|Carbonio|Elio|Nichel
+A quale elemento corrisponde il simbolo Ti?|Titanio|Arsenico|Cromo|Sodio
+A quale elemento corrisponde il simbolo Li?|Litio|Cobalto|Manganese|Fosforo
+A quale elemento corrisponde il simbolo Br?|Bromo|Neon|Uranio|Magnesio
+A quale elemento corrisponde il simbolo Ne?|Neon|Zolfo|Bromo|Radon
+A quale elemento corrisponde il simbolo W?|Tungsteno|Zolfo|Radon|Sodio
+A quale elemento corrisponde il simbolo Rn?|Radon|Idrogeno|Calcio|Nichel`,
 "A quale gruppo appartiene?":`
-Che tipo di animale è: pipistrello?|Mammifero|Insetto|Pesce|Anfibio
-Che tipo di animale è: salamandra?|Anfibio|Insetto|Uccello|Mammifero
-Che tipo di animale è: tartaruga?|Rettile|Anfibio|Uccello|Mammifero
-Che tipo di animale è: delfino?|Mammifero|Uccello|Rettile|Insetto
-Che tipo di animale è: cavalluccio marino?|Pesce|Mammifero|Anfibio|Rettile
-Che tipo di animale è: orca?|Mammifero|Pesce|Anfibio|Rettile
-Che tipo di animale è: camaleonte?|Rettile|Pesce|Mammifero|Uccello
-Che tipo di animale è: tritone?|Anfibio|Rettile|Pesce|Uccello
-Che tipo di animale è: foca?|Mammifero|Uccello|Anfibio|Pesce
-Che tipo di animale è: manta?|Pesce|Anfibio|Uccello|Insetto
-Che tipo di animale è: kiwi?|Uccello|Pesce|Mammifero|Insetto
-Che tipo di animale è: iguana?|Rettile|Mammifero|Uccello|Pesce
-Che tipo di animale è: libellula?|Insetto|Pesce|Anfibio|Uccello
-Che tipo di animale è: canguro?|Mammifero|Anfibio|Insetto|Rettile
-Che tipo di animale è: anguilla?|Pesce|Rettile|Anfibio|Insetto
-Che tipo di animale è: coccinella?|Insetto|Uccello|Pesce|Anfibio
-Che tipo di animale è: pappagallo?|Uccello|Mammifero|Insetto|Pesce
-Che tipo di animale è: geco?|Rettile|Uccello|Pesce|Anfibio
-Che tipo di animale è: otaria?|Mammifero|Rettile|Pesce|Uccello
-Che tipo di animale è: axolotl?|Anfibio|Uccello|Insetto|Rettile
-*Che tipo di animale è: aquila?|Uccello|Pesce|Rettile|Anfibio
-*Che tipo di animale è: rana?|Anfibio|Uccello|Pesce|Insetto
-*Che tipo di animale è: tonno?|Pesce|Rettile|Mammifero|Insetto
-*Che tipo di animale è: farfalla?|Insetto|Anfibio|Uccello|Rettile
-*Che tipo di animale è: lucertola?|Rettile|Mammifero|Pesce|Uccello
-*Che tipo di animale è: leone?|Mammifero|Uccello|Insetto|Pesce
-*Che tipo di animale è: pinguino?|Uccello|Insetto|Anfibio|Mammifero
-*Che tipo di animale è: formica?|Insetto|Anfibio|Pesce|Uccello
-*Che tipo di animale è: coccodrillo?|Rettile|Insetto|Uccello|Mammifero
-*Che tipo di animale è: balena?|Mammifero|Uccello|Anfibio|Insetto
-*Che tipo di animale è: gufo?|Uccello|Insetto|Pesce|Anfibio
-*Che tipo di animale è: trota?|Pesce|Mammifero|Anfibio|Rettile
-*Che tipo di animale è: serpente?|Rettile|Uccello|Pesce|Insetto
-*Che tipo di animale è: ape?|Insetto|Mammifero|Rettile|Pesce
-*Che tipo di animale è: coniglio?|Mammifero|Insetto|Uccello|Rettile
-*Che tipo di animale è: rospo?|Anfibio|Mammifero|Rettile|Pesce
-*Che tipo di animale è: struzzo?|Uccello|Rettile|Anfibio|Insetto
-*Che tipo di animale è: elefante?|Mammifero|Insetto|Uccello|Anfibio
-*Che tipo di animale è: zanzara?|Insetto|Anfibio|Uccello|Rettile
-*Che tipo di animale è: squalo?|Pesce|Insetto|Anfibio|Mammifero`,
+Che tipo di animale è: pipistrello?|Mammifero|Pesce|Anfibio|Insetto
+Che tipo di animale è: salamandra?|Anfibio|Rettile|Uccello|Insetto
+Che tipo di animale è: tartaruga?|Rettile|Anfibio|Uccello|Pesce
+Che tipo di animale è: delfino?|Mammifero|Anfibio|Insetto|Pesce
+Che tipo di animale è: cavalluccio marino?|Pesce|Insetto|Uccello|Mammifero
+Che tipo di animale è: orca?|Mammifero|Insetto|Pesce|Rettile
+Che tipo di animale è: camaleonte?|Rettile|Insetto|Pesce|Anfibio
+Che tipo di animale è: tritone?|Anfibio|Insetto|Rettile|Uccello
+Che tipo di animale è: foca?|Mammifero|Rettile|Anfibio|Insetto
+Che tipo di animale è: manta?|Pesce|Insetto|Rettile|Mammifero
+Che tipo di animale è: kiwi?|Uccello|Anfibio|Rettile|Insetto
+Che tipo di animale è: iguana?|Rettile|Mammifero|Anfibio|Pesce
+Che tipo di animale è: libellula?|Insetto|Mammifero|Anfibio|Uccello
+Che tipo di animale è: canguro?|Mammifero|Anfibio|Uccello|Insetto
+Che tipo di animale è: anguilla?|Pesce|Anfibio|Mammifero|Uccello
+Che tipo di animale è: coccinella?|Insetto|Uccello|Mammifero|Rettile
+Che tipo di animale è: pappagallo?|Uccello|Pesce|Rettile|Insetto
+Che tipo di animale è: geco?|Rettile|Pesce|Uccello|Mammifero
+Che tipo di animale è: otaria?|Mammifero|Pesce|Anfibio|Uccello
+Che tipo di animale è: axolotl?|Anfibio|Rettile|Pesce|Mammifero
+*Che tipo di animale è: aquila?|Uccello|Insetto|Rettile|Anfibio
+*Che tipo di animale è: rana?|Anfibio|Mammifero|Rettile|Uccello
+*Che tipo di animale è: tonno?|Pesce|Mammifero|Insetto|Anfibio
+*Che tipo di animale è: farfalla?|Insetto|Pesce|Anfibio|Mammifero
+*Che tipo di animale è: lucertola?|Rettile|Mammifero|Insetto|Pesce
+*Che tipo di animale è: leone?|Mammifero|Anfibio|Pesce|Uccello
+*Che tipo di animale è: pinguino?|Uccello|Insetto|Rettile|Anfibio
+*Che tipo di animale è: formica?|Insetto|Pesce|Uccello|Rettile
+*Che tipo di animale è: coccodrillo?|Rettile|Pesce|Insetto|Uccello
+*Che tipo di animale è: balena?|Mammifero|Uccello|Rettile|Insetto
+*Che tipo di animale è: gufo?|Uccello|Pesce|Anfibio|Mammifero
+*Che tipo di animale è: trota?|Pesce|Uccello|Insetto|Mammifero
+*Che tipo di animale è: serpente?|Rettile|Insetto|Mammifero|Anfibio
+*Che tipo di animale è: ape?|Insetto|Pesce|Uccello|Anfibio
+*Che tipo di animale è: coniglio?|Mammifero|Rettile|Insetto|Pesce
+*Che tipo di animale è: rospo?|Anfibio|Pesce|Uccello|Mammifero
+*Che tipo di animale è: struzzo?|Uccello|Mammifero|Pesce|Insetto
+*Che tipo di animale è: elefante?|Mammifero|Pesce|Insetto|Anfibio
+*Che tipo di animale è: zanzara?|Insetto|Pesce|Anfibio|Mammifero
+*Che tipo di animale è: squalo?|Pesce|Uccello|Mammifero|Rettile`,
 "Strumenti e misure":`
-Che cosa si misura con il tachimetro?|La velocità di un veicolo|La pressione dell'aria|L'altitudine|La profondità del mare
-Che cosa si misura con il cronometro?|Il tempo|La tensione elettrica|La pioggia caduta|L'umidità dell'aria
-Che cosa si misura con il barometro?|La pressione dell'aria|Il peso|L'umidità dell'aria|I terremoti
-Che cosa si misura con l'altimetro?|L'altitudine|La pressione dell'aria|L'umidità dell'aria|La velocità di un veicolo
-Che cosa si misura con il sismografo?|I terremoti|La pressione dell'aria|La tensione elettrica|La temperatura
-Che cosa si misura con l'igrometro?|L'umidità dell'aria|La radioattività|La tensione elettrica|I terremoti
-Che cosa si misura con il pluviometro?|La pioggia caduta|Il livello del suono|La tensione elettrica|Il tempo
-Che cosa si misura con il goniometro?|Gli angoli|Il livello del suono|I terremoti|L'illuminazione
-Che cosa si misura con il voltmetro?|La tensione elettrica|Gli angoli|Il peso|L'umidità dell'aria
-Che cosa si misura con l'amperometro?|La corrente elettrica|L'umidità dell'aria|L'altitudine|La profondità del mare
-Che cosa si misura con il luxmetro?|L'illuminazione|Il tempo|L'umidità dell'aria|La corrente elettrica
-Che cosa si misura con il fonometro?|Il livello del suono|L'altitudine|I terremoti|La velocità di un veicolo
-Che cosa si misura con il contatore Geiger?|La radioattività|Gli angoli|I terremoti|Il peso
-Che cosa si misura con l'ecoscandaglio?|La profondità del mare|I terremoti|L'altitudine|Gli angoli
-*Che cosa si misura con il righello?|La lunghezza|Il livello del suono|L'illuminazione|La radioattività
-*Che cosa si misura con la bilancia?|Il peso|L'illuminazione|Il livello del suono|La radioattività
-*Che cosa si misura con l'orologio?|Il tempo|La velocità di un veicolo|La corrente elettrica|La profondità del mare
-*Che cosa si misura con il termometro?|La temperatura|La tensione elettrica|La radioattività|Gli angoli`,
+Che cosa si misura con il tachimetro?|La velocità di un veicolo|La tensione elettrica|L'umidità dell'aria|La profondità del mare
+Che cosa si misura con il cronometro?|Il tempo|Il peso|La lunghezza|La temperatura
+Che cosa si misura con il barometro?|La pressione dell'aria|La pioggia caduta|I terremoti|La radioattività
+Che cosa si misura con l'altimetro?|L'altitudine|La tensione elettrica|L'illuminazione|Il tempo
+Che cosa si misura con il sismografo?|I terremoti|Il livello del suono|La lunghezza|Il tempo
+Che cosa si misura con l'igrometro?|L'umidità dell'aria|La lunghezza|Il tempo|La profondità del mare
+Che cosa si misura con il pluviometro?|La pioggia caduta|La pressione dell'aria|I terremoti|La velocità di un veicolo
+Che cosa si misura con il goniometro?|Gli angoli|La temperatura|La corrente elettrica|La pioggia caduta
+Che cosa si misura con il voltmetro?|La tensione elettrica|La radioattività|L'illuminazione|L'umidità dell'aria
+Che cosa si misura con l'amperometro?|La corrente elettrica|Gli angoli|L'illuminazione|Il livello del suono
+Che cosa si misura con il luxmetro?|L'illuminazione|La tensione elettrica|Il peso|I terremoti
+Che cosa si misura con il fonometro?|Il livello del suono|Gli angoli|La corrente elettrica|L'illuminazione
+Che cosa si misura con il contatore Geiger?|La radioattività|Gli angoli|La velocità di un veicolo|La tensione elettrica
+Che cosa si misura con l'ecoscandaglio?|La profondità del mare|La pressione dell'aria|L'altitudine|La lunghezza
+*Che cosa si misura con il righello?|La lunghezza|La velocità di un veicolo|L'altitudine|Il peso
+*Che cosa si misura con la bilancia?|Il peso|La pioggia caduta|L'altitudine|La tensione elettrica
+*Che cosa si misura con l'orologio?|Il tempo|La profondità del mare|La tensione elettrica|Il livello del suono
+*Che cosa si misura con il termometro?|La temperatura|L'illuminazione|I terremoti|La corrente elettrica`,
 "Unità di misura":`
-Quale unità misura la forza nel Sistema internazionale?|Newton|Hertz|Decibel|Candela
-Quale unità misura la temperatura nella vita di tutti i giorni in Italia?|Grado Celsius|Farad|Pascal|Candela
-Quale unità misura la frequenza?|Hertz|Grado Celsius|Joule|Lux
-Quale unità misura la resistenza elettrica?|Ohm|Newton|Watt|Mole
-Quale unità misura la tensione elettrica?|Volt|Becquerel|Mole|Lux
-Quale unità misura la corrente elettrica?|Ampere|Farad|Decibel|Ohm
-Quale unità misura l'energia nel Sistema internazionale?|Joule|Candela|Lux|Becquerel
-Quale unità misura la pressione nel Sistema internazionale?|Pascal|Mole|Watt|Hertz
-Quale unità misura l'intensità luminosa?|Candela|Becquerel|Watt|Grado Celsius
-Quale unità misura la quantità di sostanza?|Mole|Watt|Candela|Decibel
-Quale unità misura la capacità elettrica?|Farad|Newton|Decibel|Joule
-Quale unità misura la potenza?|Watt|Joule|Ohm|Decibel
-Quale unità misura il livello sonoro?|Decibel|Pascal|Joule|Farad
-Quale unità misura la radioattività nel Sistema internazionale?|Becquerel|Decibel|Volt|Candela
-Quale unità misura l'illuminamento?|Lux|Newton|Ampere|Decibel`,
+Quale unità misura la forza nel Sistema internazionale?|Newton|Lux|Becquerel|Ohm
+Quale unità misura la temperatura nella vita di tutti i giorni in Italia?|Grado Celsius|Farad|Lux|Decibel
+Quale unità misura la frequenza?|Hertz|Watt|Lux|Newton
+Quale unità misura la resistenza elettrica?|Ohm|Newton|Joule|Lux
+Quale unità misura la tensione elettrica?|Volt|Becquerel|Grado Celsius|Decibel
+Quale unità misura la corrente elettrica?|Ampere|Mole|Becquerel|Grado Celsius
+Quale unità misura l'energia nel Sistema internazionale?|Joule|Grado Celsius|Farad|Lux
+Quale unità misura la pressione nel Sistema internazionale?|Pascal|Lux|Grado Celsius|Ohm
+Quale unità misura l'intensità luminosa?|Candela|Volt|Ohm|Ampere
+Quale unità misura la quantità di sostanza?|Mole|Ohm|Pascal|Candela
+Quale unità misura la capacità elettrica?|Farad|Lux|Ohm|Volt
+Quale unità misura la potenza?|Watt|Newton|Farad|Candela
+Quale unità misura il livello sonoro?|Decibel|Ampere|Becquerel|Joule
+Quale unità misura la radioattività nel Sistema internazionale?|Becquerel|Ohm|Decibel|Newton
+Quale unità misura l'illuminamento?|Lux|Farad|Pascal|Decibel`,
 "Scienziati e scoperte":`
-Chi è legato a questa scoperta o teoria: l'evoluzione per selezione naturale?|Charles Darwin|Ivan Pavlov|Archimede|Marie Curie
-Chi è legato a questa scoperta o teoria: la gravitazione universale?|Isaac Newton|Alfred Nobel|Werner Heisenberg|Rita Levi-Montalcini
-Chi è legato a questa scoperta o teoria: la relatività?|Albert Einstein|Niccolò Copernico|Isaac Newton|Edward Jenner
-Chi è legato a questa scoperta o teoria: la penicillina?|Alexander Fleming|Pitagora|Giovanni Keplero|Henri Becquerel
-Chi è legato a questa scoperta o teoria: la pila?|Alessandro Volta|Alexander Fleming|Rita Levi-Montalcini|Giovanni Keplero
-Chi è legato a questa scoperta o teoria: il radio e il polonio?|Marie Curie|Isaac Newton|Alexander Fleming|Werner Heisenberg
-Chi è legato a questa scoperta o teoria: i satelliti maggiori di Giove?|Galileo Galilei|Alfred Nobel|Pitagora|Archimede
-Chi è legato a questa scoperta o teoria: la teoria eliocentrica moderna?|Niccolò Copernico|Linneo|Alfred Wegener|Enrico Fermi
-Chi è legato a questa scoperta o teoria: le leggi dell'ereditarietà studiate sui piselli?|Gregor Mendel|Giovanni Keplero|Alexander Fleming|Henri Becquerel
-Chi è legato a questa scoperta o teoria: la dinamite?|Alfred Nobel|Ivan Pavlov|Niccolò Copernico|Archimede
-Chi è legato a questa scoperta o teoria: i raggi X?|Wilhelm Röntgen|Antoine Lavoisier|Giovanni Keplero|Linneo
-Chi è legato a questa scoperta o teoria: la pastorizzazione?|Louis Pasteur|Marie Curie|Alessandro Volta|Antoine Lavoisier
-Chi è legato a questa scoperta o teoria: il vaccino contro il vaiolo?|Edward Jenner|Charles Darwin|Henri Becquerel|Werner Heisenberg
-Chi è legato a questa scoperta o teoria: il principio di indeterminazione?|Werner Heisenberg|Charles Darwin|Alfred Nobel|Albert Einstein
-Chi è legato a questa scoperta o teoria: le leggi del moto dei pianeti?|Giovanni Keplero|Niccolò Copernico|Louis Pasteur|Edward Jenner
-Chi è legato a questa scoperta o teoria: la legge di conservazione della massa?|Antoine Lavoisier|Enrico Fermi|Louis Pasteur|Alessandro Volta
-Chi è legato a questa scoperta o teoria: i riflessi condizionati?|Ivan Pavlov|Niccolò Copernico|Werner Heisenberg|Enrico Fermi
-Chi è legato a questa scoperta o teoria: la deriva dei continenti?|Alfred Wegener|Niccolò Copernico|Alessandro Volta|Rita Levi-Montalcini
-Chi è legato a questa scoperta o teoria: la radioattività dell'uranio?|Henri Becquerel|Charles Darwin|Enrico Fermi|Niccolò Copernico
-Chi è legato a questa scoperta o teoria: la classificazione binomia di piante e animali?|Linneo|Henri Becquerel|Pitagora|Enrico Fermi
-Chi è legato a questa scoperta o teoria: la spinta dei corpi immersi nei liquidi?|Archimede|Pitagora|Alfred Wegener|Alfred Nobel
-Chi è legato a questa scoperta o teoria: il teorema del triangolo rettangolo?|Pitagora|Alfred Wegener|Linneo|Enrico Fermi
-Chi è legato a questa scoperta o teoria: la prima pila atomica a Chicago?|Enrico Fermi|Werner Heisenberg|Alessandro Volta|Antoine Lavoisier
-Chi è legato a questa scoperta o teoria: il fattore di crescita nervoso?|Rita Levi-Montalcini|Alexander Fleming|Ivan Pavlov|Enrico Fermi`,
+Chi è legato a questa scoperta o teoria: l'evoluzione per selezione naturale?|Charles Darwin|Alfred Wegener|Niccolò Copernico|Alessandro Volta
+Chi è legato a questa scoperta o teoria: la gravitazione universale?|Isaac Newton|Archimede|Rita Levi-Montalcini|Alfred Nobel
+Chi è legato a questa scoperta o teoria: la relatività generale?|Albert Einstein|Henri Becquerel|Alfred Wegener|Edward Jenner
+Chi è legato a questa scoperta o teoria: la penicillina?|Alexander Fleming|Albert Einstein|Edward Jenner|Alfred Wegener
+Chi è legato a questa scoperta o teoria: la pila?|Alessandro Volta|Alexander Fleming|Isaac Newton|Werner Heisenberg
+Chi è legato a questa scoperta o teoria: il radio e il polonio?|Marie Curie|Charles Darwin|Antoine Lavoisier|Alfred Wegener
+Chi è legato a questa scoperta o teoria: i satelliti maggiori di Giove?|Galileo Galilei|Linneo|Alfred Nobel|Marie Curie
+Chi è legato a questa scoperta o teoria: la teoria eliocentrica moderna?|Niccolò Copernico|Albert Einstein|Antoine Lavoisier|Werner Heisenberg
+Chi è legato a questa scoperta o teoria: le leggi dell'ereditarietà studiate sui piselli?|Gregor Mendel|Werner Heisenberg|Henri Becquerel|Isaac Newton
+Chi è legato a questa scoperta o teoria: la dinamite?|Alfred Nobel|Charles Darwin|Antoine Lavoisier|Ivan Pavlov
+Chi è legato a questa scoperta o teoria: i raggi X?|Wilhelm Röntgen|Alfred Wegener|Rita Levi-Montalcini|Louis Pasteur
+Chi è legato a questa scoperta o teoria: la pastorizzazione?|Louis Pasteur|Charles Darwin|Albert Einstein|Edward Jenner
+Chi è legato a questa scoperta o teoria: il vaccino contro il vaiolo?|Edward Jenner|Archimede|Henri Becquerel|Rita Levi-Montalcini
+Chi è legato a questa scoperta o teoria: il principio di indeterminazione?|Werner Heisenberg|Pitagora|Alessandro Volta|Alfred Nobel
+Chi è legato a questa scoperta o teoria: le leggi del moto dei pianeti?|Giovanni Keplero|Marie Curie|Henri Becquerel|Alexander Fleming
+Chi è legato a questa scoperta o teoria: la legge di conservazione della massa?|Antoine Lavoisier|Charles Darwin|Edward Jenner|Ivan Pavlov
+Chi è legato a questa scoperta o teoria: i riflessi condizionati?|Ivan Pavlov|Alfred Nobel|Edward Jenner|Albert Einstein
+Chi è legato a questa scoperta o teoria: la deriva dei continenti?|Alfred Wegener|Alessandro Volta|Isaac Newton|Marie Curie
+Chi è legato a questa scoperta o teoria: la radioattività dell'uranio?|Henri Becquerel|Galileo Galilei|Louis Pasteur|Isaac Newton
+Chi è legato a questa scoperta o teoria: la classificazione binomia di piante e animali?|Linneo|Pitagora|Marie Curie|Giovanni Keplero
+Chi è legato a questa scoperta o teoria: la spinta dei corpi immersi nei liquidi?|Archimede|Ivan Pavlov|Henri Becquerel|Edward Jenner
+Chi è legato a questa scoperta o teoria: il teorema del triangolo rettangolo?|Pitagora|Charles Darwin|Linneo|Albert Einstein
+Chi è legato a questa scoperta o teoria: la prima pila atomica a Chicago?|Enrico Fermi|Archimede|Antoine Lavoisier|Louis Pasteur
+Chi è legato a questa scoperta o teoria: il fattore di crescita nervoso?|Rita Levi-Montalcini|Linneo|Alexander Fleming|Pitagora`,
 "Verdi e cuccioli":`
-Come si chiama il cucciolo di questo animale: aquila?|Aquilotto|Cerbiatto|Maialino|Puledro
-Come si chiama il cucciolo di questo animale: lupo?|Lupacchiotto|Cerbiatto|Puledro|Maialino
-Come si chiama il cucciolo di questo animale: cervo?|Cerbiatto|Avannotto|Puledro|Lupacchiotto
-Come si chiama il cucciolo di questo animale: cinghiale?|Cinghialotto|Avannotto|Vitello|Agnello
-Come si chiama il cucciolo di questo animale: farfalla?|Bruco|Cagnolino|Avannotto|Girino
-Come si chiama il cucciolo di questo animale: trota?|Avannotto|Leprotto|Cinghialotto|Lupacchiotto
-*Come si chiama il cucciolo di questo animale: gallina?|Pulcino|Gattino|Bruco|Agnello
-*Come si chiama il cucciolo di questo animale: cavallo?|Puledro|Aquilotto|Lupacchiotto|Agnello
-*Come si chiama il cucciolo di questo animale: mucca?|Vitello|Pulcino|Maialino|Agnello
-*Come si chiama il cucciolo di questo animale: pecora?|Agnello|Puledro|Maialino|Leprotto
-*Come si chiama il cucciolo di questo animale: capra?|Capretto|Gattino|Vitello|Cagnolino
-*Come si chiama il cucciolo di questo animale: gatto?|Gattino|Agnello|Pulcino|Leprotto
-*Come si chiama il cucciolo di questo animale: cane?|Cagnolino|Cerbiatto|Pulcino|Avannotto
-*Come si chiama il cucciolo di questo animale: orso?|Orsacchiotto|Cerbiatto|Maialino|Cagnolino
-*Come si chiama il cucciolo di questo animale: rana?|Girino|Puledro|Leprotto|Cerbiatto
-*Come si chiama il cucciolo di questo animale: maiale?|Maialino|Gattino|Cerbiatto|Lupacchiotto
-*Come si chiama il cucciolo di questo animale: anatra?|Anatroccolo|Agnello|Maialino|Aquilotto
-*Come si chiama il cucciolo di questo animale: lepre?|Leprotto|Avannotto|Orsacchiotto|Gattino`}},
+Come si chiama il cucciolo di questo animale: aquila?|Aquilotto|Vitello|Orsacchiotto|Puledro
+Come si chiama il cucciolo di questo animale: lupo?|Lupacchiotto|Capretto|Agnello|Puledro
+Come si chiama il cucciolo di questo animale: cervo?|Cerbiatto|Anatroccolo|Capretto|Vitello
+Come si chiama il cucciolo di questo animale: cinghiale?|Cinghialotto|Agnello|Leprotto|Orsacchiotto
+Come si chiama il cucciolo di questo animale: farfalla?|Bruco|Aquilotto|Capretto|Gattino
+Come si chiama il cucciolo di questo animale: trota?|Avannotto|Aquilotto|Anatroccolo|Vitello
+*Come si chiama il cucciolo di questo animale: gallina?|Pulcino|Maialino|Girino|Avannotto
+*Come si chiama il cucciolo di questo animale: cavallo?|Puledro|Pulcino|Maialino|Lupacchiotto
+*Come si chiama il cucciolo di questo animale: mucca?|Vitello|Pulcino|Anatroccolo|Agnello
+*Come si chiama il cucciolo di questo animale: pecora?|Agnello|Maialino|Orsacchiotto|Aquilotto
+*Come si chiama il cucciolo di questo animale: capra?|Capretto|Pulcino|Orsacchiotto|Cagnolino
+*Come si chiama il cucciolo di questo animale: gatto?|Gattino|Lupacchiotto|Orsacchiotto|Cerbiatto
+*Come si chiama il cucciolo di questo animale: cane?|Cagnolino|Leprotto|Cerbiatto|Orsacchiotto
+*Come si chiama il cucciolo di questo animale: orso?|Orsacchiotto|Avannotto|Puledro|Capretto
+*Come si chiama il cucciolo di questo animale: rana?|Girino|Puledro|Leprotto|Anatroccolo
+*Come si chiama il cucciolo di questo animale: maiale?|Maialino|Cerbiatto|Pulcino|Agnello
+*Come si chiama il cucciolo di questo animale: anatra?|Anatroccolo|Agnello|Bruco|Capretto
+*Come si chiama il cucciolo di questo animale: lepre?|Leprotto|Orsacchiotto|Aquilotto|Avannotto`}},
 
 {cat:"Cultura", ico:"📚", temi:{
 "Letteratura":`
@@ -2409,211 +2413,209 @@ Chi scrisse "Le città invisibili"?|Italo Calvino|Dino Buzzati|Umberto Eco|Elio 
 Da quale lingua deriva la parola "algebra"?|Arabo|Greco|Latino|Persiano
 Come si chiama il padre di Ulisse?|Laerte|Telemaco|Peleo|Priamo`,
 "Chi l'ha scritto?":`
-Chi ha scritto "Iliade"?|Omero|Edmondo De Amicis|Paulo Coelho|J. D. Salinger
-Chi ha scritto "Il Signore degli Anelli"?|J. R. R. Tolkien|Victor Hugo|John Steinbeck|J. K. Rowling
-Chi ha scritto "La fattoria degli animali"?|George Orwell|Oscar Wilde|Leonardo Sciascia|Ludovico Ariosto
-Chi ha scritto "Harry Potter e la pietra filosofale"?|J. K. Rowling|Jules Verne|Edmondo De Amicis|Charles Dickens
-Chi ha scritto "Eneide"?|Virgilio|Michail Bulgakov|Alberto Moravia|Thomas Mann
-Chi ha scritto "La sirenetta"?|Hans Christian Andersen|Umberto Eco|Daniel Defoe|Dan Brown
-Chi ha scritto "Il codice da Vinci"?|Dan Brown|Milan Kundera|Lev Tolstoj|Ernest Hemingway
-Chi ha scritto "I miserabili"?|Victor Hugo|Herman Melville|Hermann Hesse|Vladimir Nabokov
-Chi ha scritto "I tre moschettieri"?|Alexandre Dumas|Nikolaj Gogol'|Dan Brown|Omero
-Chi ha scritto "Romeo e Giulietta in versi teatrali"?|William Shakespeare|Daniel Defoe|Joseph Conrad|Carlo Emilio Gadda
-Chi ha scritto "Lo Hobbit"?|J. R. R. Tolkien|Niccolò Ammaniti|Luigi Pirandello|Hans Christian Andersen
-Chi ha scritto "Anna Karenina"?|Lev Tolstoj|J. D. Salinger|Charlotte Brontë|Charles Dickens
-Chi ha scritto "Delitto e castigo"?|Fëdor Dostoevskij|Torquato Tasso|Cesare Pavese|Alberto Moravia
-Chi ha scritto "Orgoglio e pregiudizio"?|Jane Austen|Samuel Beckett|Lev Tolstoj|Alexandre Dumas
-Chi ha scritto "Robinson Crusoe"?|Daniel Defoe|Carlo Emilio Gadda|Fëdor Dostoevskij|Erich Maria Remarque
-Chi ha scritto "Guerra e pace"?|Lev Tolstoj|H. G. Wells|Torquato Tasso|Luigi Pirandello
-Chi ha scritto "I fratelli Karamazov"?|Fëdor Dostoevskij|Johann Wolfgang von Goethe|Umberto Eco|Grazia Deledda
-Chi ha scritto "L'alchimista"?|Paulo Coelho|Dan Brown|Ernest Hemingway|George Orwell
-Chi ha scritto "Il vecchio e il mare"?|Ernest Hemingway|George Orwell|Jonathan Swift|Giovanni Boccaccio
-Chi ha scritto "Moby Dick"?|Herman Melville|Dan Brown|Lev Tolstoj|Roberto Saviano
-Chi ha scritto "Frankenstein"?|Mary Shelley|Milan Kundera|Emily Brontë|Joseph Conrad
-Chi ha scritto "Il giovane Holden"?|J. D. Salinger|Charlotte Brontë|Hans Christian Andersen|Mary Shelley
-Chi ha scritto "Lo straniero"?|Albert Camus|John Steinbeck|Lev Tolstoj|Italo Svevo
-Chi ha scritto "Faust"?|Johann Wolfgang von Goethe|Victor Hugo|Virgilio|Edmondo De Amicis
-Chi ha scritto "L'isola del tesoro"?|Robert Louis Stevenson|Ray Bradbury|Alberto Moravia|Samuel Beckett
-Chi ha scritto "I viaggi di Gulliver"?|Jonathan Swift|Carlo Emilio Gadda|Samuel Beckett|Joseph Conrad
-Chi ha scritto "La metamorfosi"?|Franz Kafka|Marcel Proust|Dino Buzzati|Roberto Saviano
-Chi ha scritto "Ulisse"?|James Joyce|Alexandre Dumas|William Shakespeare|Joseph Conrad
-Chi ha scritto "Il grande Gatsby"?|Francis Scott Fitzgerald|Alexandre Dumas|J. R. R. Tolkien|Jules Verne
-Chi ha scritto "Oliver Twist"?|Charles Dickens|J. R. R. Tolkien|Hermann Hesse|J. D. Salinger
-Chi ha scritto "Il ritratto di Dorian Gray"?|Oscar Wilde|Milan Kundera|Edmondo De Amicis|Giovanni Verga
-Chi ha scritto "Cime tempestose"?|Emily Brontë|Alexandre Dumas|Hans Christian Andersen|George Orwell
-Chi ha scritto "Aspettando Godot"?|Samuel Beckett|Herman Melville|Italo Calvino|Carlo Emilio Gadda
-Chi ha scritto "Il maestro e Margherita"?|Michail Bulgakov|Dino Buzzati|Giovanni Boccaccio|Giovanni Verga
-Chi ha scritto "Il conte di Montecristo"?|Alexandre Dumas|Samuel Beckett|Mary Shelley|Daniel Defoe
-Chi ha scritto "Dracula"?|Bram Stoker|Giorgio Bassani|Ray Bradbury|H. G. Wells
-Chi ha scritto "Lolita"?|Vladimir Nabokov|Francis Scott Fitzgerald|Robert Louis Stevenson|Natalia Ginzburg
-Chi ha scritto "Le avventure di Tom Sawyer"?|Mark Twain|Grazia Deledda|Paulo Coelho|Mary Shelley
-Chi ha scritto "Ventimila leghe sotto i mari"?|Jules Verne|Herman Melville|Andrea Camilleri|Victor Hugo
-Chi ha scritto "Decameron"?|Giovanni Boccaccio|Leonardo Sciascia|Cesare Pavese|Fëdor Dostoevskij
-Chi ha scritto "Il processo"?|Franz Kafka|Dan Brown|Italo Calvino|Thomas Mann
-Chi ha scritto "Madame Bovary"?|Gustave Flaubert|Francis Scott Fitzgerald|Jonathan Swift|Umberto Eco
-Chi ha scritto "Jane Eyre"?|Charlotte Brontë|George Orwell|Mary Shelley|Gustave Flaubert
-Chi ha scritto "Fahrenheit 451"?|Ray Bradbury|Lev Tolstoj|Grazia Deledda|Carlo Emilio Gadda
-Chi ha scritto "La guerra dei mondi"?|H. G. Wells|Boris Pasternak|Grazia Deledda|Joseph Conrad
-Chi ha scritto "Furore"?|John Steinbeck|Michail Bulgakov|Ludovico Ariosto|Emily Brontë
-Chi ha scritto "Via col vento"?|Margaret Mitchell|Mary Shelley|Hermann Hesse|J. R. R. Tolkien
-Chi ha scritto "Il nome della rosa in versione romanzo"?|Umberto Eco|Thomas Mann|George Orwell|Edmondo De Amicis
-Chi ha scritto "Siddharta"?|Hermann Hesse|Milan Kundera|Francis Scott Fitzgerald|Grazia Deledda
-Chi ha scritto "Cent'anni di solitudine"?|Gabriel García Márquez|Fëdor Dostoevskij|Victor Hugo|Italo Calvino
-Chi ha scritto "Il barone rampante"?|Italo Calvino|Ernest Hemingway|Niccolò Ammaniti|Fëdor Dostoevskij
-Chi ha scritto "La coscienza di Zeno"?|Italo Svevo|Edmondo De Amicis|Milan Kundera|Oscar Wilde
-Chi ha scritto "Il fu Mattia Pascal"?|Luigi Pirandello|Johann Wolfgang von Goethe|George Orwell|Elsa Morante
-Chi ha scritto "Il deserto dei Tartari"?|Dino Buzzati|Carlo Emilio Gadda|Alberto Moravia|Johann Wolfgang von Goethe
-Chi ha scritto "I Malavoglia"?|Giovanni Verga|Leonardo Sciascia|Carlo Levi|Herman Melville
-Chi ha scritto "Cuore"?|Edmondo De Amicis|Giovanni Verga|Milan Kundera|Michail Bulgakov
-Chi ha scritto "L'Orlando furioso"?|Ludovico Ariosto|Alexandre Dumas|Michail Bulgakov|J. K. Rowling
-Chi ha scritto "La Gerusalemme liberata"?|Torquato Tasso|Natalia Ginzburg|Milan Kundera|Lev Tolstoj
-Chi ha scritto "Il giardino dei Finzi-Contini"?|Giorgio Bassani|Dino Buzzati|Daniel Defoe|Boris Pasternak
-Chi ha scritto "La Storia"?|Elsa Morante|Cesare Pavese|William Shakespeare|J. R. R. Tolkien
-Chi ha scritto "Lessico famigliare"?|Natalia Ginzburg|Virgilio|Hermann Hesse|Gabriel García Márquez
-Chi ha scritto "L'amica geniale"?|Elena Ferrante|Gustave Flaubert|Charlotte Brontë|Mary Shelley
-Chi ha scritto "Gomorra"?|Roberto Saviano|Thomas Mann|Joseph Conrad|Jane Austen
-Chi ha scritto "Io non ho paura"?|Niccolò Ammaniti|Dan Brown|Natalia Ginzburg|Mark Twain
-Chi ha scritto "Il birraio di Preston"?|Andrea Camilleri|James Joyce|Vladimir Nabokov|Hermann Hesse
-Chi ha scritto "Gli indifferenti"?|Alberto Moravia|Franz Kafka|J. D. Salinger|Elena Ferrante
-Chi ha scritto "La luna e i falò"?|Cesare Pavese|Nikolaj Gogol'|Roberto Saviano|Victor Hugo
-Chi ha scritto "Il giorno della civetta"?|Leonardo Sciascia|Hermann Hesse|Cesare Pavese|Francis Scott Fitzgerald
-Chi ha scritto "Cristo si è fermato a Eboli"?|Carlo Levi|John Steinbeck|Hermann Hesse|Mary Shelley
-Chi ha scritto "Quer pasticciaccio brutto de via Merulana"?|Carlo Emilio Gadda|Boris Pasternak|Vladimir Nabokov|Albert Camus
-Chi ha scritto "Le confessioni di un italiano"?|Ippolito Nievo|Milan Kundera|Jules Verne|Mary Shelley
-Chi ha scritto "Canne al vento"?|Grazia Deledda|Lev Tolstoj|Ludovico Ariosto|Jonathan Swift
-Chi ha scritto "Alla ricerca del tempo perduto"?|Marcel Proust|Margaret Mitchell|J. R. R. Tolkien|Milan Kundera
-Chi ha scritto "Il dottor Živago"?|Boris Pasternak|Carlo Levi|Elsa Morante|J. K. Rowling
-Chi ha scritto "Cuore di tenebra"?|Joseph Conrad|Giovanni Boccaccio|Fëdor Dostoevskij|Mark Twain
-Chi ha scritto "La montagna incantata"?|Thomas Mann|Edmondo De Amicis|Niccolò Ammaniti|Natalia Ginzburg
-Chi ha scritto "Le anime morte"?|Nikolaj Gogol'|J. D. Salinger|Franz Kafka|Elena Ferrante
-Chi ha scritto "L'insostenibile leggerezza dell'essere"?|Milan Kundera|Hans Christian Andersen|Fëdor Dostoevskij|Mark Twain
-Chi ha scritto "Il lupo della steppa"?|Hermann Hesse|Giovanni Boccaccio|Alberto Moravia|Roberto Saviano
-Chi ha scritto "Niente di nuovo sul fronte occidentale"?|Erich Maria Remarque|Bram Stoker|Albert Camus|Robert Louis Stevenson`,
+Chi ha scritto "Iliade"?|Omero|Niccolò Ammaniti|Franz Kafka|Gabriel García Márquez
+Chi ha scritto "Il Signore degli Anelli"?|J. R. R. Tolkien|Dino Buzzati|Dan Brown|Paulo Coelho
+Chi ha scritto "La fattoria degli animali"?|George Orwell|Leonardo Sciascia|Giovanni Boccaccio|Carlo Levi
+Chi ha scritto "Harry Potter e la pietra filosofale"?|J. K. Rowling|Charlotte Brontë|Giovanni Verga|Daniel Defoe
+Chi ha scritto "Eneide"?|Virgilio|Charles Dickens|Jonathan Swift|Charlotte Brontë
+Chi ha scritto "La sirenetta"?|Hans Christian Andersen|Mark Twain|John Steinbeck|Herman Melville
+Chi ha scritto "Il codice da Vinci"?|Dan Brown|J. R. R. Tolkien|Omero|Andrea Camilleri
+Chi ha scritto "I miserabili"?|Victor Hugo|Carlo Levi|James Joyce|Milan Kundera
+Chi ha scritto "I tre moschettieri"?|Alexandre Dumas|Hermann Hesse|Michail Bulgakov|Robert Louis Stevenson
+Chi ha scritto "Lo Hobbit"?|J. R. R. Tolkien|Franz Kafka|Bram Stoker|Cesare Pavese
+Chi ha scritto "Anna Karenina"?|Lev Tolstoj|Giorgio Bassani|Bram Stoker|Franz Kafka
+Chi ha scritto "Delitto e castigo"?|Fëdor Dostoevskij|Elena Ferrante|Carlo Emilio Gadda|Dino Buzzati
+Chi ha scritto "Orgoglio e pregiudizio"?|Jane Austen|Natalia Ginzburg|Mary Shelley|J. K. Rowling
+Chi ha scritto "Robinson Crusoe"?|Daniel Defoe|Erich Maria Remarque|Vladimir Nabokov|Margaret Mitchell
+Chi ha scritto "Guerra e pace"?|Lev Tolstoj|Thomas Mann|Boris Pasternak|Oscar Wilde
+Chi ha scritto "I fratelli Karamazov"?|Fëdor Dostoevskij|Marcel Proust|Carlo Levi|Elena Ferrante
+Chi ha scritto "L'alchimista"?|Paulo Coelho|Jules Verne|Michail Bulgakov|Grazia Deledda
+Chi ha scritto "Il vecchio e il mare"?|Ernest Hemingway|Mark Twain|Samuel Beckett|Niccolò Ammaniti
+Chi ha scritto "Moby Dick"?|Herman Melville|Ippolito Nievo|Victor Hugo|Ludovico Ariosto
+Chi ha scritto "Frankenstein"?|Mary Shelley|Vladimir Nabokov|Dan Brown|Andrea Camilleri
+Chi ha scritto "Il giovane Holden"?|J. D. Salinger|Dan Brown|Vladimir Nabokov|Carlo Emilio Gadda
+Chi ha scritto "Lo straniero"?|Albert Camus|Oscar Wilde|Natalia Ginzburg|Italo Svevo
+Chi ha scritto "Faust"?|Johann Wolfgang von Goethe|Joseph Conrad|Alberto Moravia|William Shakespeare
+Chi ha scritto "L'isola del tesoro"?|Robert Louis Stevenson|Mark Twain|Johann Wolfgang von Goethe|Bram Stoker
+Chi ha scritto "I viaggi di Gulliver"?|Jonathan Swift|Virgilio|James Joyce|Cesare Pavese
+Chi ha scritto "La metamorfosi"?|Franz Kafka|H. G. Wells|Torquato Tasso|George Orwell
+Chi ha scritto "Ulisse"?|James Joyce|Bram Stoker|Milan Kundera|Italo Svevo
+Chi ha scritto "Il grande Gatsby"?|Francis Scott Fitzgerald|Samuel Beckett|Ludovico Ariosto|Elsa Morante
+Chi ha scritto "Oliver Twist"?|Charles Dickens|Gabriel García Márquez|Grazia Deledda|Joseph Conrad
+Chi ha scritto "Il ritratto di Dorian Gray"?|Oscar Wilde|Ernest Hemingway|Victor Hugo|Hans Christian Andersen
+Chi ha scritto "Cime tempestose"?|Emily Brontë|Victor Hugo|Mary Shelley|Torquato Tasso
+Chi ha scritto "Aspettando Godot"?|Samuel Beckett|Elena Ferrante|Italo Calvino|Paulo Coelho
+Chi ha scritto "Il maestro e Margherita"?|Michail Bulgakov|Torquato Tasso|Niccolò Ammaniti|J. R. R. Tolkien
+Chi ha scritto "Il conte di Montecristo"?|Alexandre Dumas|John Steinbeck|Elsa Morante|Paulo Coelho
+Chi ha scritto "Dracula"?|Bram Stoker|John Steinbeck|Elena Ferrante|Omero
+Chi ha scritto "Lolita"?|Vladimir Nabokov|Torquato Tasso|Ludovico Ariosto|Oscar Wilde
+Chi ha scritto "Le avventure di Tom Sawyer"?|Mark Twain|Charlotte Brontë|Elena Ferrante|Gustave Flaubert
+Chi ha scritto "Ventimila leghe sotto i mari"?|Jules Verne|Elena Ferrante|John Steinbeck|Ray Bradbury
+Chi ha scritto "Decameron"?|Giovanni Boccaccio|Erich Maria Remarque|Gustave Flaubert|Fëdor Dostoevskij
+Chi ha scritto "Il processo"?|Franz Kafka|Ludovico Ariosto|Carlo Emilio Gadda|Italo Calvino
+Chi ha scritto "Madame Bovary"?|Gustave Flaubert|Jane Austen|Cesare Pavese|John Steinbeck
+Chi ha scritto "Jane Eyre"?|Charlotte Brontë|Alexandre Dumas|Oscar Wilde|Fëdor Dostoevskij
+Chi ha scritto "Fahrenheit 451"?|Ray Bradbury|Natalia Ginzburg|Alexandre Dumas|James Joyce
+Chi ha scritto "La guerra dei mondi"?|H. G. Wells|Emily Brontë|Thomas Mann|Ernest Hemingway
+Chi ha scritto "Furore"?|John Steinbeck|Edmondo De Amicis|Emily Brontë|Francis Scott Fitzgerald
+Chi ha scritto "Via col vento"?|Margaret Mitchell|Jules Verne|Emily Brontë|Ippolito Nievo
+Chi ha scritto "Siddharta"?|Hermann Hesse|Joseph Conrad|Edmondo De Amicis|Robert Louis Stevenson
+Chi ha scritto "Cent'anni di solitudine"?|Gabriel García Márquez|Giovanni Verga|Jane Austen|J. R. R. Tolkien
+Chi ha scritto "Il barone rampante"?|Italo Calvino|Luigi Pirandello|Ludovico Ariosto|John Steinbeck
+Chi ha scritto "La coscienza di Zeno"?|Italo Svevo|Italo Calvino|Milan Kundera|Johann Wolfgang von Goethe
+Chi ha scritto "Il fu Mattia Pascal"?|Luigi Pirandello|Charlotte Brontë|Leonardo Sciascia|Victor Hugo
+Chi ha scritto "Il deserto dei Tartari"?|Dino Buzzati|Omero|Lev Tolstoj|Charles Dickens
+Chi ha scritto "I Malavoglia"?|Giovanni Verga|Joseph Conrad|Herman Melville|Oscar Wilde
+Chi ha scritto "Cuore"?|Edmondo De Amicis|Cesare Pavese|George Orwell|Elena Ferrante
+Chi ha scritto "L'Orlando furioso"?|Ludovico Ariosto|Carlo Emilio Gadda|Jules Verne|Natalia Ginzburg
+Chi ha scritto "La Gerusalemme liberata"?|Torquato Tasso|Samuel Beckett|Albert Camus|Jonathan Swift
+Chi ha scritto "Il giardino dei Finzi-Contini"?|Giorgio Bassani|Paulo Coelho|Samuel Beckett|Hermann Hesse
+Chi ha scritto "La Storia"?|Elsa Morante|Lev Tolstoj|Fëdor Dostoevskij|Oscar Wilde
+Chi ha scritto "Lessico famigliare"?|Natalia Ginzburg|Robert Louis Stevenson|Boris Pasternak|Roberto Saviano
+Chi ha scritto "L'amica geniale"?|Elena Ferrante|Jules Verne|Daniel Defoe|Charles Dickens
+Chi ha scritto "Gomorra"?|Roberto Saviano|Charles Dickens|Franz Kafka|Italo Svevo
+Chi ha scritto "Io non ho paura"?|Niccolò Ammaniti|Daniel Defoe|Ippolito Nievo|Gustave Flaubert
+Chi ha scritto "Il birraio di Preston"?|Andrea Camilleri|Alexandre Dumas|William Shakespeare|Albert Camus
+Chi ha scritto "Gli indifferenti"?|Alberto Moravia|Charlotte Brontë|J. R. R. Tolkien|Albert Camus
+Chi ha scritto "La luna e i falò"?|Cesare Pavese|Nikolaj Gogol'|Jules Verne|J. R. R. Tolkien
+Chi ha scritto "Il giorno della civetta"?|Leonardo Sciascia|Boris Pasternak|John Steinbeck|Hans Christian Andersen
+Chi ha scritto "Cristo si è fermato a Eboli"?|Carlo Levi|Leonardo Sciascia|Bram Stoker|Johann Wolfgang von Goethe
+Chi ha scritto "Quer pasticciaccio brutto de via Merulana"?|Carlo Emilio Gadda|Leonardo Sciascia|Bram Stoker|Andrea Camilleri
+Chi ha scritto "Le confessioni di un italiano"?|Ippolito Nievo|Edmondo De Amicis|Carlo Levi|Lev Tolstoj
+Chi ha scritto "Canne al vento"?|Grazia Deledda|Italo Svevo|Niccolò Ammaniti|Francis Scott Fitzgerald
+Chi ha scritto "Alla ricerca del tempo perduto"?|Marcel Proust|Andrea Camilleri|Hans Christian Andersen|Thomas Mann
+Chi ha scritto "Il dottor Živago"?|Boris Pasternak|Herman Melville|Gabriel García Márquez|Giorgio Bassani
+Chi ha scritto "Cuore di tenebra"?|Joseph Conrad|Margaret Mitchell|Niccolò Ammaniti|Edmondo De Amicis
+Chi ha scritto "La montagna incantata"?|Thomas Mann|Emily Brontë|Jules Verne|Torquato Tasso
+Chi ha scritto "Le anime morte"?|Nikolaj Gogol'|Virgilio|Italo Calvino|Herman Melville
+Chi ha scritto "L'insostenibile leggerezza dell'essere"?|Milan Kundera|Robert Louis Stevenson|Nikolaj Gogol'|Franz Kafka
+Chi ha scritto "Il lupo della steppa"?|Hermann Hesse|James Joyce|Dino Buzzati|Mark Twain
+Chi ha scritto "Niente di nuovo sul fronte occidentale"?|Erich Maria Remarque|J. D. Salinger|William Shakespeare|Emily Brontë`,
 "Quale opera è sua?":`
-Quale di queste opere è di Dante Alighieri?|Divina Commedia|Myricae|De rerum natura|Notre-Dame de Paris
-Quale di queste opere è di Alessandro Manzoni?|I promessi sposi|Casa di bambola|Il buio oltre la siepe|Amleto
-Quale di queste opere è di William Shakespeare?|Amleto|Il buio oltre la siepe|Madre Coraggio e i suoi figli|Medea
-Quale di queste opere è di Carlo Collodi?|Le avventure di Pinocchio|I fiori del male|Canzoniere|Lettera a un bambino mai nato
-Quale di queste opere è di Agatha Christie?|Assassinio sull'Orient Express|Gita al faro|L'allegria|Notre-Dame de Paris
-Quale di queste opere è di Omero?|Odissea|Gita al faro|Medea|Antologia di Spoon River
-Quale di queste opere è di Giacomo Leopardi?|L'infinito|Canzoniere|Antologia di Spoon River|Il buio oltre la siepe
-Quale di queste opere è di Ugo Foscolo?|Dei sepolcri|Madre Coraggio e i suoi figli|De rerum natura|Il cacciatore di aquiloni
-Quale di queste opere è di Francesco Petrarca?|Canzoniere|L'allegria|I fiori del male|Il piacere
-Quale di queste opere è di Giovanni Pascoli?|Myricae|It|Simposio|Dei sepolcri
-Quale di queste opere è di Gabriele D'Annunzio?|Il piacere|It|Il cacciatore di aquiloni|De rerum natura
-Quale di queste opere è di Giuseppe Ungaretti?|L'allegria|Lettera a un bambino mai nato|L'infinito|Il buio oltre la siepe
-Quale di queste opere è di Eugenio Montale?|Ossi di seppia|Il giardino dei ciliegi|Viaggio al centro della Terra|I promessi sposi
-Quale di queste opere è di Salvatore Quasimodo?|Ed è subito sera|I promessi sposi|La casa degli spiriti|Odissea
-Quale di queste opere è di Stephen King?|It|Myricae|Il cacciatore di aquiloni|I promessi sposi
-Quale di queste opere è di Ernest Hemingway?|Addio alle armi|Il buio oltre la siepe|Gita al faro|L'infinito
-Quale di queste opere è di Molière?|L'avaro|L'allegria|Il piacere|It
-Quale di queste opere è di Sofocle?|Edipo re|De rerum natura|Canzoniere|Il cacciatore di aquiloni
-Quale di queste opere è di Platone?|Simposio|I promessi sposi|Gita al faro|Viaggio al centro della Terra
-Quale di queste opere è di Victor Hugo?|Notre-Dame de Paris|I promessi sposi|Ossi di seppia|Assassinio sull'Orient Express
-Quale di queste opere è di Jules Verne?|Viaggio al centro della Terra|Casa di bambola|Myricae|Medea
-Quale di queste opere è di Khaled Hosseini?|Il cacciatore di aquiloni|Metamorfosi|Il giardino dei ciliegi|La casa degli spiriti
-Quale di queste opere è di Isabel Allende?|La casa degli spiriti|Medea|De rerum natura|Addio alle armi
-Quale di queste opere è di Oriana Fallaci?|Lettera a un bambino mai nato|Edipo re|Divina Commedia|Il cacciatore di aquiloni
-Quale di queste opere è di Harper Lee?|Il buio oltre la siepe|Finzioni|Notre-Dame de Paris|Edipo re
-Quale di queste opere è di Euripide?|Medea|L'infinito|Casa di bambola|Addio alle armi
-Quale di queste opere è di Lucrezio?|De rerum natura|Il piacere|It|Odissea
-Quale di queste opere è di Ovidio?|Metamorfosi|Canzoniere|L'infinito|L'allegria
-Quale di queste opere è di Henrik Ibsen?|Casa di bambola|Notre-Dame de Paris|Odissea|Medea
-Quale di queste opere è di Anton Čechov?|Il giardino dei ciliegi|Dei sepolcri|Antologia di Spoon River|Lettera a un bambino mai nato
-Quale di queste opere è di Edgar Lee Masters?|Antologia di Spoon River|L'allegria|Il giardino dei ciliegi|Le avventure di Pinocchio
-Quale di queste opere è di Charles Baudelaire?|I fiori del male|De rerum natura|Edipo re|Madre Coraggio e i suoi figli
-Quale di queste opere è di Jorge Luis Borges?|Finzioni|It|I fiori del male|L'avaro
-Quale di queste opere è di Virginia Woolf?|Gita al faro|Finzioni|Edipo re|Canzoniere
-Quale di queste opere è di Bertolt Brecht?|Madre Coraggio e i suoi figli|Finzioni|Casa di bambola|Addio alle armi`,
+Quale di queste opere è di Dante Alighieri?|Divina Commedia|Edipo re|Lettera a un bambino mai nato|Metamorfosi
+Quale di queste opere è di Alessandro Manzoni?|I promessi sposi|It|Odissea|Lettera a un bambino mai nato
+Quale di queste opere è di William Shakespeare?|Amleto|I promessi sposi|Simposio|Il buio oltre la siepe
+Quale di queste opere è di Carlo Collodi?|Le avventure di Pinocchio|L'avaro|Medea|Gita al faro
+Quale di queste opere è di Agatha Christie?|Assassinio sull'Orient Express|Gita al faro|Edipo re|Simposio
+Quale di queste opere è di Omero?|Odissea|It|Il piacere|I fiori del male
+Quale di queste opere è di Giacomo Leopardi?|L'infinito|Edipo re|La casa degli spiriti|Viaggio al centro della Terra
+Quale di queste opere è di Ugo Foscolo?|Dei sepolcri|Lettera a un bambino mai nato|L'avaro|Assassinio sull'Orient Express
+Quale di queste opere è di Francesco Petrarca?|Canzoniere|Odissea|L'avaro|L'infinito
+Quale di queste opere è di Giovanni Pascoli?|Myricae|Divina Commedia|Madre Coraggio e i suoi figli|Simposio
+Quale di queste opere è di Gabriele D'Annunzio?|Il piacere|Il buio oltre la siepe|Dei sepolcri|Notre-Dame de Paris
+Quale di queste opere è di Giuseppe Ungaretti?|L'allegria|Antologia di Spoon River|L'infinito|Ed è subito sera
+Quale di queste opere è di Eugenio Montale?|Ossi di seppia|L'avaro|Metamorfosi|Casa di bambola
+Quale di queste opere è di Salvatore Quasimodo?|Ed è subito sera|Addio alle armi|L'allegria|Il piacere
+Quale di queste opere è di Stephen King?|It|Notre-Dame de Paris|L'allegria|Il giardino dei ciliegi
+Quale di queste opere è di Ernest Hemingway?|Addio alle armi|It|Edipo re|Divina Commedia
+Quale di queste opere è di Molière?|L'avaro|Lettera a un bambino mai nato|De rerum natura|Il giardino dei ciliegi
+Quale di queste opere è di Sofocle?|Edipo re|Ed è subito sera|Il cacciatore di aquiloni|Madre Coraggio e i suoi figli
+Quale di queste opere è di Platone?|Simposio|Antologia di Spoon River|Il buio oltre la siepe|I promessi sposi
+Quale di queste opere è di Victor Hugo?|Notre-Dame de Paris|Canzoniere|Il cacciatore di aquiloni|La casa degli spiriti
+Quale di queste opere è di Jules Verne?|Viaggio al centro della Terra|Il buio oltre la siepe|De rerum natura|Addio alle armi
+Quale di queste opere è di Khaled Hosseini?|Il cacciatore di aquiloni|Il giardino dei ciliegi|I fiori del male|Simposio
+Quale di queste opere è di Isabel Allende?|La casa degli spiriti|Odissea|Metamorfosi|Il buio oltre la siepe
+Quale di queste opere è di Oriana Fallaci?|Lettera a un bambino mai nato|La casa degli spiriti|L'infinito|Madre Coraggio e i suoi figli
+Quale di queste opere è di Harper Lee?|Il buio oltre la siepe|Il piacere|Odissea|Casa di bambola
+Quale di queste opere è di Euripide?|Medea|Edipo re|Eneide|Simposio
+Quale di queste opere è di Lucrezio?|De rerum natura|I promessi sposi|Edipo re|I fiori del male
+Quale di queste opere è di Ovidio?|Metamorfosi|Eneide|Odissea|De rerum natura
+Quale di queste opere è di Henrik Ibsen?|Casa di bambola|I fiori del male|Dei sepolcri|L'infinito
+Quale di queste opere è di Anton Čechov?|Il giardino dei ciliegi|Il piacere|Myricae|L'infinito
+Quale di queste opere è di Edgar Lee Masters?|Antologia di Spoon River|I fiori del male|Ossi di seppia|Gita al faro
+Quale di queste opere è di Charles Baudelaire?|I fiori del male|Viaggio al centro della Terra|Notre-Dame de Paris|Amleto
+Quale di queste opere è di Jorge Luis Borges?|Finzioni|Il buio oltre la siepe|Viaggio al centro della Terra|Il giardino dei ciliegi
+Quale di queste opere è di Virginia Woolf?|Gita al faro|I fiori del male|Finzioni|Lettera a un bambino mai nato
+Quale di queste opere è di Bertolt Brecht?|Madre Coraggio e i suoi figli|Il cacciatore di aquiloni|Addio alle armi|Edipo re`,
 "Quadri e pittori":`
-Chi ha dipinto "Notte stellata"?|Vincent van Gogh|Édouard Manet|Sandro Botticelli|Giorgione
-Chi ha dipinto "Il bacio, del 1908"?|Gustav Klimt|Giorgio de Chirico|Caravaggio|Vincent van Gogh
-Chi ha dipinto "L'urlo"?|Edvard Munch|Eugène Delacroix|Gustav Klimt|Salvador Dalí
-Chi ha dipinto "La persistenza della memoria, gli orologi molli"?|Salvador Dalí|Théodore Géricault|Diego Velázquez|Francesco Hayez
-Chi ha dipinto "Primavera, con le tre Grazie"?|Sandro Botticelli|Pieter Bruegel il Vecchio|Kazimir Malevič|Edward Hopper
-Chi ha dipinto "Ragazza con l'orecchino di perla"?|Jan Vermeer|Pieter Bruegel il Vecchio|Jacques-Louis David|Vincent van Gogh
-Chi ha dipinto "Ronda di notte"?|Rembrandt|Claude Monet|Sandro Botticelli|Giorgione
-Chi ha dipinto "Las Meninas"?|Diego Velázquez|Hieronymus Bosch|Édouard Manet|Francesco Hayez
-Chi ha dipinto "La Libertà che guida il popolo"?|Eugène Delacroix|Giorgione|Jacques-Louis David|Andrea Mantegna
-Chi ha dipinto "Impressione. Levar del sole"?|Claude Monet|Tiziano|Jean-Auguste-Dominique Ingres|Jacques-Louis David
-Chi ha dipinto "Dama con l'ermellino"?|Leonardo da Vinci|Tiziano|Umberto Boccioni|Édouard Manet
-Chi ha dipinto "Colazione sull'erba"?|Édouard Manet|Eugène Delacroix|Jacques-Louis David|Francesco Hayez
-Chi ha dipinto "La scuola di Atene"?|Raffaello|Andrea Mantegna|Paolo Veronese|Sandro Botticelli
-Chi ha dipinto "Tondo Doni"?|Michelangelo|Kazimir Malevič|Jan van Eyck|Eugène Delacroix
-Chi ha dipinto "Venere di Urbino"?|Tiziano|Andrea Mantegna|Paolo Veronese|Sandro Botticelli
-Chi ha dipinto "I mangiatori di patate"?|Vincent van Gogh|Rembrandt|Kazimir Malevič|Jean-Auguste-Dominique Ingres
-Chi ha dipinto "Vocazione di san Matteo"?|Caravaggio|Tiziano|René Magritte|Eugène Delacroix
-Chi ha dipinto "Il tradimento delle immagini, "Questa non è una pipa""?|René Magritte|Claude Monet|Umberto Boccioni|Jan Vermeer
-Chi ha dipinto "I nottambuli"?|Edward Hopper|Umberto Boccioni|Edvard Munch|Vincent van Gogh
-Chi ha dipinto "La zattera della Medusa"?|Théodore Géricault|Claude Monet|Jacques-Louis David|Vincent van Gogh
-Chi ha dipinto "La morte di Marat"?|Jacques-Louis David|Andrea Mantegna|Jan van Eyck|Claude Monet
-Chi ha dipinto "Maja desnuda"?|Francisco Goya|René Magritte|Claude Monet|Diego Velázquez
-Chi ha dipinto "Trittico del Giardino delle delizie"?|Hieronymus Bosch|Caravaggio|Pierre-Auguste Renoir|Claude Monet
-Chi ha dipinto "Ritratto dei coniugi Arnolfini"?|Jan van Eyck|Hieronymus Bosch|Vincent van Gogh|Raffaello
-Chi ha dipinto "American Gothic"?|Grant Wood|Leonardo da Vinci|Piero della Francesca|Diego Velázquez
-Chi ha dipinto "Bal au moulin de la Galette"?|Pierre-Auguste Renoir|Grant Wood|Jan Vermeer|Michelangelo
-Chi ha dipinto "La tempesta"?|Giorgione|René Magritte|Tiziano|Paolo Veronese
-Chi ha dipinto "Cristo morto"?|Andrea Mantegna|Paolo Veronese|Gustav Klimt|Jan van Eyck
-Chi ha dipinto "Nozze di Cana, al Louvre"?|Paolo Veronese|Piero della Francesca|Eugène Delacroix|Edvard Munch
-Chi ha dipinto "Cacciatori nella neve"?|Pieter Bruegel il Vecchio|Leonardo da Vinci|Raffaello|Jacques-Louis David
-Chi ha dipinto "Quadrato nero"?|Kazimir Malevič|Piero della Francesca|Édouard Manet|Jacques-Louis David
-Chi ha dipinto "La grande odalisca"?|Jean-Auguste-Dominique Ingres|Paolo Veronese|Andrea Mantegna|Michelangelo
-Chi ha dipinto "Il bacio, del 1859 a Brera"?|Francesco Hayez|Pierre-Auguste Renoir|Giorgione|Jean-Auguste-Dominique Ingres
-Chi ha dipinto "La città che sale"?|Umberto Boccioni|René Magritte|Pierre-Auguste Renoir|Raffaello
-Chi ha dipinto "Le muse inquietanti"?|Giorgio de Chirico|Eugène Delacroix|Pieter Bruegel il Vecchio|Francisco Goya
-Chi ha dipinto "Flagellazione di Cristo"?|Piero della Francesca|Andrea Mantegna|Umberto Boccioni|Pieter Bruegel il Vecchio`,
+Chi ha dipinto "Notte stellata"?|Vincent van Gogh|Francesco Hayez|Tiziano|Edvard Munch
+Chi ha dipinto "Il bacio" del museo del Belvedere di Vienna?|Gustav Klimt|Giorgio de Chirico|Édouard Manet|Umberto Boccioni
+Chi ha dipinto "L'urlo"?|Edvard Munch|Raffaello|Giorgione|Leonardo da Vinci
+Chi ha dipinto "La persistenza della memoria", con gli orologi molli?|Salvador Dalí|Leonardo da Vinci|Umberto Boccioni|Claude Monet
+Chi ha dipinto "Primavera", con le tre Grazie?|Sandro Botticelli|Raffaello|Jacques-Louis David|Piero della Francesca
+Chi ha dipinto "Ragazza con l'orecchino di perla"?|Jan Vermeer|Tiziano|Edvard Munch|Umberto Boccioni
+Chi ha dipinto "Ronda di notte"?|Rembrandt|Jean-Auguste-Dominique Ingres|Piero della Francesca|Giorgio de Chirico
+Chi ha dipinto "Las Meninas"?|Diego Velázquez|Giorgio de Chirico|Pierre-Auguste Renoir|Leonardo da Vinci
+Chi ha dipinto "La Libertà che guida il popolo"?|Eugène Delacroix|Piero della Francesca|Paolo Veronese|René Magritte
+Chi ha dipinto "Impressione. Levar del sole"?|Claude Monet|Tiziano|Sandro Botticelli|Leonardo da Vinci
+Chi ha dipinto "Dama con l'ermellino"?|Leonardo da Vinci|Jan van Eyck|Kazimir Malevič|Grant Wood
+Chi ha dipinto "Colazione sull'erba" del 1863?|Édouard Manet|Rembrandt|Paolo Veronese|Michelangelo
+Chi ha dipinto "La scuola di Atene"?|Raffaello|Edvard Munch|Édouard Manet|Caravaggio
+Chi ha dipinto "Tondo Doni"?|Michelangelo|Edvard Munch|Claude Monet|Théodore Géricault
+Chi ha dipinto "Venere di Urbino"?|Tiziano|Jean-Auguste-Dominique Ingres|Grant Wood|Raffaello
+Chi ha dipinto "I mangiatori di patate"?|Vincent van Gogh|René Magritte|Francisco Goya|Jan van Eyck
+Chi ha dipinto "Vocazione di san Matteo"?|Caravaggio|Giorgione|Francesco Hayez|Giorgio de Chirico
+Chi ha dipinto "Il tradimento delle immagini", con la scritta sulla pipa?|René Magritte|Umberto Boccioni|Edward Hopper|Claude Monet
+Chi ha dipinto "I nottambuli"?|Edward Hopper|Hieronymus Bosch|Caravaggio|Jean-Auguste-Dominique Ingres
+Chi ha dipinto "La zattera della Medusa"?|Théodore Géricault|Rembrandt|Caravaggio|Pieter Bruegel il Vecchio
+Chi ha dipinto "La morte di Marat"?|Jacques-Louis David|Raffaello|Salvador Dalí|Michelangelo
+Chi ha dipinto "Maja desnuda"?|Francisco Goya|René Magritte|Jacques-Louis David|Jan van Eyck
+Chi ha dipinto "Trittico del Giardino delle delizie"?|Hieronymus Bosch|Giorgio de Chirico|Paolo Veronese|Grant Wood
+Chi ha dipinto "Ritratto dei coniugi Arnolfini"?|Jan van Eyck|Jacques-Louis David|Vincent van Gogh|Leonardo da Vinci
+Chi ha dipinto "American Gothic"?|Grant Wood|Claude Monet|Giorgione|Tiziano
+Chi ha dipinto "Bal au moulin de la Galette"?|Pierre-Auguste Renoir|Leonardo da Vinci|Théodore Géricault|Kazimir Malevič
+Chi ha dipinto "La tempesta"?|Giorgione|Gustav Klimt|Edward Hopper|Umberto Boccioni
+Chi ha dipinto "Cristo morto", conservato a Brera?|Andrea Mantegna|Rembrandt|Gustav Klimt|René Magritte
+Chi ha dipinto "Nozze di Cana", oggi al Louvre?|Paolo Veronese|Hieronymus Bosch|Sandro Botticelli|Edvard Munch
+Chi ha dipinto "Cacciatori nella neve"?|Pieter Bruegel il Vecchio|Piero della Francesca|Giorgione|Pierre-Auguste Renoir
+Chi ha dipinto "Quadrato nero"?|Kazimir Malevič|Umberto Boccioni|Jan van Eyck|Andrea Mantegna
+Chi ha dipinto "La grande odalisca"?|Jean-Auguste-Dominique Ingres|Paolo Veronese|Edvard Munch|Leonardo da Vinci
+Chi ha dipinto "Il bacio" del 1859, conservato a Brera?|Francesco Hayez|Caravaggio|Vincent van Gogh|Francisco Goya
+Chi ha dipinto "La città che sale"?|Umberto Boccioni|Leonardo da Vinci|Giorgione|Kazimir Malevič
+Chi ha dipinto "Le muse inquietanti"?|Giorgio de Chirico|Jan van Eyck|Édouard Manet|René Magritte
+Chi ha dipinto "Flagellazione di Cristo", conservata a Urbino?|Piero della Francesca|Jacques-Louis David|Edvard Munch|Jan van Eyck`,
 "Dove si trova?":`
-In quale città si trova il Museo del Louvre?|Parigi|Palermo|Brescia|Venezia
-In quale città si trova la Galleria degli Uffizi?|Firenze|Padova|Brescia|Napoli
-In quale città si trova la Pinacoteca di Brera?|Milano|Padova|Brescia|Venezia
-In quale città si trova il David di Michelangelo?|Firenze|San Pietroburgo|Parigi|Brescia
-In quale città si trova il Museo del Prado?|Madrid|Milano|Venezia|Napoli
-In quale città si trova il British Museum?|Londra|Venezia|Brescia|San Pietroburgo
-In quale città si trova l'Ermitage?|San Pietroburgo|Palermo|Napoli|Mantova
-In quale città si trova il MoMA?|New York|Bilbao|Palermo|Parigi
-In quale città si trova il Rijksmuseum?|Amsterdam|Ravenna|New York|Napoli
-In quale città si trova la Cappella degli Scrovegni di Giotto?|Padova|Madrid|Torino|Mantova
-In quale città si trova il Museo Egizio più importante d'Italia?|Torino|San Pietroburgo|Brescia|Parigi
-In quale città si trova il Cenacolo di Leonardo?|Milano|Firenze|Reggio Calabria|Madrid
-In quale città si trova il Teatro alla Scala?|Milano|Napoli|Madrid|Reggio Calabria
-In quale città si trova il Teatro La Fenice?|Venezia|New York|Brescia|Torino
-In quale città si trova il Teatro San Carlo?|Napoli|Torino|Firenze|Ravenna
-In quale città si trova la Basilica di San Vitale con i mosaici?|Ravenna|Bilbao|Padova|Mantova
-In quale città si trova il Museo di Capodimonte?|Napoli|Firenze|Reggio Calabria|New York
-In quale città si trova il Museo di Santa Giulia?|Brescia|Palermo|Padova|Bilbao
-In quale città si trova il Teatro Massimo?|Palermo|Bilbao|Torino|Amsterdam
-In quale città si trova i Bronzi di Riace?|Reggio Calabria|Torino|Madrid|Padova
-In quale città si trova il Palazzo Te?|Mantova|Palermo|Milano|Madrid
-In quale città si trova il Guggenheim di Frank Gehry?|Bilbao|Milano|Londra|Firenze
-In quale città si trova la Pinacoteca Tosio Martinengo?|Brescia|Bilbao|Ravenna|Amsterdam
-In quale città si trova la Camera degli Sposi del Mantegna?|Mantova|Palermo|Brescia|Napoli
-In quale città si trova la Galleria dell'Accademia con Giorgione e Tiziano?|Venezia|Madrid|Bilbao|Torino`,
+In quale città si trova il Museo del Louvre?|Parigi|New York|Firenze|San Pietroburgo
+In quale città si trova la Galleria degli Uffizi?|Firenze|Madrid|Londra|Reggio Calabria
+In quale città si trova la Pinacoteca di Brera?|Milano|Bilbao|Palermo|Londra
+In quale città si trova il David di Michelangelo?|Firenze|San Pietroburgo|Brescia|Amsterdam
+In quale città si trova il Museo del Prado?|Madrid|New York|Parigi|Milano
+In quale città si trova il British Museum?|Londra|San Pietroburgo|Milano|Napoli
+In quale città si trova l'Ermitage?|San Pietroburgo|Firenze|Bilbao|Venezia
+In quale città si trova il MoMA?|New York|Napoli|Torino|Brescia
+In quale città si trova il Rijksmuseum?|Amsterdam|Brescia|Torino|New York
+In quale città si trova la Cappella degli Scrovegni di Giotto?|Padova|Londra|Milano|Venezia
+In quale città si trova il Museo Egizio più importante d'Italia?|Torino|Madrid|Milano|Napoli
+In quale città si trova il Cenacolo di Leonardo?|Milano|Napoli|Parigi|Palermo
+In quale città si trova il Teatro alla Scala?|Milano|Parigi|New York|Madrid
+In quale città si trova il Teatro La Fenice?|Venezia|Napoli|Palermo|Amsterdam
+In quale città si trova il Teatro San Carlo?|Napoli|Bilbao|Reggio Calabria|Madrid
+In quale città si trova la Basilica di San Vitale con i mosaici?|Ravenna|Brescia|Londra|Venezia
+In quale città si trova il Museo di Capodimonte?|Napoli|Firenze|Parigi|Madrid
+In quale città si trova il Museo di Santa Giulia?|Brescia|Amsterdam|New York|Milano
+In quale città si trova il Teatro Massimo?|Palermo|Ravenna|Venezia|Parigi
+In quale città si trova i Bronzi di Riace?|Reggio Calabria|Madrid|Ravenna|San Pietroburgo
+In quale città si trova il Palazzo Te?|Mantova|Reggio Calabria|Bilbao|Amsterdam
+In quale città si trova il Guggenheim di Frank Gehry?|Bilbao|Madrid|Firenze|Mantova
+In quale città si trova la Pinacoteca Tosio Martinengo?|Brescia|Firenze|Palermo|Napoli
+In quale città si trova la Camera degli Sposi del Mantegna?|Mantova|New York|Madrid|Venezia
+In quale città si trova la Galleria dell'Accademia con Giorgione e Tiziano?|Venezia|Amsterdam|Firenze|Torino`,
 "Dèi, eroi e miti":`
-Nella mitologia, chi è la dea greca dell'amore?|Afrodite|Atena|Efesto|Icaro
-Nella mitologia, chi è il dio greco del mare?|Poseidone|Prometeo|Ulisse|Atlante
-Nella mitologia, chi è la dea greca della saggezza?|Atena|Atlante|Loki|Icaro
-Nella mitologia, chi è il messaggero degli dèi greci?|Ermes|Loki|Circe|Orfeo
-Nella mitologia, chi è l'eroe che tornò a Itaca?|Ulisse|Odino|Orfeo|Atlante
-Nella mitologia, chi è il dio greco del vino?|Dioniso|Poseidone|Sisifo|Afrodite
-Nella mitologia, chi è la dea greca della caccia?|Artemide|Loki|Narciso|Aracne
-Nella mitologia, chi è il dio greco della guerra?|Ares|Prometeo|Loki|Era
-Nella mitologia, chi è il dio fabbro dei Greci?|Efesto|Thor|Atena|Ade
-Nella mitologia, chi è il dio greco dei morti?|Ade|Orfeo|Penelope|Artemide
-Nella mitologia, chi è la moglie di Zeus?|Era|Ulisse|Ade|Circe
-Nella mitologia, chi è la maga che trasformò i compagni di Ulisse in maiali?|Circe|Icaro|Perseo|Artemide
-Nella mitologia, chi è il titano che rubò il fuoco agli dèi?|Prometeo|Orfeo|Odino|Thor
-Nella mitologia, chi è il giovane innamorato della propria immagine?|Narciso|Perseo|Sisifo|Ulisse
-Nella mitologia, chi è l'uomo che volò troppo vicino al Sole?|Icaro|Era|Ermes|Orfeo
-Nella mitologia, chi è il titano che regge il cielo?|Atlante|Circe|Ares|Odino
-Nella mitologia, chi è il dio nordico del tuono?|Thor|Sisifo|Loki|Atlante
-Nella mitologia, chi è il padre degli dèi nordici?|Odino|Efesto|Narciso|Ulisse
-Nella mitologia, chi è il poeta che scese nell'Ade per Euridice?|Orfeo|Loki|Poseidone|Ermes
-Nella mitologia, chi è l'uomo condannato a spingere un masso?|Sisifo|Ermes|Ade|Prometeo
-Nella mitologia, chi è la tessitrice trasformata in ragno?|Aracne|Arianna|Thor|Loki
-Nella mitologia, chi è la moglie fedele di Ulisse?|Penelope|Artemide|Afrodite|Prometeo
-Nella mitologia, chi è l'eroe che uccise Medusa?|Perseo|Ares|Era|Ade
-Nella mitologia, chi è la principessa che aiutò Teseo con il filo?|Arianna|Thor|Atena|Ermes
-Nella mitologia, chi è il dio nordico dell'inganno?|Loki|Thor|Circe|Atena`}},
+Nella mitologia, chi è la dea greca dell'amore?|Afrodite|Dioniso|Sisifo|Icaro
+Nella mitologia, chi è il dio greco del mare?|Poseidone|Circe|Thor|Era
+Nella mitologia, chi è la dea greca della saggezza?|Atena|Artemide|Prometeo|Dioniso
+Nella mitologia, chi è il messaggero degli dèi greci?|Ermes|Penelope|Atlante|Era
+Nella mitologia, chi è l'eroe che tornò a Itaca?|Ulisse|Efesto|Loki|Dioniso
+Nella mitologia, chi è il dio greco del vino?|Dioniso|Ares|Icaro|Prometeo
+Nella mitologia, chi è la dea greca della caccia?|Artemide|Era|Sisifo|Narciso
+Nella mitologia, chi è il dio greco della guerra?|Ares|Loki|Thor|Ulisse
+Nella mitologia, chi è il dio fabbro dei Greci?|Efesto|Icaro|Ade|Era
+Nella mitologia, chi è il dio greco dei morti?|Ade|Era|Poseidone|Prometeo
+Nella mitologia, chi è la moglie di Zeus?|Era|Odino|Ade|Icaro
+Nella mitologia, chi è la maga che trasformò i compagni di Ulisse in maiali?|Circe|Prometeo|Ade|Loki
+Nella mitologia, chi è il titano che rubò il fuoco agli dèi?|Prometeo|Thor|Ares|Atena
+Nella mitologia, chi è il giovane innamorato della propria immagine?|Narciso|Sisifo|Artemide|Dioniso
+Nella mitologia, chi è l'uomo che volò troppo vicino al Sole?|Icaro|Perseo|Efesto|Atena
+Nella mitologia, chi è il titano che regge il cielo?|Atlante|Poseidone|Icaro|Ares
+Nella mitologia, chi è il dio nordico del tuono?|Thor|Artemide|Prometeo|Ermes
+Nella mitologia, chi è il padre degli dèi nordici?|Odino|Penelope|Icaro|Ares
+Nella mitologia, chi è il poeta che scese nell'Ade per Euridice?|Orfeo|Icaro|Ares|Circe
+Nella mitologia, chi è l'uomo condannato a spingere un masso?|Sisifo|Thor|Loki|Ade
+Nella mitologia, chi è la tessitrice trasformata in ragno?|Aracne|Ares|Sisifo|Circe
+Nella mitologia, chi è la moglie fedele di Ulisse?|Penelope|Orfeo|Loki|Odino
+Nella mitologia, chi è l'eroe che uccise Medusa?|Perseo|Era|Ulisse|Ade
+Nella mitologia, chi è la principessa che aiutò Teseo con il filo?|Arianna|Sisifo|Ulisse|Loki
+Nella mitologia, chi è il dio nordico dell'inganno?|Loki|Dioniso|Icaro|Ade`}},
 
 {cat:"Cucina", ico:"🍝", temi:{
 "Cucina regionale":`
@@ -2738,206 +2740,211 @@ Quale città dà il nome all'aceto balsamico tradizionale, insieme a Reggio Emil
 Da che cosa si ricava l'agar-agar?|Alghe|Ossa|Mais|Patate
 Quale riso veronese ha il marchio IGP?|Vialone nano|Carnaroli|Arborio|Basmati`,
 "Piatti dal mondo":`
-Di quale Paese è tipico questo piatto o prodotto: tacos?|Messico|Turchia|Etiopia|Ucraina
-Di quale Paese è tipico questo piatto o prodotto: pizza?|Italia|Polonia|Nigeria|Svizzera
-Di quale Paese è tipico questo piatto o prodotto: ramen?|Giappone|Messico|Venezuela|Austria
-Di quale Paese è tipico questo piatto o prodotto: crêpe?|Francia|Thailandia|Italia|Vietnam
-Di quale Paese è tipico questo piatto o prodotto: couscous?|Marocco|Scozia|Perù|Uzbekistan
-Di quale Paese è tipico questo piatto o prodotto: hamburger nella versione da fast food?|Stati Uniti|Grecia|Scozia|Germania
-Di quale Paese è tipico questo piatto o prodotto: fish and chips?|Regno Unito|Turchia|Thailandia|Spagna
-Di quale Paese è tipico questo piatto o prodotto: crauti con würstel?|Germania|Vietnam|Polonia|Brasile
-Di quale Paese è tipico questo piatto o prodotto: kebab döner?|Turchia|Giappone|Cina|Thailandia
-Di quale Paese è tipico questo piatto o prodotto: gazpacho?|Spagna|Portogallo|Polonia|Sudafrica
-Di quale Paese è tipico questo piatto o prodotto: feta?|Grecia|Cina|Canada|Francia
-Di quale Paese è tipico questo piatto o prodotto: tzatziki?|Grecia|Indonesia|Corea del Sud|India
-Di quale Paese è tipico questo piatto o prodotto: pad thai?|Thailandia|Paesi Bassi|Bosnia ed Erzegovina|Svizzera
-Di quale Paese è tipico questo piatto o prodotto: kimchi?|Corea del Sud|Belgio|Libano|India
-Di quale Paese è tipico questo piatto o prodotto: bibimbap?|Corea del Sud|Svezia|Vietnam|Marocco
-Di quale Paese è tipico questo piatto o prodotto: borsch?|Ucraina|Italia|Vietnam|Malaysia
-Di quale Paese è tipico questo piatto o prodotto: pierogi?|Polonia|Messico|Venezuela|Spagna
-Di quale Paese è tipico questo piatto o prodotto: goulash?|Ungheria|Svezia|Paesi Bassi|Venezuela
-Di quale Paese è tipico questo piatto o prodotto: wiener schnitzel?|Austria|Paesi Bassi|Danimarca|Brasile
-Di quale Paese è tipico questo piatto o prodotto: strudel di mele viennese?|Austria|Venezuela|Stati Uniti|Marocco
-Di quale Paese è tipico questo piatto o prodotto: fonduta di formaggio?|Svizzera|India|Canada|Grecia
-Di quale Paese è tipico questo piatto o prodotto: rösti?|Svizzera|Brasile|Perù|Ucraina
-Di quale Paese è tipico questo piatto o prodotto: waffle di Bruxelles?|Belgio|Svezia|Malaysia|Turchia
-Di quale Paese è tipico questo piatto o prodotto: stroopwafel?|Paesi Bassi|Svezia|Cina|Belgio
-Di quale Paese è tipico questo piatto o prodotto: gravlax?|Svezia|Scozia|Paesi Bassi|Stati Uniti
-Di quale Paese è tipico questo piatto o prodotto: polpette köttbullar?|Svezia|Messico|Sudafrica|Malaysia
-Di quale Paese è tipico questo piatto o prodotto: smørrebrød?|Danimarca|Malaysia|Turchia|Nigeria
-Di quale Paese è tipico questo piatto o prodotto: haggis?|Scozia|Grecia|Marocco|Georgia
-Di quale Paese è tipico questo piatto o prodotto: ceviche?|Perù|Belgio|Malaysia|Cina
-Di quale Paese è tipico questo piatto o prodotto: empanadas e asado?|Argentina|Portogallo|Brasile|Polonia
-Di quale Paese è tipico questo piatto o prodotto: feijoada?|Brasile|Ucraina|Germania|Turchia
-Di quale Paese è tipico questo piatto o prodotto: arepas?|Venezuela|Malaysia|Svizzera|Spagna
-Di quale Paese è tipico questo piatto o prodotto: poutine?|Canada|Thailandia|Spagna|Marocco
-Di quale Paese è tipico questo piatto o prodotto: pastéis de nata?|Portogallo|India|Italia|Nigeria
-Di quale Paese è tipico questo piatto o prodotto: baccalà à brás?|Portogallo|Cina|Bosnia ed Erzegovina|Canada
-Di quale Paese è tipico questo piatto o prodotto: tempura?|Giappone|India|Islanda|Portogallo
-Di quale Paese è tipico questo piatto o prodotto: mochi?|Giappone|Libano|Nuova Zelanda|Thailandia
-Di quale Paese è tipico questo piatto o prodotto: involtini primavera?|Cina|Islanda|Stati Uniti|Austria
-Di quale Paese è tipico questo piatto o prodotto: anatra laccata?|Cina|Uzbekistan|Belgio|Libano
-Di quale Paese è tipico questo piatto o prodotto: samosa?|India|Francia|Islanda|Belgio
-Di quale Paese è tipico questo piatto o prodotto: pollo tikka?|India|Grecia|Francia|Indonesia
-Di quale Paese è tipico questo piatto o prodotto: phở?|Vietnam|Perù|Francia|Germania
-Di quale Paese è tipico questo piatto o prodotto: nasi goreng?|Indonesia|Libano|India|Svizzera
-Di quale Paese è tipico questo piatto o prodotto: tajine?|Marocco|Etiopia|Libano|Svezia
-Di quale Paese è tipico questo piatto o prodotto: injera?|Etiopia|Canada|Francia|Stati Uniti
-Di quale Paese è tipico questo piatto o prodotto: hummus e tabbouleh?|Libano|Italia|Sudafrica|Francia
-Di quale Paese è tipico questo piatto o prodotto: moussaka?|Grecia|Vietnam|Malaysia|Etiopia
-Di quale Paese è tipico questo piatto o prodotto: pavlova?|Nuova Zelanda|Svezia|Indonesia|Italia
-Di quale Paese è tipico questo piatto o prodotto: quiche lorraine?|Francia|India|Belgio|Sudafrica
-Di quale Paese è tipico questo piatto o prodotto: ratatouille?|Francia|Italia|Turchia|Georgia
-Di quale Paese è tipico questo piatto o prodotto: bobotie?|Sudafrica|Italia|Indonesia|Messico
-Di quale Paese è tipico questo piatto o prodotto: pão de queijo?|Brasile|Bosnia ed Erzegovina|Germania|Marocco
-Di quale Paese è tipico questo piatto o prodotto: khachapuri?|Georgia|Vietnam|Turchia|Paesi Bassi
-Di quale Paese è tipico questo piatto o prodotto: ćevapčići?|Bosnia ed Erzegovina|Francia|Messico|Austria
-Di quale Paese è tipico questo piatto o prodotto: skyr?|Islanda|Georgia|Bosnia ed Erzegovina|Italia
-Di quale Paese è tipico questo piatto o prodotto: plov?|Uzbekistan|Polonia|India|Indonesia
-Di quale Paese è tipico questo piatto o prodotto: jollof rice?|Nigeria|Grecia|Francia|Regno Unito
-Di quale Paese è tipico questo piatto o prodotto: lángos?|Ungheria|Italia|Nigeria|Grecia
-Di quale Paese è tipico questo piatto o prodotto: laksa?|Malaysia|Austria|Nigeria|Ungheria
-Di quale Paese è tipico questo piatto o prodotto: bacalhau com natas?|Portogallo|Etiopia|Cina|Ungheria`,
+Di quale Paese è tipico questo piatto o prodotto: tacos?|Messico|Uzbekistan|Corea del Sud|Spagna
+Di quale Paese è tipico questo piatto o prodotto: pizza?|Italia|Francia|Portogallo|Regno Unito
+Di quale Paese è tipico questo piatto o prodotto: ramen?|Giappone|Sudafrica|Stati Uniti|Portogallo
+Di quale Paese è tipico questo piatto o prodotto: crêpe?|Francia|Vietnam|Argentina|Belgio
+Di quale Paese è tipico questo piatto o prodotto: couscous?|Marocco|Italia|Corea del Sud|Paesi Bassi
+Di quale Paese è tipico questo piatto o prodotto: hamburger da fast food?|Stati Uniti|Scozia|Perù|Islanda
+Di quale Paese è tipico questo piatto o prodotto: fish and chips?|Regno Unito|Svezia|Argentina|Bosnia ed Erzegovina
+Di quale Paese è tipico questo piatto o prodotto: crauti con würstel?|Germania|Italia|Spagna|Perù
+Di quale Paese è tipico questo piatto o prodotto: kebab döner?|Turchia|Bosnia ed Erzegovina|Stati Uniti|Svizzera
+Di quale Paese è tipico questo piatto o prodotto: gazpacho?|Spagna|Marocco|Giappone|Vietnam
+Di quale Paese è tipico questo piatto o prodotto: pad thai?|Thailandia|Canada|Giappone|Islanda
+Di quale Paese è tipico questo piatto o prodotto: kimchi?|Corea del Sud|Bosnia ed Erzegovina|Sudafrica|Argentina
+Di quale Paese è tipico questo piatto o prodotto: bibimbap?|Corea del Sud|Svizzera|Uzbekistan|Svezia
+Di quale Paese è tipico questo piatto o prodotto: pierogi?|Polonia|India|Belgio|Austria
+Di quale Paese è tipico questo piatto o prodotto: goulash?|Ungheria|Islanda|Marocco|Portogallo
+Di quale Paese è tipico questo piatto o prodotto: wiener schnitzel?|Austria|Sudafrica|Stati Uniti|Corea del Sud
+Di quale Paese è tipico questo piatto o prodotto: strudel di mele viennese?|Austria|Polonia|Canada|Belgio
+Di quale Paese è tipico questo piatto o prodotto: rösti?|Svizzera|Polonia|Germania|Brasile
+Di quale Paese è tipico questo piatto o prodotto: waffle di Bruxelles?|Belgio|Turchia|Islanda|Corea del Sud
+Di quale Paese è tipico questo piatto o prodotto: stroopwafel?|Paesi Bassi|Etiopia|Portogallo|Polonia
+Di quale Paese è tipico questo piatto o prodotto: polpette köttbullar?|Svezia|Spagna|Brasile|Austria
+Di quale Paese è tipico questo piatto o prodotto: smørrebrød?|Danimarca|Brasile|Marocco|Vietnam
+Di quale Paese è tipico questo piatto o prodotto: haggis?|Scozia|Irlanda|Francia|Svezia
+Di quale Paese è tipico questo piatto o prodotto: ceviche?|Perù|Corea del Sud|Austria|Spagna
+Di quale Paese è tipico questo piatto o prodotto: empanadas e asado?|Argentina|Perù|Canada|Brasile
+Di quale Paese è tipico questo piatto o prodotto: poutine?|Canada|Brasile|Belgio|Stati Uniti
+Di quale Paese è tipico questo piatto o prodotto: pastéis de nata?|Portogallo|Turchia|Argentina|Bosnia ed Erzegovina
+Di quale Paese è tipico questo piatto o prodotto: baccalà à brás?|Portogallo|Spagna|Svizzera|Austria
+Di quale Paese è tipico questo piatto o prodotto: tempura?|Giappone|Austria|Perù|Brasile
+Di quale Paese è tipico questo piatto o prodotto: mochi?|Giappone|Danimarca|Francia|Portogallo
+Di quale Paese è tipico questo piatto o prodotto: anatra laccata?|Cina|Stati Uniti|Argentina|Marocco
+Di quale Paese è tipico questo piatto o prodotto: samosa?|India|Cina|Vietnam|Paesi Bassi
+Di quale Paese è tipico questo piatto o prodotto: pollo tikka?|India|Austria|Marocco|Thailandia
+Di quale Paese è tipico questo piatto o prodotto: phở?|Vietnam|Brasile|Messico|Bosnia ed Erzegovina
+Di quale Paese è tipico questo piatto o prodotto: tajine?|Marocco|Scozia|Danimarca|Etiopia
+Di quale Paese è tipico questo piatto o prodotto: injera?|Etiopia|Svizzera|Bosnia ed Erzegovina|Canada
+Di quale Paese è tipico questo piatto o prodotto: quiche lorraine?|Francia|Corea del Sud|Giappone|Marocco
+Di quale Paese è tipico questo piatto o prodotto: ratatouille?|Francia|Stati Uniti|India|Thailandia
+Di quale Paese è tipico questo piatto o prodotto: bobotie?|Sudafrica|Bosnia ed Erzegovina|Giappone|Stati Uniti
+Di quale Paese è tipico questo piatto o prodotto: pão de queijo?|Brasile|Etiopia|Messico|Georgia
+Di quale Paese è tipico questo piatto o prodotto: khachapuri?|Georgia|Uzbekistan|Sudafrica|Messico
+Di quale Paese è tipico questo piatto o prodotto: ćevapčići?|Bosnia ed Erzegovina|Corea del Sud|Scozia|Svizzera
+Di quale Paese è tipico questo piatto o prodotto: skyr?|Islanda|Scozia|Portogallo|Italia
+Di quale Paese è tipico questo piatto o prodotto: plov?|Uzbekistan|Belgio|Vietnam|Brasile
+Di quale Paese è tipico questo piatto o prodotto: lángos?|Ungheria|Danimarca|Marocco|Perù
+Di quale Paese è tipico questo piatto o prodotto: bacalhau com natas?|Portogallo|Danimarca|Scozia|India`,
 "Specialità d'Italia":`
-Di quale regione è tipica questa specialità: sfogliatella?|Campania|Lazio|Valle d'Aosta|Puglia
-Di quale regione è tipica questa specialità: arancini o arancine?|Sicilia|Valle d'Aosta|Umbria|Abruzzo
-Di quale regione è tipica questa specialità: carbonara?|Lazio|Puglia|Sardegna|Friuli-Venezia Giulia
-Di quale regione è tipica questa specialità: tortellini?|Emilia-Romagna|Liguria|Trentino-Alto Adige|Piemonte
-Di quale regione è tipica questa specialità: bistecca alla fiorentina?|Toscana|Emilia-Romagna|Molise|Veneto
-Di quale regione è tipica questa specialità: polenta taragna?|Lombardia|Toscana|Friuli-Venezia Giulia|Basilicata
-Di quale regione è tipica questa specialità: focaccia di Recco?|Liguria|Trentino-Alto Adige|Abruzzo|Lazio
-Di quale regione è tipica questa specialità: canederli?|Trentino-Alto Adige|Marche|Piemonte|Umbria
-Di quale regione è tipica questa specialità: casoncelli?|Lombardia|Liguria|Abruzzo|Campania
-Di quale regione è tipica questa specialità: spiedo bresciano?|Lombardia|Sicilia|Valle d'Aosta|Toscana
-Di quale regione è tipica questa specialità: bagna cauda?|Piemonte|Veneto|Campania|Sardegna
-Di quale regione è tipica questa specialità: vitello tonnato?|Piemonte|Sardegna|Puglia|Valle d'Aosta
-Di quale regione è tipica questa specialità: risi e bisi?|Veneto|Sicilia|Lombardia|Puglia
-Di quale regione è tipica questa specialità: fegato alla veneziana?|Veneto|Puglia|Piemonte|Toscana
-Di quale regione è tipica questa specialità: frico?|Friuli-Venezia Giulia|Lazio|Emilia-Romagna|Campania
-Di quale regione è tipica questa specialità: gubana?|Friuli-Venezia Giulia|Lazio|Sardegna|Campania
-Di quale regione è tipica questa specialità: farinata di ceci?|Liguria|Abruzzo|Calabria|Umbria
-Di quale regione è tipica questa specialità: piadina?|Emilia-Romagna|Trentino-Alto Adige|Abruzzo|Molise
-Di quale regione è tipica questa specialità: ribollita?|Toscana|Sicilia|Marche|Molise
-Di quale regione è tipica questa specialità: cacciucco?|Toscana|Emilia-Romagna|Lombardia|Molise
-Di quale regione è tipica questa specialità: torta al testo?|Umbria|Campania|Marche|Veneto
-Di quale regione è tipica questa specialità: strangozzi al tartufo?|Umbria|Sicilia|Sardegna|Toscana
-Di quale regione è tipica questa specialità: olive all'ascolana?|Marche|Lombardia|Veneto|Liguria
-Di quale regione è tipica questa specialità: vincisgrassi?|Marche|Valle d'Aosta|Trentino-Alto Adige|Piemonte
-Di quale regione è tipica questa specialità: arrosticini?|Abruzzo|Veneto|Campania|Sicilia
-Di quale regione è tipica questa specialità: confetti di Sulmona?|Abruzzo|Marche|Lazio|Valle d'Aosta
-Di quale regione è tipica questa specialità: cavatelli e caciocavallo di Agnone?|Molise|Emilia-Romagna|Lombardia|Piemonte
-Di quale regione è tipica questa specialità: saltimbocca?|Lazio|Abruzzo|Calabria|Liguria
-Di quale regione è tipica questa specialità: coda alla vaccinara?|Lazio|Campania|Umbria|Abruzzo
-Di quale regione è tipica questa specialità: casatiello?|Campania|Sicilia|Sardegna|Abruzzo
-Di quale regione è tipica questa specialità: gattò di patate?|Campania|Umbria|Emilia-Romagna|Valle d'Aosta
-Di quale regione è tipica questa specialità: focaccia barese?|Puglia|Umbria|Sicilia|Sardegna
-Di quale regione è tipica questa specialità: panzerotti?|Puglia|Basilicata|Sicilia|Abruzzo
-Di quale regione è tipica questa specialità: tiella di riso, patate e cozze?|Puglia|Basilicata|Valle d'Aosta|Liguria
-Di quale regione è tipica questa specialità: peperoni cruschi?|Basilicata|Marche|Umbria|Toscana
-Di quale regione è tipica questa specialità: 'nduja di Spilinga?|Calabria|Veneto|Piemonte|Toscana
-Di quale regione è tipica questa specialità: morzello?|Calabria|Lombardia|Abruzzo|Campania
-Di quale regione è tipica questa specialità: pasta alla Norma?|Sicilia|Lazio|Basilicata|Friuli-Venezia Giulia
-Di quale regione è tipica questa specialità: caponata?|Sicilia|Piemonte|Campania|Lombardia
-Di quale regione è tipica questa specialità: cassata?|Sicilia|Veneto|Lombardia|Abruzzo
-Di quale regione è tipica questa specialità: malloreddus?|Sardegna|Trentino-Alto Adige|Calabria|Umbria
-Di quale regione è tipica questa specialità: culurgiones?|Sardegna|Emilia-Romagna|Valle d'Aosta|Calabria
-Di quale regione è tipica questa specialità: porceddu?|Sardegna|Calabria|Trentino-Alto Adige|Valle d'Aosta
-Di quale regione è tipica questa specialità: carbonade con polenta?|Valle d'Aosta|Lazio|Emilia-Romagna|Veneto
-Di quale regione è tipica questa specialità: zuppa valpellinentze?|Valle d'Aosta|Toscana|Lombardia|Lazio
-Di quale regione è tipica questa specialità: brovada e muset?|Friuli-Venezia Giulia|Molise|Liguria|Puglia
-Di quale regione è tipica questa specialità: pampepato di Terni?|Umbria|Toscana|Piemonte|Abruzzo
-Di quale regione è tipica questa specialità: ciauscolo?|Marche|Lazio|Calabria|Valle d'Aosta
-Di quale regione è tipica questa specialità: pallotte cacio e ove?|Abruzzo|Umbria|Lazio|Basilicata
-Di quale regione è tipica questa specialità: rafanata?|Basilicata|Calabria|Trentino-Alto Adige|Liguria
-Di quale regione è tipica questa specialità: seupa e fontina?|Valle d'Aosta|Basilicata|Puglia|Campania
-Di quale regione è tipica questa specialità: manzo all'olio di Rovato?|Lombardia|Basilicata|Trentino-Alto Adige|Toscana
-Di quale regione è tipica questa specialità: bossolà?|Lombardia|Emilia-Romagna|Umbria|Puglia
-Di quale regione è tipica questa specialità: persicata?|Lombardia|Emilia-Romagna|Calabria|Trentino-Alto Adige`,
+Di quale regione è tipica questa specialità: sfogliatella?|Campania|Puglia|Trentino-Alto Adige|Sicilia
+Di quale regione è tipica questa specialità: arancini o arancine?|Sicilia|Valle d'Aosta|Calabria|Lombardia
+Di quale regione è tipica questa specialità: carbonara?|Lazio|Calabria|Umbria|Lombardia
+Di quale regione è tipica questa specialità: tortellini?|Emilia-Romagna|Molise|Piemonte|Campania
+Di quale regione è tipica questa specialità: bistecca alla fiorentina?|Toscana|Umbria|Sardegna|Calabria
+Di quale regione è tipica questa specialità: polenta taragna?|Lombardia|Puglia|Lazio|Basilicata
+Di quale regione è tipica questa specialità: focaccia di Recco?|Liguria|Calabria|Veneto|Friuli-Venezia Giulia
+Di quale regione è tipica questa specialità: canederli?|Trentino-Alto Adige|Campania|Basilicata|Abruzzo
+Di quale regione è tipica questa specialità: casoncelli?|Lombardia|Campania|Piemonte|Sicilia
+Di quale regione è tipica questa specialità: spiedo bresciano?|Lombardia|Sicilia|Abruzzo|Lazio
+Di quale regione è tipica questa specialità: bagna cauda?|Piemonte|Valle d'Aosta|Emilia-Romagna|Friuli-Venezia Giulia
+Di quale regione è tipica questa specialità: risi e bisi?|Veneto|Toscana|Emilia-Romagna|Trentino-Alto Adige
+Di quale regione è tipica questa specialità: fegato alla veneziana?|Veneto|Lazio|Puglia|Lombardia
+Di quale regione è tipica questa specialità: frico?|Friuli-Venezia Giulia|Marche|Basilicata|Veneto
+Di quale regione è tipica questa specialità: gubana?|Friuli-Venezia Giulia|Trentino-Alto Adige|Valle d'Aosta|Piemonte
+Di quale regione è tipica questa specialità: piadina?|Emilia-Romagna|Puglia|Valle d'Aosta|Lombardia
+Di quale regione è tipica questa specialità: ribollita?|Toscana|Abruzzo|Lazio|Veneto
+Di quale regione è tipica questa specialità: cacciucco?|Toscana|Piemonte|Lombardia|Emilia-Romagna
+Di quale regione è tipica questa specialità: torta al testo?|Umbria|Liguria|Valle d'Aosta|Emilia-Romagna
+Di quale regione è tipica questa specialità: strangozzi al tartufo?|Umbria|Emilia-Romagna|Trentino-Alto Adige|Sicilia
+Di quale regione è tipica questa specialità: olive all'ascolana?|Marche|Campania|Umbria|Calabria
+Di quale regione è tipica questa specialità: vincisgrassi?|Marche|Sicilia|Sardegna|Toscana
+Di quale regione è tipica questa specialità: arrosticini?|Abruzzo|Toscana|Sardegna|Veneto
+Di quale regione è tipica questa specialità: confetti di Sulmona?|Abruzzo|Calabria|Valle d'Aosta|Piemonte
+Di quale regione è tipica questa specialità: cavatelli e caciocavallo di Agnone?|Molise|Valle d'Aosta|Puglia|Liguria
+Di quale regione è tipica questa specialità: saltimbocca alla romana?|Lazio|Lombardia|Piemonte|Sardegna
+Di quale regione è tipica questa specialità: coda alla vaccinara?|Lazio|Piemonte|Basilicata|Trentino-Alto Adige
+Di quale regione è tipica questa specialità: casatiello?|Campania|Lombardia|Trentino-Alto Adige|Emilia-Romagna
+Di quale regione è tipica questa specialità: gattò di patate?|Campania|Calabria|Puglia|Abruzzo
+Di quale regione è tipica questa specialità: focaccia barese?|Puglia|Abruzzo|Liguria|Marche
+Di quale regione è tipica questa specialità: tiella di riso, patate e cozze?|Puglia|Liguria|Piemonte|Trentino-Alto Adige
+Di quale regione è tipica questa specialità: peperoni cruschi?|Basilicata|Lazio|Campania|Puglia
+Di quale regione è tipica questa specialità: 'nduja di Spilinga?|Calabria|Molise|Puglia|Basilicata
+Di quale regione è tipica questa specialità: morzello?|Calabria|Lombardia|Sardegna|Marche
+Di quale regione è tipica questa specialità: pasta alla Norma?|Sicilia|Lazio|Campania|Calabria
+Di quale regione è tipica questa specialità: caponata?|Sicilia|Sardegna|Molise|Lombardia
+Di quale regione è tipica questa specialità: cassata?|Sicilia|Valle d'Aosta|Trentino-Alto Adige|Sardegna
+Di quale regione è tipica questa specialità: malloreddus?|Sardegna|Marche|Puglia|Emilia-Romagna
+Di quale regione è tipica questa specialità: culurgiones?|Sardegna|Basilicata|Lombardia|Marche
+Di quale regione è tipica questa specialità: porceddu?|Sardegna|Emilia-Romagna|Trentino-Alto Adige|Abruzzo
+Di quale regione è tipica questa specialità: carbonade con polenta?|Valle d'Aosta|Molise|Abruzzo|Friuli-Venezia Giulia
+Di quale regione è tipica questa specialità: zuppa valpellinentze?|Valle d'Aosta|Abruzzo|Piemonte|Trentino-Alto Adige
+Di quale regione è tipica questa specialità: brovada e muset?|Friuli-Venezia Giulia|Toscana|Campania|Calabria
+Di quale regione è tipica questa specialità: pampepato di Terni?|Umbria|Molise|Sardegna|Campania
+Di quale regione è tipica questa specialità: ciauscolo?|Marche|Lazio|Sicilia|Lombardia
+Di quale regione è tipica questa specialità: pallotte cacio e ove?|Abruzzo|Emilia-Romagna|Friuli-Venezia Giulia|Sardegna
+Di quale regione è tipica questa specialità: rafanata?|Basilicata|Emilia-Romagna|Friuli-Venezia Giulia|Sicilia
+Di quale regione è tipica questa specialità: manzo all'olio di Rovato?|Lombardia|Calabria|Sicilia|Sardegna
+Di quale regione è tipica questa specialità: bossolà?|Lombardia|Piemonte|Basilicata|Calabria`,
 "Vini d'Italia":`
-Di quale regione è questo vino: Chianti?|Toscana|Campania|Liguria|Emilia-Romagna
-Di quale regione è questo vino: Barolo?|Piemonte|Emilia-Romagna|Sicilia|Lombardia
-Di quale regione è questo vino: Prosecco di Valdobbiadene?|Veneto|Friuli-Venezia Giulia|Toscana|Campania
-Di quale regione è questo vino: Lambrusco di Sorbara?|Emilia-Romagna|Liguria|Lombardia|Calabria
-Di quale regione è questo vino: Franciacorta?|Lombardia|Valle d'Aosta|Piemonte|Sicilia
-Di quale regione è questo vino: Nero d'Avola?|Sicilia|Piemonte|Toscana|Emilia-Romagna
-Di quale regione è questo vino: Brunello di Montalcino?|Toscana|Puglia|Umbria|Marche
-Di quale regione è questo vino: Barbaresco?|Piemonte|Umbria|Lombardia|Sardegna
-Di quale regione è questo vino: Amarone della Valpolicella?|Veneto|Basilicata|Campania|Sicilia
-Di quale regione è questo vino: Bardolino?|Veneto|Lazio|Sardegna|Piemonte
-Di quale regione è questo vino: Soave?|Veneto|Friuli-Venezia Giulia|Sardegna|Marche
-Di quale regione è questo vino: Taurasi?|Campania|Sardegna|Basilicata|Trentino-Alto Adige
-Di quale regione è questo vino: Greco di Tufo?|Campania|Liguria|Basilicata|Piemonte
-Di quale regione è questo vino: Lacryma Christi?|Campania|Emilia-Romagna|Valle d'Aosta|Sicilia
-Di quale regione è questo vino: Primitivo di Manduria?|Puglia|Umbria|Basilicata|Liguria
-Di quale regione è questo vino: Salice Salentino?|Puglia|Sicilia|Friuli-Venezia Giulia|Valle d'Aosta
-Di quale regione è questo vino: Cannonau?|Sardegna|Basilicata|Campania|Liguria
-Di quale regione è questo vino: Vermentino di Gallura?|Sardegna|Basilicata|Valle d'Aosta|Piemonte
-Di quale regione è questo vino: Verdicchio dei Castelli di Jesi?|Marche|Lazio|Veneto|Friuli-Venezia Giulia
-Di quale regione è questo vino: Sagrantino di Montefalco?|Umbria|Lombardia|Friuli-Venezia Giulia|Campania
-Di quale regione è questo vino: Orvieto Classico?|Umbria|Molise|Lombardia|Veneto
-Di quale regione è questo vino: Frascati?|Lazio|Umbria|Sardegna|Veneto
-Di quale regione è questo vino: Aglianico del Vulture?|Basilicata|Emilia-Romagna|Campania|Veneto
-Di quale regione è questo vino: Cirò?|Calabria|Lazio|Veneto|Molise
-Di quale regione è questo vino: Asti Spumante?|Piemonte|Marche|Calabria|Umbria
-Di quale regione è questo vino: Gavi?|Piemonte|Friuli-Venezia Giulia|Valle d'Aosta|Puglia
-Di quale regione è questo vino: Marsala?|Sicilia|Marche|Piemonte|Calabria
-Di quale regione è questo vino: Passito di Pantelleria?|Sicilia|Marche|Piemonte|Campania
-Di quale regione è questo vino: Teroldego Rotaliano?|Trentino-Alto Adige|Lazio|Veneto|Campania
-Di quale regione è questo vino: Lagrein?|Trentino-Alto Adige|Marche|Puglia|Calabria
-Di quale regione è questo vino: Collio Goriziano?|Friuli-Venezia Giulia|Emilia-Romagna|Marche|Puglia
-Di quale regione è questo vino: Ramandolo?|Friuli-Venezia Giulia|Campania|Calabria|Umbria
-Di quale regione è questo vino: Sciacchetrà?|Liguria|Molise|Lazio|Sicilia
-Di quale regione è questo vino: Rossese di Dolceacqua?|Liguria|Sicilia|Trentino-Alto Adige|Puglia
-Di quale regione è questo vino: Tintilia?|Molise|Emilia-Romagna|Veneto|Piemonte
-Di quale regione è questo vino: Sforzato di Valtellina?|Lombardia|Sardegna|Veneto|Emilia-Romagna
-Di quale regione è questo vino: Morellino di Scansano?|Toscana|Umbria|Liguria|Sicilia
-Di quale regione è questo vino: Blanc de Morgex?|Valle d'Aosta|Calabria|Piemonte|Liguria
-Di quale regione è questo vino: Est! Est!! Est!!!?|Lazio|Molise|Lombardia|Campania`,
+Di quale regione è questo vino: Chianti?|Toscana|Sardegna|Marche|Puglia
+Di quale regione è questo vino: Barolo?|Piemonte|Veneto|Campania|Basilicata
+Di quale regione è questo vino: Prosecco di Valdobbiadene?|Veneto|Calabria|Friuli-Venezia Giulia|Umbria
+Di quale regione è questo vino: Lambrusco di Sorbara?|Emilia-Romagna|Trentino-Alto Adige|Puglia|Basilicata
+Di quale regione è questo vino: Franciacorta?|Lombardia|Emilia-Romagna|Piemonte|Molise
+Di quale regione è questo vino: Nero d'Avola?|Sicilia|Liguria|Veneto|Piemonte
+Di quale regione è questo vino: Brunello di Montalcino?|Toscana|Marche|Trentino-Alto Adige|Liguria
+Di quale regione è questo vino: Barbaresco?|Piemonte|Umbria|Marche|Sardegna
+Di quale regione è questo vino: Amarone della Valpolicella?|Veneto|Sardegna|Umbria|Friuli-Venezia Giulia
+Di quale regione è questo vino: Bardolino?|Veneto|Valle d'Aosta|Calabria|Puglia
+Di quale regione è questo vino: Soave?|Veneto|Emilia-Romagna|Piemonte|Puglia
+Di quale regione è questo vino: Taurasi?|Campania|Umbria|Liguria|Sicilia
+Di quale regione è questo vino: Greco di Tufo?|Campania|Valle d'Aosta|Puglia|Basilicata
+Di quale regione è questo vino: Lacryma Christi?|Campania|Valle d'Aosta|Piemonte|Lazio
+Di quale regione è questo vino: Primitivo di Manduria?|Puglia|Emilia-Romagna|Sardegna|Toscana
+Di quale regione è questo vino: Salice Salentino?|Puglia|Piemonte|Veneto|Molise
+Di quale regione è questo vino: Cannonau?|Sardegna|Lombardia|Calabria|Marche
+Di quale regione è questo vino: Vermentino di Gallura?|Sardegna|Basilicata|Toscana|Marche
+Di quale regione è questo vino: Verdicchio dei Castelli di Jesi?|Marche|Basilicata|Campania|Emilia-Romagna
+Di quale regione è questo vino: Sagrantino di Montefalco?|Umbria|Trentino-Alto Adige|Campania|Toscana
+Di quale regione è questo vino: Frascati?|Lazio|Marche|Friuli-Venezia Giulia|Umbria
+Di quale regione è questo vino: Aglianico del Vulture?|Basilicata|Liguria|Sicilia|Veneto
+Di quale regione è questo vino: Cirò?|Calabria|Liguria|Piemonte|Valle d'Aosta
+Di quale regione è questo vino: Asti Spumante?|Piemonte|Trentino-Alto Adige|Campania|Liguria
+Di quale regione è questo vino: Gavi?|Piemonte|Sardegna|Toscana|Lazio
+Di quale regione è questo vino: Marsala?|Sicilia|Friuli-Venezia Giulia|Trentino-Alto Adige|Molise
+Di quale regione è questo vino: Passito di Pantelleria?|Sicilia|Lombardia|Friuli-Venezia Giulia|Calabria
+Di quale regione è questo vino: Teroldego Rotaliano?|Trentino-Alto Adige|Lombardia|Sardegna|Valle d'Aosta
+Di quale regione è questo vino: Lagrein?|Trentino-Alto Adige|Emilia-Romagna|Molise|Friuli-Venezia Giulia
+Di quale regione è questo vino: Collio Goriziano?|Friuli-Venezia Giulia|Sardegna|Lazio|Campania
+Di quale regione è questo vino: Ramandolo?|Friuli-Venezia Giulia|Trentino-Alto Adige|Marche|Umbria
+Di quale regione è questo vino: Sciacchetrà?|Liguria|Valle d'Aosta|Campania|Sicilia
+Di quale regione è questo vino: Rossese di Dolceacqua?|Liguria|Toscana|Basilicata|Emilia-Romagna
+Di quale regione è questo vino: Tintilia?|Molise|Sicilia|Emilia-Romagna|Friuli-Venezia Giulia
+Di quale regione è questo vino: Sforzato di Valtellina?|Lombardia|Piemonte|Sardegna|Umbria
+Di quale regione è questo vino: Morellino di Scansano?|Toscana|Puglia|Campania|Marche
+Di quale regione è questo vino: Blanc de Morgex?|Valle d'Aosta|Marche|Calabria|Emilia-Romagna
+Di quale regione è questo vino: Est! Est!! Est!!!?|Lazio|Trentino-Alto Adige|Puglia|Sardegna`,
 "Formaggi e regioni":`
-Di quale regione è originario questo formaggio: Mozzarella di bufala campana?|Campania|Trentino-Alto Adige|Basilicata|Piemonte
-Di quale regione è originario questo formaggio: Parmigiano Reggiano?|Emilia-Romagna|Friuli-Venezia Giulia|Lombardia|Veneto
-Di quale regione è originario questo formaggio: Gorgonzola?|Lombardia|Trentino-Alto Adige|Sardegna|Basilicata
-Di quale regione è originario questo formaggio: Fiore sardo?|Sardegna|Emilia-Romagna|Friuli-Venezia Giulia|Campania
-Di quale regione è originario questo formaggio: Asiago?|Veneto|Marche|Valle d'Aosta|Friuli-Venezia Giulia
-Di quale regione è originario questo formaggio: Taleggio?|Lombardia|Puglia|Basilicata|Marche
-Di quale regione è originario questo formaggio: Fontina?|Valle d'Aosta|Lombardia|Sardegna|Trentino-Alto Adige
-Di quale regione è originario questo formaggio: Montasio?|Friuli-Venezia Giulia|Emilia-Romagna|Campania|Sardegna
-Di quale regione è originario questo formaggio: Burrata di Andria?|Puglia|Marche|Piemonte|Friuli-Venezia Giulia
-Di quale regione è originario questo formaggio: Ragusano?|Sicilia|Sardegna|Basilicata|Trentino-Alto Adige
-Di quale regione è originario questo formaggio: Castelmagno?|Piemonte|Friuli-Venezia Giulia|Veneto|Trentino-Alto Adige
-Di quale regione è originario questo formaggio: Bitto?|Lombardia|Emilia-Romagna|Veneto|Marche
-Di quale regione è originario questo formaggio: Provolone del Monaco?|Campania|Marche|Piemonte|Trentino-Alto Adige
-Di quale regione è originario questo formaggio: Bagòss?|Lombardia|Campania|Marche|Basilicata
-Di quale regione è originario questo formaggio: Casciotta d'Urbino?|Marche|Lombardia|Sicilia|Emilia-Romagna
-Di quale regione è originario questo formaggio: Puzzone di Moena?|Trentino-Alto Adige|Friuli-Venezia Giulia|Emilia-Romagna|Sicilia
-Di quale regione è originario questo formaggio: Robiola di Roccaverano?|Piemonte|Veneto|Basilicata|Marche
-Di quale regione è originario questo formaggio: Vastedda della valle del Belìce?|Sicilia|Trentino-Alto Adige|Emilia-Romagna|Basilicata
-Di quale regione è originario questo formaggio: Canestrato di Moliterno?|Basilicata|Veneto|Piemonte|Emilia-Romagna
-Di quale regione è originario questo formaggio: Silter?|Lombardia|Campania|Puglia|Marche
-Di quale regione è originario questo formaggio: Formai de Mut?|Lombardia|Sicilia|Piemonte|Veneto
-Di quale regione è originario questo formaggio: Squacquerone?|Emilia-Romagna|Marche|Basilicata|Sicilia
-Di quale regione è originario questo formaggio: Raschera?|Piemonte|Trentino-Alto Adige|Sardegna|Veneto
-Di quale regione è originario questo formaggio: Piacentinu ennese?|Sicilia|Valle d'Aosta|Puglia|Sardegna
-Di quale regione è originario questo formaggio: Conciato romano?|Campania|Puglia|Trentino-Alto Adige|Lombardia`,
+Di quale regione è originario questo formaggio: Mozzarella di bufala campana?|Campania|Veneto|Emilia-Romagna|Valle d'Aosta
+Di quale regione è originario questo formaggio: Parmigiano Reggiano?|Emilia-Romagna|Friuli-Venezia Giulia|Puglia|Sicilia
+Di quale regione è originario questo formaggio: Gorgonzola?|Lombardia|Marche|Sardegna|Veneto
+Di quale regione è originario questo formaggio: Fiore sardo?|Sardegna|Campania|Lombardia|Piemonte
+Di quale regione è originario questo formaggio: Asiago?|Veneto|Basilicata|Sicilia|Piemonte
+Di quale regione è originario questo formaggio: Taleggio?|Lombardia|Veneto|Sicilia|Campania
+Di quale regione è originario questo formaggio: Fontina?|Valle d'Aosta|Friuli-Venezia Giulia|Sicilia|Lombardia
+Di quale regione è originario questo formaggio: Montasio?|Friuli-Venezia Giulia|Puglia|Campania|Marche
+Di quale regione è originario questo formaggio: Burrata di Andria?|Puglia|Friuli-Venezia Giulia|Trentino-Alto Adige|Sicilia
+Di quale regione è originario questo formaggio: Ragusano?|Sicilia|Lombardia|Campania|Marche
+Di quale regione è originario questo formaggio: Castelmagno?|Piemonte|Sicilia|Veneto|Lombardia
+Di quale regione è originario questo formaggio: Bitto?|Lombardia|Emilia-Romagna|Basilicata|Valle d'Aosta
+Di quale regione è originario questo formaggio: Provolone del Monaco?|Campania|Valle d'Aosta|Basilicata|Friuli-Venezia Giulia
+Di quale regione è originario questo formaggio: Bagòss?|Lombardia|Veneto|Valle d'Aosta|Emilia-Romagna
+Di quale regione è originario questo formaggio: Casciotta d'Urbino?|Marche|Lombardia|Sicilia|Trentino-Alto Adige
+Di quale regione è originario questo formaggio: Puzzone di Moena?|Trentino-Alto Adige|Valle d'Aosta|Puglia|Basilicata
+Di quale regione è originario questo formaggio: Robiola di Roccaverano?|Piemonte|Lombardia|Marche|Veneto
+Di quale regione è originario questo formaggio: Vastedda della valle del Belìce?|Sicilia|Valle d'Aosta|Marche|Emilia-Romagna
+Di quale regione è originario questo formaggio: Canestrato di Moliterno?|Basilicata|Trentino-Alto Adige|Veneto|Campania
+Di quale regione è originario questo formaggio: Silter?|Lombardia|Marche|Puglia|Valle d'Aosta
+Di quale regione è originario questo formaggio: Formai de Mut?|Lombardia|Veneto|Friuli-Venezia Giulia|Campania
+Di quale regione è originario questo formaggio: Squacquerone?|Emilia-Romagna|Puglia|Friuli-Venezia Giulia|Piemonte
+Di quale regione è originario questo formaggio: Raschera?|Piemonte|Valle d'Aosta|Trentino-Alto Adige|Emilia-Romagna
+Di quale regione è originario questo formaggio: Piacentinu ennese?|Sicilia|Marche|Trentino-Alto Adige|Emilia-Romagna
+Di quale regione è originario questo formaggio: Conciato romano?|Campania|Piemonte|Veneto|Marche`,
 "Che cos'è?":`
-In cucina, che cos'è il carpaccio?|Carne o pesce crudo a fettine|Una pasta di soia fermentata|Un succo di frutta fresca|Un taglio a cubetti minuscoli
-In cucina, che cos'è la besciamella?|Una salsa di latte, burro e farina|Un succo di frutta fresca|Un salume stagionato nel marmo|Un primo in brodo
-In cucina, che cos'è il soffritto?|Verdure tritate e rosolate|Una salsa di latte, burro e farina|Una salsa di uova e olio|Un alimento a base di soia
-In cucina, che cos'è la bottarga?|Uova di pesce essiccate|Un panino tostato|Un succo di frutta fresca|Un dolce freddo
-In cucina, che cos'è il lardo di Colonnata?|Un salume stagionato nel marmo|Una crema dolce di frutta|Un alimento a base di soia|Un alimento a base di glutine
-In cucina, che cos'è la maionese?|Una salsa di uova e olio|Un taglio a cubetti minuscoli|Verdure tritate e rosolate|Una pasta di soia fermentata
-In cucina, che cos'è il seitan?|Un alimento a base di glutine|Una salsa di latte, burro e farina|Una crema dolce di frutta|Un salume stagionato nel marmo
-In cucina, che cos'è il tofu?|Un alimento a base di soia|Una pasta di soia fermentata|Uova di pesce essiccate|Una salsa verde al basilico
-In cucina, che cos'è la bisque?|Una vellutata di crostacei|Un succo di frutta fresca|Un dolce freddo|Un taglio a cubetti minuscoli
-In cucina, che cos'è il roux?|Burro e farina cotti insieme|Un taglio a cubetti minuscoli|Una crema dolce di frutta|Un primo in brodo
-In cucina, che cos'è la brunoise?|Un taglio a cubetti minuscoli|Un primo in brodo|Una pasta di soia fermentata|Un salume stagionato nel marmo
-In cucina, che cos'è il miso?|Una pasta di soia fermentata|Una vellutata di crostacei|Una salsa di uova e olio|Carne o pesce crudo a fettine
-*In cucina, che cos'è il gelato?|Un dolce freddo|Un salume stagionato nel marmo|Un alimento a base di glutine|Un panino tostato
-*In cucina, che cos'è la minestrina?|Un primo in brodo|Una salsa verde al basilico|Carne o pesce crudo a fettine|Un panino tostato
-*In cucina, che cos'è la marmellata?|Una crema dolce di frutta|Una vellutata di crostacei|Un salume stagionato nel marmo|Burro e farina cotti insieme
-*In cucina, che cos'è il toast?|Un panino tostato|Un dolce freddo|Una pasta di soia fermentata|Una salsa verde al basilico
-*In cucina, che cos'è la spremuta?|Un succo di frutta fresca|Verdure tritate e rosolate|Un panino tostato|Burro e farina cotti insieme
-*In cucina, che cos'è il pesto?|Una salsa verde al basilico|Un salume stagionato nel marmo|Una vellutata di crostacei|Un alimento a base di soia`}},
+In cucina, che cos'è il carpaccio?|Carne o pesce crudo a fettine|Verdure tritate e rosolate|Un alimento a base di soia|Un alimento a base di glutine
+In cucina, che cos'è la besciamella?|Una salsa di latte, burro e farina|Una salsa verde al basilico|Burro e farina cotti insieme|Un salume stagionato nel marmo
+In cucina, che cos'è il soffritto?|Verdure tritate e rosolate|Un primo in brodo|Burro e farina cotti insieme|Un alimento a base di glutine
+In cucina, che cos'è la bottarga?|Uova di pesce essiccate|Burro e farina cotti insieme|Un primo in brodo|Verdure tritate e rosolate
+In cucina, che cos'è il lardo di Colonnata?|Un salume stagionato nel marmo|Verdure tritate e rosolate|Una salsa di latte, burro e farina|Un alimento a base di glutine
+In cucina, che cos'è la maionese?|Una salsa di uova e olio|Un panino tostato|Una pasta di soia fermentata|Verdure tritate e rosolate
+In cucina, che cos'è il seitan?|Un alimento a base di glutine|Un dolce freddo|Verdure tritate e rosolate|Un primo in brodo
+In cucina, che cos'è il tofu?|Un alimento a base di soia|Un taglio a cubetti minuscoli|Carne o pesce crudo a fettine|Uova di pesce essiccate
+In cucina, che cos'è la bisque?|Una vellutata di crostacei|Un panino tostato|Una crema dolce di frutta|Una pasta di soia fermentata
+In cucina, che cos'è il roux?|Burro e farina cotti insieme|Un panino tostato|Un taglio a cubetti minuscoli|Una salsa di uova e olio
+In cucina, che cos'è la brunoise?|Un taglio a cubetti minuscoli|Una vellutata di crostacei|Una crema dolce di frutta|Un salume stagionato nel marmo
+In cucina, che cos'è il miso?|Una pasta di soia fermentata|Un primo in brodo|Un succo di frutta fresca|Un dolce freddo
+*In cucina, che cos'è il gelato?|Un dolce freddo|Verdure tritate e rosolate|Una salsa di uova e olio|Una vellutata di crostacei
+*In cucina, che cos'è la minestrina?|Un primo in brodo|Una salsa verde al basilico|Una pasta di soia fermentata|Un salume stagionato nel marmo
+*In cucina, che cos'è la marmellata?|Una crema dolce di frutta|Un dolce freddo|Un alimento a base di glutine|Un panino tostato
+*In cucina, che cos'è il toast?|Un panino tostato|Un salume stagionato nel marmo|Un taglio a cubetti minuscoli|Un primo in brodo
+*In cucina, che cos'è la spremuta?|Un succo di frutta fresca|Una salsa verde al basilico|Un alimento a base di glutine|Una salsa di uova e olio
+*In cucina, che cos'è il pesto?|Una salsa verde al basilico|Una vellutata di crostacei|Un alimento a base di soia|Una salsa di uova e olio`,
+"In cucina: lo sai?":`
+Qual è l'ingrediente principale della frittata?|Uova|Farina|Riso|Patate
+Da quale cereale si ricava la farina bianca più comune?|Frumento|Riso|Avena|Orzo
+Con quale frutto si fa il vino?|Uva|Mela|Pesca|Fico
+Da quale pianta si ricava il cioccolato?|Cacao|Caffè|Carruba|Vaniglia
+Quale spezia arancione-rossa condisce molti piatti ungheresi?|Paprika|Zafferano|Anice|Cannella
+Con che cosa si prepara la salsa di soia?|Soia fermentata|Alghe|Pesce essiccato|Riso tostato
+Quale verdura si usa per i crauti?|Cavolo cappuccio|Lattuga|Spinaci|Carote
+Che cos'è il tuorlo?|La parte gialla dell'uovo|La parte bianca dell'uovo|Il guscio|Il latte
+Come si chiama il caffè con un goccio di latte?|Macchiato|Corretto|Lungo|Ristretto
+Come si chiama il caffè con un goccio di liquore?|Corretto|Macchiato|Ristretto|Americano
+Qual è l'ingrediente principale dei falafel?|Ceci o fave|Carne di manzo|Patate|Melanzane
+Che cos'è il tahini?|Una crema di sesamo|Una salsa di yogurt|Un pane piatto|Un tè verde
+Quali tre ingredienti ha la caprese classica con il basilico?|Pomodoro, mozzarella, olio|Pomodoro, tonno, uova|Mozzarella, prosciutto, melone|Patate, tonno, olive
+Con che cosa si prepara la salsa tzatziki?|Yogurt, cetriolo e aglio|Pomodoro e peperone|Panna e funghi|Uova e senape
+Di quale farina sono fatte le panelle palermitane?|Ceci|Castagne|Mais|Riso
+Di quale farina è fatto il castagnaccio?|Castagne|Ceci|Grano saraceno|Mais
+Quale farina scura si usa per i pizzoccheri?|Grano saraceno|Farro|Segale|Castagne
+Come si chiama il condimento di prezzemolo, aglio e limone per l'ossobuco?|Gremolada|Chimichurri|Aioli|Salmoriglio
+Che cos'è la ricotta?|Un latticino ottenuto dal siero|Un formaggio stagionato|Una crema di uova|Un burro montato
+Che cosa si usa per fare il sakè?|Riso|Orzo|Patate|Uva
+Quale salsa francese è a base di tuorli e burro fuso?|Olandese|Vellutata|Vinaigrette|Mornay
+Quale agrume profuma il tè Earl Grey?|Bergamotto|Cedro|Pompelmo|Mandarino
+Da quale pianta si ricava la tequila?|Agave blu|Canna da zucchero|Mais|Palma
+Da che cosa si ricava il rum?|Canna da zucchero|Orzo|Patate|Uva`}},
 
 {cat:"Tempo libero", ico:"🎲", temi:{
 "Tecnologia":`
@@ -3062,482 +3069,479 @@ Quante caselle ha il gioco dell'oca tradizionale?|63|90|50|100
 Quale computer batté Kasparov nel 1997?|Deep Blue|AlphaGo|Watson|Stockfish
 Quale azienda lanciò il Walkman?|Sony|Philips|Panasonic|Aiwa`,
 "Auto e moto: di dove sono?":`
-Di quale Paese è originario questo marchio: Ferrari?|Italia|Svezia|Cina|Russia
-Di quale Paese è originario questo marchio: Volkswagen?|Germania|Cina|India|Giappone
-Di quale Paese è originario questo marchio: Toyota?|Giappone|Svezia|India|Russia
-Di quale Paese è originario questo marchio: Renault?|Francia|Repubblica Ceca|Regno Unito|Stati Uniti
-Di quale Paese è originario questo marchio: Ford?|Stati Uniti|Giappone|Repubblica Ceca|Italia
-Di quale Paese è originario questo marchio: BMW?|Germania|Italia|Regno Unito|Giappone
-Di quale Paese è originario questo marchio: Volvo?|Svezia|Austria|Germania|Repubblica Ceca
-Di quale Paese è originario questo marchio: Seat?|Spagna|Germania|Corea del Sud|Francia
-Di quale Paese è originario questo marchio: Škoda?|Repubblica Ceca|Russia|India|Giappone
-Di quale Paese è originario questo marchio: Dacia?|Romania|Francia|Germania|Stati Uniti
-Di quale Paese è originario questo marchio: Kia?|Corea del Sud|Giappone|Russia|Spagna
-Di quale Paese è originario questo marchio: Hyundai?|Corea del Sud|Spagna|India|Germania
-Di quale Paese è originario questo marchio: Honda?|Giappone|Cina|Germania|Italia
-Di quale Paese è originario questo marchio: Peugeot?|Francia|Germania|Romania|Italia
-Di quale Paese è originario questo marchio: Citroën?|Francia|Austria|Corea del Sud|Stati Uniti
-Di quale Paese è originario questo marchio: Jaguar?|Regno Unito|Austria|Romania|Spagna
-Di quale Paese è originario questo marchio: Mini?|Regno Unito|Austria|Francia|Stati Uniti
-Di quale Paese è originario questo marchio: Tesla?|Stati Uniti|Spagna|Germania|Romania
-Di quale Paese è originario questo marchio: Jeep?|Stati Uniti|Giappone|Romania|Austria
-Di quale Paese è originario questo marchio: Opel?|Germania|Russia|Regno Unito|Romania
-Di quale Paese è originario questo marchio: Suzuki?|Giappone|Corea del Sud|India|Stati Uniti
-Di quale Paese è originario questo marchio: Mazda?|Giappone|Repubblica Ceca|Francia|Spagna
-Di quale Paese è originario questo marchio: Rolls-Royce?|Regno Unito|Italia|Giappone|India
-Di quale Paese è originario questo marchio: Harley-Davidson?|Stati Uniti|India|Corea del Sud|Regno Unito
-Di quale Paese è originario questo marchio: Ducati?|Italia|Giappone|Russia|Spagna
-Di quale Paese è originario questo marchio: Kawasaki?|Giappone|Svezia|Austria|Regno Unito
-Di quale Paese è originario questo marchio: KTM?|Austria|Romania|Svezia|Italia
-Di quale Paese è originario questo marchio: Lada?|Russia|Regno Unito|India|Repubblica Ceca
-Di quale Paese è originario questo marchio: Bugatti?|Francia|India|Cina|Italia
-Di quale Paese è originario questo marchio: Koenigsegg?|Svezia|Repubblica Ceca|Regno Unito|India
-Di quale Paese è originario questo marchio: Triumph?|Regno Unito|India|Cina|Svezia
-Di quale Paese è originario questo marchio: BYD?|Cina|Romania|Repubblica Ceca|Corea del Sud
-Di quale Paese è originario questo marchio: Tata?|India|Italia|Spagna|Giappone`,
+Di quale Paese è originario questo marchio: Ferrari?|Italia|India|Svezia|Germania
+Di quale Paese è originario questo marchio: Volkswagen?|Germania|Spagna|Repubblica Ceca|Russia
+Di quale Paese è originario questo marchio: Toyota?|Giappone|Germania|Repubblica Ceca|Romania
+Di quale Paese è originario questo marchio: Renault?|Francia|Germania|India|Romania
+Di quale Paese è originario questo marchio: Ford?|Stati Uniti|India|Regno Unito|Spagna
+Di quale Paese è originario questo marchio: BMW?|Germania|India|Russia|Stati Uniti
+Di quale Paese è originario questo marchio: Volvo?|Svezia|Germania|Stati Uniti|Regno Unito
+Di quale Paese è originario questo marchio: Seat?|Spagna|India|Germania|Austria
+Di quale Paese è originario questo marchio: Škoda?|Repubblica Ceca|Cina|Romania|Italia
+Di quale Paese è originario questo marchio: Dacia?|Romania|Cina|Francia|Repubblica Ceca
+Di quale Paese è originario questo marchio: Kia?|Corea del Sud|Regno Unito|Russia|Romania
+Di quale Paese è originario questo marchio: Hyundai?|Corea del Sud|Cina|Italia|India
+Di quale Paese è originario questo marchio: Honda?|Giappone|Austria|Svezia|Russia
+Di quale Paese è originario questo marchio: Peugeot?|Francia|Romania|Svezia|Russia
+Di quale Paese è originario questo marchio: Citroën?|Francia|Italia|Stati Uniti|Repubblica Ceca
+Di quale Paese è originario questo marchio: Jaguar?|Regno Unito|Italia|Corea del Sud|Russia
+Di quale Paese è originario questo marchio: Mini?|Regno Unito|Italia|Germania|Spagna
+Di quale Paese è originario questo marchio: Tesla?|Stati Uniti|Romania|India|Spagna
+Di quale Paese è originario questo marchio: Jeep?|Stati Uniti|Spagna|Romania|Cina
+Di quale Paese è originario questo marchio: Opel?|Germania|Stati Uniti|Spagna|Repubblica Ceca
+Di quale Paese è originario questo marchio: Suzuki?|Giappone|Repubblica Ceca|Cina|Corea del Sud
+Di quale Paese è originario questo marchio: Mazda?|Giappone|Russia|Stati Uniti|Cina
+Di quale Paese è originario questo marchio: Rolls-Royce?|Regno Unito|Germania|Svezia|Romania
+Di quale Paese è originario questo marchio: Harley-Davidson?|Stati Uniti|Regno Unito|Austria|Spagna
+Di quale Paese è originario questo marchio: Ducati?|Italia|Francia|India|Russia
+Di quale Paese è originario questo marchio: Kawasaki?|Giappone|Stati Uniti|Germania|Romania
+Di quale Paese è originario questo marchio: KTM?|Austria|Repubblica Ceca|India|Giappone
+Di quale Paese è originario questo marchio: Lada?|Russia|Stati Uniti|Corea del Sud|Italia
+Di quale Paese è originario questo marchio: Bugatti?|Francia|Cina|Regno Unito|Repubblica Ceca
+Di quale Paese è originario questo marchio: Koenigsegg?|Svezia|Germania|Regno Unito|Austria
+Di quale Paese è originario questo marchio: Triumph?|Regno Unito|Austria|Svezia|Spagna
+Di quale Paese è originario questo marchio: BYD?|Cina|Repubblica Ceca|Giappone|Francia
+Di quale Paese è originario questo marchio: Tata?|India|Germania|Spagna|Repubblica Ceca`,
 "Chi la produce?":`
-Quale marchio produce o ha prodotto questo modello: la 500?|Fiat|Piaggio|Toyota|Subaru
-Quale marchio produce o ha prodotto questo modello: la Golf?|Volkswagen|Citroën|Ford|Lamborghini
-Quale marchio produce o ha prodotto questo modello: la Panda?|Fiat|Alfa Romeo|Peugeot|Volkswagen
-Quale marchio produce o ha prodotto questo modello: la 911?|Porsche|Subaru|Fiat|Renault
-Quale marchio produce o ha prodotto questo modello: la Vespa?|Piaggio|Lancia|Toyota|Volkswagen
-Quale marchio produce o ha prodotto questo modello: la Clio?|Renault|Citroën|Lamborghini|Honda
-Quale marchio produce o ha prodotto questo modello: la Fiesta?|Ford|Toyota|Suzuki|Honda
-Quale marchio produce o ha prodotto questo modello: la Yaris?|Toyota|Honda|Dacia|Piaggio
-Quale marchio produce o ha prodotto questo modello: la Corsa?|Opel|Renault|Maserati|Ferrari
-Quale marchio produce o ha prodotto questo modello: la Giulietta?|Alfa Romeo|Renault|Lancia|Ford
-Quale marchio produce o ha prodotto questo modello: la Delta?|Lancia|Piaggio|Mazda|Volkswagen
-Quale marchio produce o ha prodotto questo modello: la Ypsilon?|Lancia|Seat|Porsche|Renault
-Quale marchio produce o ha prodotto questo modello: la Testarossa?|Ferrari|Subaru|Ducati|Seat
-Quale marchio produce o ha prodotto questo modello: la Countach?|Lamborghini|Renault|Toyota|Honda
-Quale marchio produce o ha prodotto questo modello: la Classe A?|Mercedes-Benz|Ford|Ducati|Lamborghini
-Quale marchio produce o ha prodotto questo modello: la 2CV?|Citroën|Maserati|Toyota|Ferrari
-Quale marchio produce o ha prodotto questo modello: la 208?|Peugeot|Mercedes-Benz|Lamborghini|Seat
-Quale marchio produce o ha prodotto questo modello: la Civic?|Honda|Jaguar|Peugeot|Nissan
-Quale marchio produce o ha prodotto questo modello: la Mustang?|Ford|Lancia|Lamborghini|Peugeot
-Quale marchio produce o ha prodotto questo modello: la Micra?|Nissan|Lancia|Peugeot|Alfa Romeo
-Quale marchio produce o ha prodotto questo modello: la Duster?|Dacia|Toyota|Opel|Alfa Romeo
-Quale marchio produce o ha prodotto questo modello: la Ibiza?|Seat|Chevrolet|Porsche|Suzuki
-Quale marchio produce o ha prodotto questo modello: la Swift?|Suzuki|Peugeot|Citroën|Mazda
-Quale marchio produce o ha prodotto questo modello: la Polo?|Volkswagen|Fiat|Renault|Ducati
-Quale marchio produce o ha prodotto questo modello: la Monster?|Ducati|Chevrolet|Maserati|Ford
-Quale marchio produce o ha prodotto questo modello: la Africa Twin?|Honda|Dacia|Lancia|Ford
-Quale marchio produce o ha prodotto questo modello: la Stratos?|Lancia|Toyota|Porsche|Chevrolet
-Quale marchio produce o ha prodotto questo modello: la Miura?|Lamborghini|Renault|Piaggio|Ducati
-Quale marchio produce o ha prodotto questo modello: la Fulvia?|Lancia|Porsche|Ducati|Piaggio
-Quale marchio produce o ha prodotto questo modello: la Duetto?|Alfa Romeo|Volkswagen|Dacia|Honda
-Quale marchio produce o ha prodotto questo modello: la Corvette?|Chevrolet|Volkswagen|Porsche|Peugeot
-Quale marchio produce o ha prodotto questo modello: la E-Type?|Jaguar|Citroën|Fiat|Toyota
-Quale marchio produce o ha prodotto questo modello: la MX-5?|Mazda|Ducati|Subaru|Nissan
-Quale marchio produce o ha prodotto questo modello: la Impreza?|Subaru|Peugeot|Porsche|Ferrari
-Quale marchio produce o ha prodotto questo modello: la Quattroporte?|Maserati|Peugeot|Mazda|Subaru`,
+Quale marchio produce o ha prodotto questo modello: la 500?|Fiat|Volkswagen|Mazda|Ford
+Quale marchio produce o ha prodotto questo modello: la Golf?|Volkswagen|Peugeot|Renault|Alfa Romeo
+Quale marchio produce o ha prodotto questo modello: la Panda?|Fiat|Ferrari|Ducati|Mazda
+Quale marchio produce o ha prodotto questo modello: la 911?|Porsche|Opel|Subaru|Piaggio
+Quale marchio produce o ha prodotto questo modello: la Vespa?|Piaggio|Citroën|Ford|Mazda
+Quale marchio produce o ha prodotto questo modello: la Clio?|Renault|Maserati|Jaguar|Chevrolet
+Quale marchio produce o ha prodotto questo modello: la Fiesta?|Ford|Opel|Lancia|Lamborghini
+Quale marchio produce o ha prodotto questo modello: la Yaris?|Toyota|Mazda|Lancia|Citroën
+Quale marchio produce o ha prodotto questo modello: la Corsa?|Opel|Maserati|Toyota|Renault
+Quale marchio produce o ha prodotto questo modello: la Giulietta?|Alfa Romeo|Seat|Peugeot|Fiat
+Quale marchio produce o ha prodotto questo modello: la Delta?|Lancia|Piaggio|Mazda|Ferrari
+Quale marchio produce o ha prodotto questo modello: la Ypsilon?|Lancia|Peugeot|Mercedes-Benz|Mazda
+Quale marchio produce o ha prodotto questo modello: la Testarossa?|Ferrari|Toyota|Piaggio|Ducati
+Quale marchio produce o ha prodotto questo modello: la Countach?|Lamborghini|Subaru|Renault|Citroën
+Quale marchio produce o ha prodotto questo modello: la Classe A?|Mercedes-Benz|Ford|Fiat|Nissan
+Quale marchio produce o ha prodotto questo modello: la 2CV?|Citroën|Opel|Mercedes-Benz|Alfa Romeo
+Quale marchio produce o ha prodotto questo modello: la 208?|Peugeot|Volkswagen|Renault|Jaguar
+Quale marchio produce o ha prodotto questo modello: la Civic?|Honda|Fiat|Piaggio|Volkswagen
+Quale marchio produce o ha prodotto questo modello: la Mustang?|Ford|Alfa Romeo|Porsche|Fiat
+Quale marchio produce o ha prodotto questo modello: la Micra?|Nissan|Toyota|Suzuki|Subaru
+Quale marchio produce o ha prodotto questo modello: la Ibiza?|Seat|Lancia|Alfa Romeo|Maserati
+Quale marchio produce o ha prodotto questo modello: la Swift?|Suzuki|Ferrari|Porsche|Renault
+Quale marchio produce o ha prodotto questo modello: la Polo?|Volkswagen|Ferrari|Ford|Peugeot
+Quale marchio produce o ha prodotto questo modello: la Monster?|Ducati|Porsche|Lancia|Maserati
+Quale marchio produce o ha prodotto questo modello: la Africa Twin?|Honda|Porsche|Opel|Peugeot
+Quale marchio produce o ha prodotto questo modello: la Stratos?|Lancia|Ferrari|Seat|Piaggio
+Quale marchio produce o ha prodotto questo modello: la Miura?|Lamborghini|Opel|Citroën|Alfa Romeo
+Quale marchio produce o ha prodotto questo modello: la Fulvia?|Lancia|Lamborghini|Citroën|Suzuki
+Quale marchio produce o ha prodotto questo modello: la Duetto?|Alfa Romeo|Honda|Lancia|Lamborghini
+Quale marchio produce o ha prodotto questo modello: la Corvette?|Chevrolet|Nissan|Ducati|Seat
+Quale marchio produce o ha prodotto questo modello: la E-Type?|Jaguar|Citroën|Suzuki|Ducati
+Quale marchio produce o ha prodotto questo modello: la MX-5?|Mazda|Maserati|Opel|Renault
+Quale marchio produce o ha prodotto questo modello: la Impreza?|Subaru|Ferrari|Peugeot|Mazda
+Quale marchio produce o ha prodotto questo modello: la Quattroporte?|Maserati|Suzuki|Mazda|Mercedes-Benz`,
 "Marchi e Paesi":`
-Di quale Paese è originario questo marchio: Apple?|Stati Uniti|Svizzera|Italia|Corea del Sud
-Di quale Paese è originario questo marchio: Samsung?|Corea del Sud|Danimarca|Cina|Svizzera
-Di quale Paese è originario questo marchio: Nintendo?|Giappone|Cina|Svizzera|Finlandia
-Di quale Paese è originario questo marchio: Barilla?|Italia|Germania|Paesi Bassi|Giappone
-Di quale Paese è originario questo marchio: Nutella?|Italia|Finlandia|Spagna|Germania
-Di quale Paese è originario questo marchio: Zara?|Spagna|Giappone|Germania|Finlandia
-Di quale Paese è originario questo marchio: IKEA?|Svezia|Italia|Francia|Danimarca
-Di quale Paese è originario questo marchio: Coca-Cola?|Stati Uniti|Paesi Bassi|Svizzera|Giappone
-Di quale Paese è originario questo marchio: Adidas?|Germania|Paesi Bassi|Taiwan|Cina
-Di quale Paese è originario questo marchio: Puma?|Germania|Cina|Svezia|Italia
-Di quale Paese è originario questo marchio: Lidl?|Germania|Finlandia|Brasile|Austria
-Di quale Paese è originario questo marchio: Haribo?|Germania|Paesi Bassi|Svizzera|Francia
-Di quale Paese è originario questo marchio: Nestlé?|Svizzera|Svezia|Stati Uniti|Danimarca
-Di quale Paese è originario questo marchio: Swatch?|Svizzera|Giappone|Austria|Francia
-Di quale Paese è originario questo marchio: Rolex?|Svizzera|Svezia|Brasile|Francia
-Di quale Paese è originario questo marchio: Red Bull?|Austria|Svezia|Francia|Spagna
-Di quale Paese è originario questo marchio: H&M?|Svezia|Germania|Danimarca|Austria
-Di quale Paese è originario questo marchio: Spotify?|Svezia|Taiwan|Finlandia|Cina
-Di quale Paese è originario questo marchio: Nokia?|Finlandia|Svezia|Svizzera|Brasile
-Di quale Paese è originario questo marchio: Lego?|Danimarca|Stati Uniti|Spagna|Taiwan
-Di quale Paese è originario questo marchio: Philips?|Paesi Bassi|Finlandia|Stati Uniti|Spagna
-Di quale Paese è originario questo marchio: Huawei?|Cina|Stati Uniti|Germania|Giappone
-Di quale Paese è originario questo marchio: Sony?|Giappone|Cina|Brasile|Stati Uniti
-Di quale Paese è originario questo marchio: Canon?|Giappone|Taiwan|Francia|Danimarca
-Di quale Paese è originario questo marchio: LG?|Corea del Sud|Francia|Cina|Austria
-Di quale Paese è originario questo marchio: Decathlon?|Francia|Paesi Bassi|Brasile|Corea del Sud
-Di quale Paese è originario questo marchio: L'Oréal?|Francia|Spagna|Italia|Austria
-Di quale Paese è originario questo marchio: Michelin?|Francia|Finlandia|Danimarca|Giappone
-Di quale Paese è originario questo marchio: Chupa Chups?|Spagna|Stati Uniti|Corea del Sud|Cina
-Di quale Paese è originario questo marchio: Mango?|Spagna|Giappone|Finlandia|Germania
-Di quale Paese è originario questo marchio: Swarovski?|Austria|Svezia|Stati Uniti|Giappone
-Di quale Paese è originario questo marchio: Pirelli?|Italia|Corea del Sud|Germania|Paesi Bassi
-Di quale Paese è originario questo marchio: Lindt?|Svizzera|Brasile|Svezia|Finlandia
-Di quale Paese è originario questo marchio: Bic?|Francia|Danimarca|Taiwan|Brasile
-Di quale Paese è originario questo marchio: Heineken?|Paesi Bassi|Svizzera|Spagna|Germania
-Di quale Paese è originario questo marchio: Carlsberg?|Danimarca|Svizzera|Francia|Spagna
-Di quale Paese è originario questo marchio: Electrolux?|Svezia|Paesi Bassi|Francia|Brasile
-Di quale Paese è originario questo marchio: Acer?|Taiwan|Austria|Stati Uniti|Brasile
-Di quale Paese è originario questo marchio: Victorinox?|Svizzera|Stati Uniti|Spagna|Taiwan
-Di quale Paese è originario questo marchio: Havaianas?|Brasile|Spagna|Paesi Bassi|Austria`,
+Di quale Paese è originario questo marchio: Apple?|Stati Uniti|Brasile|Giappone|Italia
+Di quale Paese è originario questo marchio: Samsung?|Corea del Sud|Svezia|Brasile|Spagna
+Di quale Paese è originario questo marchio: Nintendo?|Giappone|Brasile|Danimarca|Stati Uniti
+Di quale Paese è originario questo marchio: Barilla?|Italia|Spagna|Austria|Danimarca
+Di quale Paese è originario questo marchio: Nutella?|Italia|Spagna|Svizzera|Danimarca
+Di quale Paese è originario questo marchio: Zara?|Spagna|Austria|Paesi Bassi|Stati Uniti
+Di quale Paese è originario questo marchio: IKEA?|Svezia|Danimarca|Svizzera|Francia
+Di quale Paese è originario questo marchio: Coca-Cola?|Stati Uniti|Taiwan|Francia|Svizzera
+Di quale Paese è originario questo marchio: Adidas?|Germania|Svizzera|Francia|Taiwan
+Di quale Paese è originario questo marchio: Puma?|Germania|Taiwan|Francia|Danimarca
+Di quale Paese è originario questo marchio: Lidl?|Germania|Spagna|Cina|Francia
+Di quale Paese è originario questo marchio: Haribo?|Germania|Corea del Sud|Cina|Francia
+Di quale Paese è originario questo marchio: Nestlé?|Svizzera|Stati Uniti|Giappone|Danimarca
+Di quale Paese è originario questo marchio: Swatch?|Svizzera|Austria|Italia|Francia
+Di quale Paese è originario questo marchio: Rolex?|Svizzera|Taiwan|Paesi Bassi|Austria
+Di quale Paese è originario questo marchio: H&M?|Svezia|Danimarca|Svizzera|Spagna
+Di quale Paese è originario questo marchio: Spotify?|Svezia|Brasile|Austria|Giappone
+Di quale Paese è originario questo marchio: Nokia?|Finlandia|Corea del Sud|Italia|Paesi Bassi
+Di quale Paese è originario questo marchio: Lego?|Danimarca|Spagna|Stati Uniti|Svizzera
+Di quale Paese è originario questo marchio: Philips?|Paesi Bassi|Taiwan|Italia|Svizzera
+Di quale Paese è originario questo marchio: Huawei?|Cina|Italia|Stati Uniti|Svezia
+Di quale Paese è originario questo marchio: Sony?|Giappone|Germania|Danimarca|Austria
+Di quale Paese è originario questo marchio: Canon?|Giappone|Germania|Stati Uniti|Taiwan
+Di quale Paese è originario questo marchio: LG?|Corea del Sud|Italia|Svizzera|Finlandia
+Di quale Paese è originario questo marchio: Decathlon?|Francia|Svezia|Corea del Sud|Spagna
+Di quale Paese è originario questo marchio: L'Oréal?|Francia|Stati Uniti|Paesi Bassi|Finlandia
+Di quale Paese è originario questo marchio: Michelin?|Francia|Finlandia|Austria|Giappone
+Di quale Paese è originario questo marchio: Chupa Chups?|Spagna|Finlandia|Corea del Sud|Taiwan
+Di quale Paese è originario questo marchio: Mango?|Spagna|Stati Uniti|Germania|Austria
+Di quale Paese è originario questo marchio: Swarovski?|Austria|Spagna|Svizzera|Corea del Sud
+Di quale Paese è originario questo marchio: Pirelli?|Italia|Giappone|Austria|Taiwan
+Di quale Paese è originario questo marchio: Lindt?|Svizzera|Taiwan|Giappone|Stati Uniti
+Di quale Paese è originario questo marchio: Bic?|Francia|Corea del Sud|Germania|Svezia
+Di quale Paese è originario questo marchio: Heineken?|Paesi Bassi|Spagna|Germania|Svizzera
+Di quale Paese è originario questo marchio: Carlsberg?|Danimarca|Taiwan|Austria|Spagna
+Di quale Paese è originario questo marchio: Electrolux?|Svezia|Stati Uniti|Corea del Sud|Francia
+Di quale Paese è originario questo marchio: Acer?|Taiwan|Austria|Corea del Sud|Francia
+Di quale Paese è originario questo marchio: Victorinox?|Svizzera|Italia|Corea del Sud|Austria
+Di quale Paese è originario questo marchio: Havaianas?|Brasile|Giappone|Svezia|Finlandia`,
 "Videogiochi: chi c'è?":`
-In quale serie di videogiochi compare Lara Croft?|Tomb Raider|Final Fantasy|Grand Theft Auto|Street Fighter
-In quale serie di videogiochi compare Link?|The Legend of Zelda|Super Mario|Metal Gear|Mortal Kombat
-In quale serie di videogiochi compare Kratos?|God of War|Halo|Metal Gear|Super Mario
-In quale serie di videogiochi compare Crash?|Crash Bandicoot|Minecraft|Street Fighter|God of War
-In quale serie di videogiochi compare Ezio Auditore?|Assassin's Creed|Metroid|Sonic|Horizon
-In quale serie di videogiochi compare Master Chief?|Halo|Tomb Raider|Metal Gear|Pokémon
-In quale serie di videogiochi compare Solid Snake?|Metal Gear|Crash Bandicoot|The Legend of Zelda|The Witcher
-In quale serie di videogiochi compare Geralt di Rivia?|The Witcher|Sonic|Assassin's Creed|Final Fantasy
-In quale serie di videogiochi compare Ryu e Chun-Li?|Street Fighter|The Legend of Zelda|Pokémon|Sonic
-In quale serie di videogiochi compare Scorpion e Sub-Zero?|Mortal Kombat|Tomb Raider|Metroid|Grand Theft Auto
-In quale serie di videogiochi compare Leon Kennedy?|Resident Evil|Crash Bandicoot|Horizon|Assassin's Creed
-In quale serie di videogiochi compare Cloud Strife?|Final Fantasy|Crash Bandicoot|Halo|Tomb Raider
-In quale serie di videogiochi compare Ellie e Joel?|The Last of Us|Horizon|Final Fantasy|The Legend of Zelda
-In quale serie di videogiochi compare Trevor Philips?|Grand Theft Auto|Pac-Man|Assassin's Creed|Monkey Island
-In quale serie di videogiochi compare Nathan Drake?|Uncharted|Metroid|Monkey Island|Metal Gear
-In quale serie di videogiochi compare Samus Aran?|Metroid|Monkey Island|Grand Theft Auto|Super Mario
-In quale serie di videogiochi compare Gordon Freeman?|Half-Life|Metroid|Assassin's Creed|The Legend of Zelda
-In quale serie di videogiochi compare Cortana?|Halo|Assassin's Creed|Minecraft|Horizon
-In quale serie di videogiochi compare Guybrush Threepwood?|Monkey Island|Metal Gear|Tomb Raider|Assassin's Creed
-In quale serie di videogiochi compare Aloy?|Horizon|Metal Gear|Sonic|The Witcher
-*In quale serie di videogiochi compare Pikachu?|Pokémon|Pac-Man|Monkey Island|Metal Gear
-*In quale serie di videogiochi compare Luigi?|Super Mario|God of War|Pac-Man|Metroid
-*In quale serie di videogiochi compare la principessa Peach?|Super Mario|The Witcher|Pac-Man|Crash Bandicoot
-*In quale serie di videogiochi compare un riccio blu velocissimo?|Sonic|Monkey Island|Final Fantasy|Half-Life
-*In quale serie di videogiochi compare il Creeper?|Minecraft|Sonic|Horizon|Grand Theft Auto
-*In quale serie di videogiochi compare i fantasmini Blinky e Pinky?|Pac-Man|Pokémon|The Legend of Zelda|Grand Theft Auto
-*In quale serie di videogiochi compare Yoshi?|Super Mario|The Last of Us|Metroid|The Witcher`,
+In quale serie di videogiochi compare Lara Croft?|Tomb Raider|Crash Bandicoot|Resident Evil|Metal Gear
+In quale serie di videogiochi compare Link?|The Legend of Zelda|Crash Bandicoot|Super Mario|Grand Theft Auto
+In quale serie di videogiochi compare Kratos?|God of War|Horizon|Metal Gear|Sonic
+In quale serie di videogiochi compare Crash?|Crash Bandicoot|Pac-Man|Half-Life|Final Fantasy
+In quale serie di videogiochi compare Ezio Auditore?|Assassin's Creed|Pac-Man|Mortal Kombat|Monkey Island
+In quale serie di videogiochi compare Master Chief?|Halo|Final Fantasy|Street Fighter|Super Mario
+In quale serie di videogiochi compare Solid Snake?|Metal Gear|Sonic|Horizon|Pokémon
+In quale serie di videogiochi compare Geralt di Rivia?|The Witcher|Final Fantasy|Super Mario|Minecraft
+In quale serie di videogiochi compare Ryu e Chun-Li?|Street Fighter|Resident Evil|Assassin's Creed|Metal Gear
+In quale serie di videogiochi compare Scorpion e Sub-Zero?|Mortal Kombat|Monkey Island|Assassin's Creed|Halo
+In quale serie di videogiochi compare Leon Kennedy?|Resident Evil|Horizon|Uncharted|Pac-Man
+In quale serie di videogiochi compare Cloud Strife?|Final Fantasy|Sonic|Pac-Man|Crash Bandicoot
+In quale serie di videogiochi compare Ellie e Joel?|The Last of Us|Mortal Kombat|Horizon|Street Fighter
+In quale serie di videogiochi compare Trevor Philips?|Grand Theft Auto|Super Mario|Sonic|Metal Gear
+In quale serie di videogiochi compare Nathan Drake?|Uncharted|The Legend of Zelda|Assassin's Creed|Halo
+In quale serie di videogiochi compare Samus Aran?|Metroid|The Legend of Zelda|Street Fighter|Mortal Kombat
+In quale serie di videogiochi compare Gordon Freeman?|Half-Life|Pokémon|God of War|Metroid
+In quale serie di videogiochi compare Cortana?|Halo|Super Mario|The Witcher|Monkey Island
+In quale serie di videogiochi compare Guybrush Threepwood?|Monkey Island|Horizon|Grand Theft Auto|Metroid
+In quale serie di videogiochi compare Aloy?|Horizon|The Witcher|Halo|Mortal Kombat
+*In quale serie di videogiochi compare Pikachu?|Pokémon|God of War|The Legend of Zelda|Mortal Kombat
+*In quale serie di videogiochi compare Luigi?|Super Mario|Crash Bandicoot|Uncharted|Halo
+*In quale serie di videogiochi compare la principessa Peach?|Super Mario|Horizon|The Legend of Zelda|Metal Gear
+*In quale serie di videogiochi compare un riccio blu velocissimo?|Sonic|Half-Life|Tomb Raider|Pac-Man
+*In quale serie di videogiochi compare il Creeper?|Minecraft|God of War|Sonic|Super Mario
+*In quale serie di videogiochi compare i fantasmini Blinky e Pinky?|Pac-Man|Uncharted|Monkey Island|God of War
+*In quale serie di videogiochi compare Yoshi?|Super Mario|Pac-Man|Metal Gear|Uncharted`,
 "Chi l'ha fondata?":`
-Chi fondò o contribuì a fondare Microsoft?|Bill Gates|Oscar Farinetti|Pavel Durov|Silvio Berlusconi
-Chi fondò o contribuì a fondare Apple?|Steve Jobs|Oscar Farinetti|Jack Ma|Jeff Bezos
-Chi fondò o contribuì a fondare Facebook?|Mark Zuckerberg|Bill Gates|Walt Disney|Renzo Rosso
-Chi fondò o contribuì a fondare Amazon?|Jeff Bezos|Steve Jobs|Reed Hastings|Renzo Rosso
-Chi fondò o contribuì a fondare la Ferrari?|Enzo Ferrari|Leonardo Del Vecchio|Renzo Rosso|Jimmy Wales
-Chi fondò o contribuì a fondare la Disney?|Walt Disney|Silvio Berlusconi|Jimmy Wales|Renzo Rosso
-Chi fondò o contribuì a fondare Virgin?|Richard Branson|Daniel Ek|Walt Disney|Leonardo Del Vecchio
-Chi fondò o contribuì a fondare SpaceX?|Elon Musk|Steve Jobs|Reed Hastings|Ferruccio Lamborghini
-Chi fondò o contribuì a fondare Google?|Larry Page|Reed Hastings|Ferruccio Lamborghini|Leonardo Del Vecchio
-Chi fondò o contribuì a fondare Luxottica?|Leonardo Del Vecchio|Mark Zuckerberg|Bill Gates|Mario Moretti Polegato
-Chi fondò o contribuì a fondare l'Olivetti di Ivrea?|Camillo Olivetti|Bill Gates|Silvio Berlusconi|Ferruccio Lamborghini
-Chi fondò o contribuì a fondare la Lamborghini?|Ferruccio Lamborghini|Renzo Rosso|Walt Disney|Reed Hastings
-Chi fondò o contribuì a fondare Slow Food?|Carlo Petrini|Walt Disney|Akio Morita|Jeff Bezos
-Chi fondò o contribuì a fondare l'IKEA?|Ingvar Kamprad|Jimmy Wales|Mark Zuckerberg|Jack Ma
-Chi fondò o contribuì a fondare Eataly?|Oscar Farinetti|Steve Jobs|Richard Branson|Reed Hastings
-Chi fondò o contribuì a fondare Fininvest?|Silvio Berlusconi|Larry Page|Enzo Ferrari|Camillo Olivetti
-Chi fondò o contribuì a fondare Geox?|Mario Moretti Polegato|Bill Gates|Jimmy Wales|Mark Zuckerberg
-Chi fondò o contribuì a fondare Diesel?|Renzo Rosso|Pavel Durov|Elon Musk|Larry Page
-Chi fondò o contribuì a fondare Netflix?|Reed Hastings|Steve Jobs|Jimmy Wales|Akio Morita
-Chi fondò o contribuì a fondare Telegram?|Pavel Durov|Silvio Berlusconi|Carlo Petrini|Walt Disney
-Chi fondò o contribuì a fondare Alibaba?|Jack Ma|Leonardo Del Vecchio|Larry Page|Mario Moretti Polegato
-Chi fondò o contribuì a fondare la Sony?|Akio Morita|Jimmy Wales|Mario Moretti Polegato|Reed Hastings
-Chi fondò o contribuì a fondare Wikipedia?|Jimmy Wales|Leonardo Del Vecchio|Richard Branson|Silvio Berlusconi
-Chi fondò o contribuì a fondare Spotify?|Daniel Ek|Steve Jobs|Jeff Bezos|Ingvar Kamprad`,
+Chi fondò o contribuì a fondare Microsoft?|Bill Gates|Richard Branson|Mario Moretti Polegato|Daniel Ek
+Chi fondò o contribuì a fondare Apple?|Steve Jobs|Elon Musk|Bill Gates|Richard Branson
+Chi fondò o contribuì a fondare Facebook?|Mark Zuckerberg|Enzo Ferrari|Steve Jobs|Reed Hastings
+Chi fondò o contribuì a fondare Amazon?|Jeff Bezos|Enzo Ferrari|Leonardo Del Vecchio|Ingvar Kamprad
+Chi fondò o contribuì a fondare la Ferrari?|Enzo Ferrari|Larry Page|Renzo Rosso|Silvio Berlusconi
+Chi fondò o contribuì a fondare la Disney?|Walt Disney|Larry Page|Oscar Farinetti|Bill Gates
+Chi fondò o contribuì a fondare Virgin?|Richard Branson|Bill Gates|Mark Zuckerberg|Ferruccio Lamborghini
+Chi fondò o contribuì a fondare SpaceX?|Elon Musk|Enzo Ferrari|Reed Hastings|Steve Jobs
+Chi fondò o contribuì a fondare Google?|Larry Page|Ferruccio Lamborghini|Daniel Ek|Richard Branson
+Chi fondò o contribuì a fondare Luxottica?|Leonardo Del Vecchio|Renzo Rosso|Jimmy Wales|Jeff Bezos
+Chi fondò o contribuì a fondare l'Olivetti di Ivrea?|Camillo Olivetti|Walt Disney|Silvio Berlusconi|Enzo Ferrari
+Chi fondò o contribuì a fondare la Lamborghini?|Ferruccio Lamborghini|Walt Disney|Enzo Ferrari|Daniel Ek
+Chi fondò o contribuì a fondare Slow Food?|Carlo Petrini|Leonardo Del Vecchio|Jimmy Wales|Steve Jobs
+Chi fondò o contribuì a fondare l'IKEA?|Ingvar Kamprad|Elon Musk|Leonardo Del Vecchio|Richard Branson
+Chi fondò o contribuì a fondare Eataly?|Oscar Farinetti|Ingvar Kamprad|Richard Branson|Daniel Ek
+Chi fondò o contribuì a fondare Fininvest?|Silvio Berlusconi|Ferruccio Lamborghini|Pavel Durov|Akio Morita
+Chi fondò o contribuì a fondare Geox?|Mario Moretti Polegato|Mark Zuckerberg|Ferruccio Lamborghini|Larry Page
+Chi fondò o contribuì a fondare Diesel?|Renzo Rosso|Enzo Ferrari|Richard Branson|Oscar Farinetti
+Chi fondò o contribuì a fondare Netflix?|Reed Hastings|Daniel Ek|Camillo Olivetti|Mark Zuckerberg
+Chi fondò o contribuì a fondare Telegram?|Pavel Durov|Walt Disney|Ferruccio Lamborghini|Ingvar Kamprad
+Chi fondò o contribuì a fondare Alibaba?|Jack Ma|Camillo Olivetti|Enzo Ferrari|Silvio Berlusconi
+Chi fondò o contribuì a fondare la Sony?|Akio Morita|Jeff Bezos|Mario Moretti Polegato|Daniel Ek
+Chi fondò o contribuì a fondare Wikipedia?|Jimmy Wales|Enzo Ferrari|Silvio Berlusconi|Ingvar Kamprad
+Chi fondò o contribuì a fondare Spotify?|Daniel Ek|Steve Jobs|Camillo Olivetti|Reed Hastings`,
 "Giochi di società":`
-In quale gioco si usa o si trova questo: il colonnello Mustard?|Cluedo|Gioco dell'oca|Dama|Lupus in Tabula
-In quale gioco si usa o si trova questo: l'attacco alla Kamchatka?|Risiko|Carcassonne|Scrabble|Monopoly
-In quale gioco si usa o si trova questo: le tessere con una lettera e un punteggio?|Scrabble|Risiko|Burraco|Carcassonne
-In quale gioco si usa o si trova questo: indovinare la parola senza dire quelle vietate?|Taboo|Burraco|Dixit|Scacchi
-In quale gioco si usa o si trova questo: il settebello?|Scopa|Dama|Lupus in Tabula|Risiko
-In quale gioco si usa o si trova questo: il jolly e la pinella?|Burraco|Scacchi|UNO|Catan
-In quale gioco si usa o si trova questo: lo scacco matto?|Scacchi|Risiko|Carcassonne|Scopa
-In quale gioco si usa o si trova questo: la damatura?|Dama|Gioco dell'oca|Scacchi|Scrabble
-In quale gioco si usa o si trova questo: i lupi mannari e i contadini?|Lupus in Tabula|Scopa|Burraco|Taboo
-In quale gioco si usa o si trova questo: le strade, le colonie e i coloni?|Catan|Scrabble|Scopa|UNO
-In quale gioco si usa o si trova questo: i meeple su città e campi?|Carcassonne|Monopoly|Dixit|Catan
-In quale gioco si usa o si trova questo: le carte disegnate da sogno?|Dixit|Catan|Scacchi|Cluedo
-*In quale gioco si usa o si trova questo: Parco della Vittoria?|Monopoly|Lupus in Tabula|Catan|Burraco
-*In quale gioco si usa o si trova questo: il cavallo, l'alfiere e la torre?|Scacchi|Lupus in Tabula|UNO|Risiko
-*In quale gioco si usa o si trova questo: il cambio giro e il +4?|UNO|Monopoly|Dama|Burraco
-*In quale gioco si usa o si trova questo: la casella 58 con lo scheletro?|Gioco dell'oca|Carcassonne|Scrabble|Scacchi`,
+In quale gioco si usa o si trova questo: il colonnello Mustard?|Cluedo|Lupus in Tabula|Burraco|Gioco dell'oca
+In quale gioco si usa o si trova questo: l'attacco alla Kamchatka?|Risiko|Dama|UNO|Lupus in Tabula
+In quale gioco si usa o si trova questo: le tessere con una lettera e un punteggio?|Scrabble|Monopoly|Burraco|Carcassonne
+In quale gioco si usa o si trova questo: indovinare la parola senza dire quelle vietate?|Taboo|Dixit|Carcassonne|Gioco dell'oca
+In quale gioco si usa o si trova questo: il settebello?|Scopa|Scacchi|Taboo|Catan
+In quale gioco si usa o si trova questo: il jolly e la pinella?|Burraco|Cluedo|Scacchi|Taboo
+In quale gioco si usa o si trova questo: lo scacco matto?|Scacchi|Cluedo|Carcassonne|Lupus in Tabula
+In quale gioco si usa o si trova questo: la damatura?|Dama|Catan|Burraco|Risiko
+In quale gioco si usa o si trova questo: i lupi mannari e i contadini?|Lupus in Tabula|Cluedo|Scrabble|Scacchi
+In quale gioco si usa o si trova questo: le strade, le colonie e i coloni?|Catan|UNO|Dixit|Lupus in Tabula
+In quale gioco si usa o si trova questo: i meeple su città e campi?|Carcassonne|Gioco dell'oca|Risiko|Dama
+In quale gioco si usa o si trova questo: le carte disegnate da sogno?|Dixit|Scrabble|UNO|Monopoly
+*In quale gioco si usa o si trova questo: Parco della Vittoria?|Monopoly|Scrabble|Catan|Lupus in Tabula
+*In quale gioco si usa o si trova questo: il cavallo, l'alfiere e la torre?|Scacchi|Risiko|Burraco|Gioco dell'oca
+*In quale gioco si usa o si trova questo: il cambio giro e il +4?|UNO|Dama|Catan|Cluedo
+*In quale gioco si usa o si trova questo: la casella 58 con lo scheletro?|Gioco dell'oca|Risiko|Scopa|Dixit`,
 "Mestieri di una volta e di oggi":`
-Che cosa fa di mestiere l'arrotino?|Affila i coltelli|Cuce i vestiti|Lavora il legno pregiato|Alleva le api
-Che cosa fa di mestiere il casaro?|Produce formaggi|Lavora il legno pregiato|Fa il pane|Affila i coltelli
-Che cosa fa di mestiere il mugnaio?|Macina il grano|Produce formaggi|Lavorava nelle risaie|Affila i coltelli
-Che cosa fa di mestiere il ciabattino?|Ripara le scarpe|Affila i coltelli|Vende il carburante|Macina il grano
-Che cosa fa di mestiere l'ebanista?|Lavora il legno pregiato|Fabbrica la carta|Sorveglia chi nuota|Produceva carbone di legna
-Che cosa fa di mestiere il cartaro?|Fabbrica la carta|Cuce i vestiti|Alleva le api|Produceva carbone di legna
-Che cosa fa di mestiere il bottaio?|Costruisce botti|Accendeva i lampioni|Affila i coltelli|Cuce i vestiti
-Che cosa fa di mestiere il carbonaio?|Produceva carbone di legna|Fa il pane|Cuce i vestiti|Alleva le api
-Che cosa fa di mestiere il lampionaio?|Accendeva i lampioni|Costruisce botti|Ripara le scarpe|Vende il carburante
-Che cosa fa di mestiere la mondina?|Lavorava nelle risaie|Sorveglia chi nuota|Cuce i vestiti|Macina il grano
-*Che cosa fa di mestiere il fornaio?|Fa il pane|Accendeva i lampioni|Lavorava nelle risaie|Ripara le scarpe
-*Che cosa fa di mestiere il sarto?|Cuce i vestiti|Accendeva i lampioni|Fabbrica la carta|Ripara le scarpe
-*Che cosa fa di mestiere l'apicoltore?|Alleva le api|Affila i coltelli|Costruisce botti|Produceva carbone di legna
-*Che cosa fa di mestiere il benzinaio?|Vende il carburante|Cuce i vestiti|Costruisce botti|Lavora il legno pregiato
-*Che cosa fa di mestiere il bagnino?|Sorveglia chi nuota|Vende il carburante|Fa il pane|Fabbrica la carta
-*Che cosa fa di mestiere il vigile?|Regola il traffico|Lavora il legno pregiato|Affila i coltelli|Lavorava nelle risaie`}},
+Che cosa fa di mestiere l'arrotino?|Affila i coltelli|Produce formaggi|Vende il carburante|Produceva carbone di legna
+Che cosa fa di mestiere il casaro?|Produce formaggi|Lavora il legno pregiato|Costruisce botti|Regola il traffico
+Che cosa fa di mestiere il mugnaio?|Macina il grano|Costruisce botti|Alleva le api|Cuce i vestiti
+Che cosa fa di mestiere il ciabattino?|Ripara le scarpe|Lavorava nelle risaie|Alleva le api|Fabbrica la carta
+Che cosa fa di mestiere l'ebanista?|Lavora il legno pregiato|Produce formaggi|Vende il carburante|Alleva le api
+Che cosa fa di mestiere il cartaro?|Fabbrica la carta|Sorveglia chi nuota|Vende il carburante|Produceva carbone di legna
+Che cosa fa di mestiere il bottaio?|Costruisce botti|Produce formaggi|Vende il carburante|Regola il traffico
+Che cosa fa di mestiere il carbonaio?|Produceva carbone di legna|Costruisce botti|Lavora il legno pregiato|Ripara le scarpe
+Che cosa fa di mestiere il lampionaio?|Accendeva i lampioni|Produce formaggi|Macina il grano|Affila i coltelli
+Che cosa fa di mestiere la mondina?|Lavorava nelle risaie|Vende il carburante|Sorveglia chi nuota|Ripara le scarpe
+*Che cosa fa di mestiere il fornaio?|Fa il pane|Produceva carbone di legna|Fabbrica la carta|Lavora il legno pregiato
+*Che cosa fa di mestiere il sarto?|Cuce i vestiti|Fabbrica la carta|Affila i coltelli|Ripara le scarpe
+*Che cosa fa di mestiere l'apicoltore?|Alleva le api|Macina il grano|Fa il pane|Accendeva i lampioni
+*Che cosa fa di mestiere il benzinaio?|Vende il carburante|Produceva carbone di legna|Ripara le scarpe|Produce formaggi
+*Che cosa fa di mestiere il bagnino?|Sorveglia chi nuota|Alleva le api|Lavora il legno pregiato|Vende il carburante
+*Che cosa fa di mestiere il vigile?|Regola il traffico|Alleva le api|Accendeva i lampioni|Ripara le scarpe`,
+"Giochi e numeri":`
+Quante carte riceve ogni giocatore all'inizio di una mano di scopa?|Tre|Cinque|Sette|Dieci
+Quante carte ha un mazzo francese senza jolly?|52|40|48|54
+Quanti pezzi ha ogni giocatore all'inizio di una partita a scacchi?|16|12|20|10
+Quanti pedoni ha ogni giocatore a scacchi?|Otto|Sei|Dieci|Dodici
+Quante pedine ha ogni giocatore nella dama italiana?|12|8|16|20
+Quanto fa la somma di due facce opposte di un dado normale?|Sette|Sei|Otto|Cinque
+Quante facce colorate ha il cubo di Rubik?|Sei|Quattro|Otto|Nove
+Quanti numeri ha la roulette francese, zero compreso?|37|36|38|40
+Quante righe ha un sudoku classico?|Nove|Sei|Otto|Dodici`}},
 
 {cat:"Social e meme",ico:"🤳",temi:{
 "Sigle e abbreviazioni":`
-Sui social e in chat, che cosa significa "omg"?|Oh mio Dio|Bella partita, ben giocata|Sto ridendo forte|Domande frequenti
-Sui social e in chat, che cosa significa "btw"?|A proposito|Spiegamelo come se avessi cinque anni|Chi ha pubblicato il post originale|A essere onesti
-Sui social e in chat, che cosa significa "asap"?|Appena possibile|Scuoto la testa|Domande frequenti|Va bene
-Sui social e in chat, che cosa significa "fyi"?|Per tua informazione|Nella vita reale|Chiedetemi qualsiasi cosa|Oggi ho imparato
-Sui social e in chat, che cosa significa "tbt"?|Un ricordo postato di giovedì|Va bene|Oggi ho imparato|Spiegamelo come se avessi cinque anni
-Sui social e in chat, che cosa significa "dm"?|Messaggio privato|Troppo lungo, non l'ho letto|Spiegamelo come se avessi cinque anni|La pagina dei video scelti per te
-Sui social e in chat, che cosa significa "gm"?|Buongiorno|Non adatto al lavoro|Chi ha pubblicato il post originale|Il più grande di tutti i tempi
-Sui social e in chat, che cosa significa "pov"?|Dal punto di vista di|Scuoto la testa|Un ricordo postato di giovedì|Troppo lungo, non l'ho letto
-Sui social e in chat, che cosa significa "nsfw"?|Non adatto al lavoro|Riposa in pace|Il più grande di tutti i tempi|Va bene
-Sui social e in chat, che cosa significa "afk"?|Lontano dalla tastiera|Preparati con me|Nel caso te lo fossi perso|Nella vita reale
-Sui social e in chat, che cosa significa "brb"?|Torno subito|Chi ha pubblicato il post originale|Un ricordo postato di giovedì|Non ti mentirò
-Sui social e in chat, che cosa significa "idk"?|Non lo so|Va bene|Persona che agisce come un personaggio di contorno|Oh mio Dio
-Sui social e in chat, che cosa significa "imho"?|Secondo la mia modesta opinione|La pagina dei video scelti per te|Chiedetemi qualsiasi cosa|Troppo lungo, non l'ho letto
-Sui social e in chat, che cosa significa "diy"?|Fai da te|A essere onesti|Migliori amici per sempre|Dal punto di vista di
-Sui social e in chat, che cosa significa "faq"?|Domande frequenti|Comunque|Nella vita reale|Fai da te
-Sui social e in chat, che cosa significa "rip"?|Riposa in pace|Lontano dalla tastiera|Appena possibile|Troppo lungo, non l'ho letto
-Sui social e in chat, che cosa significa "bff"?|Migliori amici per sempre|La pagina dei video scelti per te|Spiegamelo come se avessi cinque anni|Un ricordo postato di giovedì
-Sui social e in chat, che cosa significa "grwm"?|Preparati con me|Per tua informazione|Spiegamelo come se avessi cinque anni|Va bene
-Sui social e in chat, che cosa significa "ootd"?|L'outfit del giorno|Bella partita, ben giocata|Non lo so|Oggi ho imparato
-Sui social e in chat, che cosa significa "fomo"?|La paura di perdersi qualcosa|L'outfit del giorno|Troppo lungo, non l'ho letto|Migliori amici per sempre
-Sui social e in chat, che cosa significa "goat"?|Il più grande di tutti i tempi|Chiedetemi qualsiasi cosa|Bella partita, ben giocata|Domande frequenti
-Sui social e in chat, che cosa significa "ama"?|Chiedetemi qualsiasi cosa|La gioia di perdersi qualcosa|Oggi ho imparato|Messaggio privato
-Sui social e in chat, che cosa significa "tldr"?|Troppo lungo, non l'ho letto|Ti voglio bene|Migliori amici per sempre|Non adatto al lavoro
-Sui social e in chat, che cosa significa "irl"?|Nella vita reale|Spiegamelo come se avessi cinque anni|Bella partita, ben giocata|Non adatto al lavoro
-Sui social e in chat, che cosa significa "tbh"?|A essere onesti|La paura di perdersi qualcosa|Chi ha pubblicato il post originale|Non ti mentirò
-Sui social e in chat, che cosa significa "smh"?|Scuoto la testa|La paura di perdersi qualcosa|Bella partita, ben giocata|Ti voglio bene
-Sui social e in chat, che cosa significa "ggwp"?|Bella partita, ben giocata|La paura di perdersi qualcosa|Non adatto al lavoro|Migliori amici per sempre
-Sui social e in chat, che cosa significa "npc"?|Persona che agisce come un personaggio di contorno|Domande frequenti|Bella partita, ben giocata|Comunque
-Sui social e in chat, che cosa significa "fyp"?|La pagina dei video scelti per te|Per la vittoria|Sto ridendo forte|Scuoto la testa
-Sui social e in chat, che cosa significa "op"?|Chi ha pubblicato il post originale|Lontano dalla tastiera|La paura di perdersi qualcosa|Preparati con me
-Sui social e in chat, che cosa significa "eli5"?|Spiegamelo come se avessi cinque anni|Nel caso te lo fossi perso|Preparati con me|Se lo sai, lo sai
-Sui social e in chat, che cosa significa "iykyk"?|Se lo sai, lo sai|Domande frequenti|Secondo la mia modesta opinione|Non ti mentirò
-Sui social e in chat, che cosa significa "ngl"?|Non ti mentirò|Riposa in pace|Persona che agisce come un personaggio di contorno|Nella vita reale
-Sui social e in chat, che cosa significa "icymi"?|Nel caso te lo fossi perso|Fai da te|Il più grande di tutti i tempi|Se lo sai, lo sai
-Sui social e in chat, che cosa significa "til"?|Oggi ho imparato|Non ti mentirò|Migliori amici per sempre|Non adatto al lavoro
-Sui social e in chat, che cosa significa "ftw"?|Per la vittoria|Ti voglio bene|Lontano dalla tastiera|A proposito
-Sui social e in chat, che cosa significa "jomo"?|La gioia di perdersi qualcosa|L'outfit del giorno|Ti voglio bene|Oggi ho imparato
-*Sui social e in chat, che cosa significa "lol"?|Sto ridendo forte|Fai da te|Un ricordo postato di giovedì|La gioia di perdersi qualcosa
-*Sui social e in chat, che cosa significa "ok"?|Va bene|Comunque|Migliori amici per sempre|Spiegamelo come se avessi cinque anni
-*Sui social e in chat, che cosa significa "tvb"?|Ti voglio bene|Va bene|Per tua informazione|La paura di perdersi qualcosa
-*Sui social e in chat, che cosa significa "xké"?|Perché|Un ricordo postato di giovedì|Ti voglio bene|Per tua informazione
-*Sui social e in chat, che cosa significa "cmq"?|Comunque|Buongiorno|Domande frequenti|Troppo lungo, non l'ho letto`,
+Sui social e in chat, che cosa significa "omg"?|Oh mio Dio|L'outfit del giorno|Per la vittoria|Non ti mentirò
+Sui social e in chat, che cosa significa "btw"?|A proposito|Non lo so|Riposa in pace|Buongiorno
+Sui social e in chat, che cosa significa "asap"?|Appena possibile|Bella partita, ben giocata|Chi ha pubblicato il post originale|Non lo so
+Sui social e in chat, che cosa significa "fyi"?|Per tua informazione|Torno subito|Perché|Secondo la mia modesta opinione
+Sui social e in chat, che cosa significa "tbt"?|Un ricordo postato di giovedì|Lontano dalla tastiera|Spiegamelo come se avessi cinque anni|Domande frequenti
+Sui social e in chat, che cosa significa "dm"?|Messaggio privato|Va bene|Buongiorno|Non lo so
+Sui social e in chat, che cosa significa "gm"?|Buongiorno|Bella partita, ben giocata|Comunque|Preparati con me
+Sui social e in chat, che cosa significa "pov"?|Dal punto di vista di|Nel caso te lo fossi perso|Troppo lungo, non l'ho letto|A essere onesti
+Sui social e in chat, che cosa significa "nsfw"?|Non adatto al lavoro|Non ti mentirò|Scuoto la testa|Riposa in pace
+Sui social e in chat, che cosa significa "afk"?|Lontano dalla tastiera|La paura di perdersi qualcosa|Dal punto di vista di|Migliori amici per sempre
+Sui social e in chat, che cosa significa "brb"?|Torno subito|Comunque|Buongiorno|Non ti mentirò
+Sui social e in chat, che cosa significa "idk"?|Non lo so|Migliori amici per sempre|Ti voglio bene|Chiedetemi qualsiasi cosa
+Sui social e in chat, che cosa significa "imho"?|Secondo la mia modesta opinione|Sto ridendo forte|A proposito|Oggi ho imparato
+Sui social e in chat, che cosa significa "diy"?|Fai da te|Comunque|Sto ridendo forte|Torno subito
+Sui social e in chat, che cosa significa "faq"?|Domande frequenti|Dal punto di vista di|Torno subito|Riposa in pace
+Sui social e in chat, che cosa significa "rip"?|Riposa in pace|Non ti mentirò|Bella partita, ben giocata|Buongiorno
+Sui social e in chat, che cosa significa "bff"?|Migliori amici per sempre|Torno subito|Oh mio Dio|Domande frequenti
+Sui social e in chat, che cosa significa "grwm"?|Preparati con me|Persona che agisce come un personaggio di contorno|Scuoto la testa|Secondo la mia modesta opinione
+Sui social e in chat, che cosa significa "ootd"?|L'outfit del giorno|Nella vita reale|Non ti mentirò|Oh mio Dio
+Sui social e in chat, che cosa significa "fomo"?|La paura di perdersi qualcosa|Sto ridendo forte|Domande frequenti|Appena possibile
+Sui social e in chat, che cosa significa "goat"?|Il più grande di tutti i tempi|Spiegamelo come se avessi cinque anni|Va bene|Comunque
+Sui social e in chat, che cosa significa "ama"?|Chiedetemi qualsiasi cosa|Nella vita reale|Non adatto al lavoro|Va bene
+Sui social e in chat, che cosa significa "tldr"?|Troppo lungo, non l'ho letto|La paura di perdersi qualcosa|Scuoto la testa|Oh mio Dio
+Sui social e in chat, che cosa significa "irl"?|Nella vita reale|Chiedetemi qualsiasi cosa|Non ti mentirò|Bella partita, ben giocata
+Sui social e in chat, che cosa significa "tbh"?|A essere onesti|A proposito|Spiegamelo come se avessi cinque anni|Dal punto di vista di
+Sui social e in chat, che cosa significa "smh"?|Scuoto la testa|Chi ha pubblicato il post originale|Oggi ho imparato|La gioia di perdersi qualcosa
+Sui social e in chat, che cosa significa "ggwp"?|Bella partita, ben giocata|Scuoto la testa|Va bene|Migliori amici per sempre
+Sui social e in chat, che cosa significa "npc"?|Persona che agisce come un personaggio di contorno|Chi ha pubblicato il post originale|Migliori amici per sempre|Bella partita, ben giocata
+Sui social e in chat, che cosa significa "fyp"?|La pagina dei video scelti per te|Comunque|Perché|Migliori amici per sempre
+Sui social e in chat, che cosa significa "op"?|Chi ha pubblicato il post originale|Secondo la mia modesta opinione|Riposa in pace|Non adatto al lavoro
+Sui social e in chat, che cosa significa "eli5"?|Spiegamelo come se avessi cinque anni|Perché|Per tua informazione|Se lo sai, lo sai
+Sui social e in chat, che cosa significa "iykyk"?|Se lo sai, lo sai|Sto ridendo forte|Oggi ho imparato|Domande frequenti
+Sui social e in chat, che cosa significa "ngl"?|Non ti mentirò|Sto ridendo forte|Per tua informazione|Lontano dalla tastiera
+Sui social e in chat, che cosa significa "icymi"?|Nel caso te lo fossi perso|Non adatto al lavoro|Fai da te|Lontano dalla tastiera
+Sui social e in chat, che cosa significa "til"?|Oggi ho imparato|Sto ridendo forte|La paura di perdersi qualcosa|Riposa in pace
+Sui social e in chat, che cosa significa "ftw"?|Per la vittoria|Un ricordo postato di giovedì|Scuoto la testa|Spiegamelo come se avessi cinque anni
+Sui social e in chat, che cosa significa "jomo"?|La gioia di perdersi qualcosa|Messaggio privato|Perché|Va bene
+*Sui social e in chat, che cosa significa "lol"?|Sto ridendo forte|Non ti mentirò|Messaggio privato|Oggi ho imparato
+*Sui social e in chat, che cosa significa "ok"?|Va bene|Riposa in pace|Appena possibile|Bella partita, ben giocata
+*Sui social e in chat, che cosa significa "tvb"?|Ti voglio bene|Buongiorno|Bella partita, ben giocata|Riposa in pace
+*Sui social e in chat, che cosa significa "xké"?|Perché|Dal punto di vista di|La paura di perdersi qualcosa|Messaggio privato
+*Sui social e in chat, che cosa significa "cmq"?|Comunque|Ti voglio bene|Torno subito|Nella vita reale`,
 "Gergo dei giovani":`
-Nel gergo dei giovani, che cosa vuol dire "cringe"?|Imbarazzante|Un segnale d'allarme|Atmosfera, sensazione|Dare attenzioni a briciole
-Nel gergo dei giovani, che cosa vuol dire "crush"?|Una persona per cui hai una cotta|Un grande miglioramento|Tifare per una coppia|Contenuto fatto per far arrabbiare
-Nel gergo dei giovani, che cosa vuol dire "boomer"?|Persona anziana o fuori dal tempo|Capacità di conquistare|Zittire qualcuno con una risposta|Vantarsi
-Nel gergo dei giovani, che cosa vuol dire "flexare"?|Vantarsi|Amico, fratello|Capacità di conquistare|Tifare per una coppia
-Nel gergo dei giovani, che cosa vuol dire "shippare"?|Tifare per una coppia|Atmosfera, sensazione|Chi si illude|Sparire senza dare spiegazioni
-Nel gergo dei giovani, che cosa vuol dire "ghostare"?|Sparire senza dare spiegazioni|Vantarsi|Chi critica sempre con cattiveria|Atmosfera, sensazione
-Nel gergo dei giovani, che cosa vuol dire "triggerare"?|Far innervosire|Chi si sente il protagonista|Sparire senza dare spiegazioni|Curiosare di nascosto
-Nel gergo dei giovani, che cosa vuol dire "spoilerare"?|Rivelare il finale|Tifare per una coppia|Un segnale d'allarme|Senza mentire
-Nel gergo dei giovani, che cosa vuol dire "droppare"?|Pubblicare o far uscire|Riempire di attenzioni per manipolare|Punti immaginari di fascino|Che dice ciò che pensa senza filtri
-Nel gergo dei giovani, che cosa vuol dire "chillare"?|Rilassarsi|Riempire di attenzioni per manipolare|Una persona per cui hai una cotta|Un grande miglioramento
-Nel gergo dei giovani, che cosa vuol dire "hype"?|Grande attesa|Spaccare, essere fantastici|Scorrere senza sosta notizie negative|Rivelare il finale
-Nel gergo dei giovani, che cosa vuol dire "trollare"?|Provocare per scherzo|Amico, fratello|Spaccare, essere fantastici|Pubblicare o far uscire
-Nel gergo dei giovani, che cosa vuol dire "floppare"?|Fare fiasco|Zittire qualcuno con una risposta|Imbarazzante|Punti immaginari di fascino
-Nel gergo dei giovani, che cosa vuol dire "hater"?|Chi critica sempre con cattiveria|Tenere per sé una scoperta|Scorrere senza sosta notizie negative|Sparire senza dare spiegazioni
-Nel gergo dei giovani, che cosa vuol dire "lurkare"?|Leggere senza mai intervenire|Far innervosire|Un segnale d'allarme|Contenuto fatto per far arrabbiare
-Nel gergo dei giovani, che cosa vuol dire "blastare"?|Zittire qualcuno con una risposta|Provocare per scherzo|Pubblicare o far uscire|Spaccare, essere fantastici
-Nel gergo dei giovani, che cosa vuol dire "stalkerare un profilo"?|Curiosare di nascosto|Fare fiasco|Senza mentire|Atmosfera, sensazione
-Nel gergo dei giovani, che cosa vuol dire "bro"?|Amico, fratello|Provocare per scherzo|Una relazione senza etichetta|Un grande miglioramento
-Nel gergo dei giovani, che cosa vuol dire "killare"?|Eliminare un avversario|Atmosfera, sensazione|Zittire qualcuno con una risposta|Leggere senza mai intervenire
-Nel gergo dei giovani, che cosa vuol dire "lowkey"?|In modo discreto|Una relazione senza etichetta|Atmosfera, sensazione|Un segnale positivo
-Nel gergo dei giovani, che cosa vuol dire "vibe"?|Atmosfera, sensazione|Un segnale positivo|Persona anziana o fuori dal tempo|Sparire senza dare spiegazioni
-Nel gergo dei giovani, che cosa vuol dire "slay"?|Spaccare, essere fantastici|Eliminare un avversario|In modo discreto|Senza mentire
-Nel gergo dei giovani, che cosa vuol dire "rizz"?|Capacità di conquistare|Senza mentire|Un segnale positivo|Grande attesa
-Nel gergo dei giovani, che cosa vuol dire "delulu"?|Chi si illude|Chi critica sempre con cattiveria|Spaccare, essere fantastici|Punti immaginari di fascino
-Nel gergo dei giovani, che cosa vuol dire "red flag"?|Un segnale d'allarme|Amico, fratello|Contenuto fatto per far arrabbiare|Persona anziana o fuori dal tempo
-Nel gergo dei giovani, che cosa vuol dire "green flag"?|Un segnale positivo|Zittire qualcuno con una risposta|Chi si illude|Fare fiasco
-Nel gergo dei giovani, che cosa vuol dire "sus"?|Sospetto|Curiosare di nascosto|Contenuto fatto per far arrabbiare|Pubblicare o far uscire
-Nel gergo dei giovani, che cosa vuol dire "based"?|Che dice ciò che pensa senza filtri|Curiosare di nascosto|Spaccare, essere fantastici|Un grande miglioramento
-Nel gergo dei giovani, che cosa vuol dire "camperare"?|Stare fermi ad aspettare gli avversari|Una relazione senza etichetta|Un segnale d'allarme|Sospetto
-Nel gergo dei giovani, che cosa vuol dire "main character"?|Chi si sente il protagonista|Zittire qualcuno con una risposta|Imbarazzante|Tenere per sé una scoperta
-Nel gergo dei giovani, che cosa vuol dire "situationship"?|Una relazione senza etichetta|Rilassarsi|Fare fiasco|Amico, fratello
-Nel gergo dei giovani, che cosa vuol dire "glow up"?|Un grande miglioramento|Senza mentire|Far innervosire|Fare fiasco
-Nel gergo dei giovani, che cosa vuol dire "snitchare"?|Fare la spia|Contenuto fatto per far arrabbiare|Far innervosire|Scorrere senza sosta notizie negative
-Nel gergo dei giovani, che cosa vuol dire "no cap"?|Senza mentire|Fare fiasco|Chi si illude|Eliminare un avversario
-Nel gergo dei giovani, che cosa vuol dire "gatekeeping"?|Tenere per sé una scoperta|Capacità di conquistare|Senza mentire|Eliminare un avversario
-Nel gergo dei giovani, che cosa vuol dire "rage bait"?|Contenuto fatto per far arrabbiare|Riempire di attenzioni per manipolare|Sospetto|Zittire qualcuno con una risposta
-Nel gergo dei giovani, che cosa vuol dire "breadcrumbing"?|Dare attenzioni a briciole|Rilassarsi|Contenuto fatto per far arrabbiare|Grande attesa
-Nel gergo dei giovani, che cosa vuol dire "love bombing"?|Riempire di attenzioni per manipolare|Punti immaginari di fascino|Un segnale positivo|Capacità di conquistare
-Nel gergo dei giovani, che cosa vuol dire "doomscrolling"?|Scorrere senza sosta notizie negative|Punti immaginari di fascino|Zittire qualcuno con una risposta|Rilassarsi
-Nel gergo dei giovani, che cosa vuol dire "aura points"?|Punti immaginari di fascino|Chi si sente il protagonista|Leggere senza mai intervenire|Una persona per cui hai una cotta`,
+Nel gergo dei giovani, che cosa vuol dire "cringe"?|Imbarazzante|Stare fermi ad aspettare gli avversari|Fare fiasco|Dare attenzioni a briciole
+Nel gergo dei giovani, che cosa vuol dire "crush"?|Una persona per cui hai una cotta|Tenere per sé una scoperta|Un segnale positivo|Una relazione senza etichetta
+Nel gergo dei giovani, che cosa vuol dire "boomer"?|Persona anziana o fuori dal tempo|Contenuto fatto per far arrabbiare|Tifare per una coppia|Scorrere senza sosta notizie negative
+Nel gergo dei giovani, che cosa vuol dire "flexare"?|Vantarsi|Tenere per sé una scoperta|Chi critica sempre con cattiveria|Rilassarsi
+Nel gergo dei giovani, che cosa vuol dire "shippare"?|Tifare per una coppia|Far innervosire|Grande attesa|Una relazione senza etichetta
+Nel gergo dei giovani, che cosa vuol dire "ghostare"?|Sparire senza dare spiegazioni|Persona anziana o fuori dal tempo|Atmosfera, sensazione|Sospetto
+Nel gergo dei giovani, che cosa vuol dire "triggerare"?|Far innervosire|Sparire senza dare spiegazioni|Un segnale positivo|Rilassarsi
+Nel gergo dei giovani, che cosa vuol dire "spoilerare"?|Rivelare il finale|Stare fermi ad aspettare gli avversari|Una persona per cui hai una cotta|Rilassarsi
+Nel gergo dei giovani, che cosa vuol dire "droppare"?|Pubblicare o far uscire|Rilassarsi|Tenere per sé una scoperta|Dare attenzioni a briciole
+Nel gergo dei giovani, che cosa vuol dire "chillare"?|Rilassarsi|Sospetto|Vantarsi|Chi si sente il protagonista
+Nel gergo dei giovani, che cosa vuol dire "hype"?|Grande attesa|Sospetto|Leggere senza mai intervenire|Imbarazzante
+Nel gergo dei giovani, che cosa vuol dire "trollare"?|Provocare per scherzo|Curiosare di nascosto|Tifare per una coppia|Una persona per cui hai una cotta
+Nel gergo dei giovani, che cosa vuol dire "floppare"?|Fare fiasco|Zittire qualcuno con una risposta|Chi critica sempre con cattiveria|Chi si sente il protagonista
+Nel gergo dei giovani, che cosa vuol dire "hater"?|Chi critica sempre con cattiveria|Chi si sente il protagonista|Spaccare, essere fantastici|Leggere senza mai intervenire
+Nel gergo dei giovani, che cosa vuol dire "lurkare"?|Leggere senza mai intervenire|Atmosfera, sensazione|Dare attenzioni a briciole|Sparire senza dare spiegazioni
+Nel gergo dei giovani, che cosa vuol dire "blastare"?|Zittire qualcuno con una risposta|Senza mentire|Contenuto fatto per far arrabbiare|Rivelare il finale
+Nel gergo dei giovani, che cosa vuol dire "stalkerare un profilo"?|Curiosare di nascosto|Atmosfera, sensazione|Fare fiasco|Riempire di attenzioni per manipolare
+Nel gergo dei giovani, che cosa vuol dire "bro"?|Amico, fratello|Zittire qualcuno con una risposta|Rivelare il finale|Tenere per sé una scoperta
+Nel gergo dei giovani, che cosa vuol dire "killare"?|Eliminare un avversario|Curiosare di nascosto|Sospetto|Dare attenzioni a briciole
+Nel gergo dei giovani, che cosa vuol dire "lowkey"?|In modo discreto|Amico, fratello|Sospetto|Eliminare un avversario
+Nel gergo dei giovani, che cosa vuol dire "vibe"?|Atmosfera, sensazione|Un grande miglioramento|Contenuto fatto per far arrabbiare|Fare la spia
+Nel gergo dei giovani, che cosa vuol dire "slay"?|Spaccare, essere fantastici|Chi si sente il protagonista|Sparire senza dare spiegazioni|Tifare per una coppia
+Nel gergo dei giovani, che cosa vuol dire "rizz"?|Capacità di conquistare|Eliminare un avversario|Vantarsi|Un segnale d'allarme
+Nel gergo dei giovani, che cosa vuol dire "delulu"?|Chi si illude|Dare attenzioni a briciole|Imbarazzante|Fare fiasco
+Nel gergo dei giovani, che cosa vuol dire "red flag"?|Un segnale d'allarme|Far innervosire|Tenere per sé una scoperta|Persona anziana o fuori dal tempo
+Nel gergo dei giovani, che cosa vuol dire "green flag"?|Un segnale positivo|Sparire senza dare spiegazioni|Curiosare di nascosto|Un grande miglioramento
+Nel gergo dei giovani, che cosa vuol dire "sus"?|Sospetto|Far innervosire|In modo discreto|Pubblicare o far uscire
+Nel gergo dei giovani, che cosa vuol dire "based"?|Che dice ciò che pensa senza filtri|Chi critica sempre con cattiveria|Leggere senza mai intervenire|Far innervosire
+Nel gergo dei giovani, che cosa vuol dire "camperare"?|Stare fermi ad aspettare gli avversari|Sparire senza dare spiegazioni|Un segnale d'allarme|Senza mentire
+Nel gergo dei giovani, che cosa vuol dire "main character"?|Chi si sente il protagonista|Vantarsi|Eliminare un avversario|Contenuto fatto per far arrabbiare
+Nel gergo dei giovani, che cosa vuol dire "situationship"?|Una relazione senza etichetta|Far innervosire|Contenuto fatto per far arrabbiare|Chi si sente il protagonista
+Nel gergo dei giovani, che cosa vuol dire "glow up"?|Un grande miglioramento|Capacità di conquistare|Scorrere senza sosta notizie negative|Sospetto
+Nel gergo dei giovani, che cosa vuol dire "snitchare"?|Fare la spia|Punti immaginari di fascino|Spaccare, essere fantastici|Rilassarsi
+Nel gergo dei giovani, che cosa vuol dire "no cap"?|Senza mentire|Fare la spia|Leggere senza mai intervenire|Contenuto fatto per far arrabbiare
+Nel gergo dei giovani, che cosa vuol dire "gatekeeping"?|Tenere per sé una scoperta|In modo discreto|Chi si illude|Stare fermi ad aspettare gli avversari
+Nel gergo dei giovani, che cosa vuol dire "rage bait"?|Contenuto fatto per far arrabbiare|Punti immaginari di fascino|Rivelare il finale|Persona anziana o fuori dal tempo
+Nel gergo dei giovani, che cosa vuol dire "breadcrumbing"?|Dare attenzioni a briciole|Un segnale d'allarme|Una persona per cui hai una cotta|Eliminare un avversario
+Nel gergo dei giovani, che cosa vuol dire "love bombing"?|Riempire di attenzioni per manipolare|Chi si sente il protagonista|Rilassarsi|Sospetto
+Nel gergo dei giovani, che cosa vuol dire "doomscrolling"?|Scorrere senza sosta notizie negative|Una relazione senza etichetta|Curiosare di nascosto|Chi si illude
+Nel gergo dei giovani, che cosa vuol dire "aura points"?|Punti immaginari di fascino|Spaccare, essere fantastici|Pubblicare o far uscire|Amico, fratello`,
 "Che social è?":`
-Quale piattaforma è famosa per i cinguettii, prima di cambiare nome?|X|Spotify|Discord|Pinterest
-Quale piattaforma è famosa per il curriculum e le offerte di lavoro?|LinkedIn|TikTok|Snapchat|Tumblr
-Quale piattaforma è famosa per le bacheche di immagini e idee?|Pinterest|Twitch|Vine|X
-Quale piattaforma è famosa per le dirette di chi gioca ai videogiochi?|Twitch|Tinder|Facebook|Vine
-Quale piattaforma è famosa per l'aeroplanino di carta?|Telegram|Tinder|Instagram|Vine
-Quale piattaforma è famosa per i server con canali vocali per giocatori?|Discord|Zoom|Instagram|Pinterest
-Quale piattaforma è famosa per le foto scattate insieme dalle due fotocamere?|BeReal|Facebook|WhatsApp|Discord
-Quale piattaforma è famosa per le storie e i Reel?|Instagram|Telegram|Reddit|Snapchat
-Quale piattaforma è famosa per i subreddit?|Reddit|X|BeReal|Zoom
-Quale piattaforma è famosa per le playlist e il Wrapped di fine anno?|Spotify|Zoom|Facebook|Flickr
-Quale piattaforma è famosa per le videochiamate di lavoro esplose nel 2020?|Zoom|Tinder|Tumblr|LinkedIn
-Quale piattaforma è famosa per le lenti e i filtri con le orecchie da cane, dal 2015?|Snapchat|WhatsApp|Telegram|Facebook
-Quale piattaforma è famosa per l'alieno arancione Snoo?|Reddit|YouTube|LinkedIn|Tinder
-Quale piattaforma è famosa per i profili "Top fan" e gli eventi di compleanno?|Facebook|Snapchat|Spotify|Telegram
-Quale piattaforma è famosa per lo swipe a destra?|Tinder|Facebook|Zoom|YouTube
-Quale piattaforma è famosa per le fotografie condivise da fotografi, con la F e la R rosa e blu?|Flickr|Vine|Instagram|Telegram
-Quale piattaforma è famosa per i video di sei secondi, chiusa nel 2017?|Vine|Pinterest|Facebook|Clubhouse
-Quale piattaforma è famosa per il post lungo e gli applausi?|Medium|Discord|Clubhouse|Reddit
-Quale piattaforma è famosa per i blog a tema con i reblog?|Tumblr|YouTube|Vine|Telegram
-Quale piattaforma è famosa per le stanze solo audio lanciate nel 2020?|Clubhouse|Zoom|BeReal|Discord
-*Quale piattaforma è famosa per i video con i balletti e lo scorrimento infinito?|TikTok|BeReal|Discord|Pinterest
-*Quale piattaforma è famosa per il simbolo di una cornetta in un fumetto verde?|WhatsApp|Pinterest|YouTube|Spotify
-*Quale piattaforma è famosa per il pulsante rosso con il triangolo bianco?|YouTube|TikTok|Tinder|LinkedIn
-*Quale piattaforma è famosa per la lettera "f" bianca su fondo blu?|Facebook|X|Instagram|Zoom
-*Quale piattaforma è famosa per il fantasmino bianco su fondo giallo?|Snapchat|Flickr|Spotify|TikTok
-*Quale piattaforma è famosa per la macchina fotografica colorata nel logo?|Instagram|Zoom|TikTok|Vine`,
+Quale piattaforma è famosa per i cinguettii, prima di cambiare nome?|X|Tinder|TikTok|Vine
+Quale piattaforma è famosa per il curriculum e le offerte di lavoro?|LinkedIn|Twitch|Spotify|Telegram
+Quale piattaforma è famosa per le bacheche di immagini e idee?|Pinterest|Clubhouse|Snapchat|YouTube
+Quale piattaforma è famosa per le dirette di chi gioca ai videogiochi?|Twitch|Flickr|Reddit|Pinterest
+Quale piattaforma è famosa per l'aeroplanino di carta?|Telegram|TikTok|Medium|Discord
+Quale piattaforma è famosa per i server con canali vocali per giocatori?|Discord|Tinder|YouTube|Spotify
+Quale piattaforma è famosa per le foto scattate insieme dalle due fotocamere?|BeReal|Clubhouse|X|Vine
+Quale piattaforma è famosa per i subreddit?|Reddit|Pinterest|Vine|Tumblr
+Quale piattaforma è famosa per le playlist e il Wrapped di fine anno?|Spotify|LinkedIn|Pinterest|Twitch
+Quale piattaforma è famosa per le videochiamate di lavoro esplose nel 2020?|Zoom|Flickr|Reddit|Telegram
+Quale piattaforma è famosa per le lenti e i filtri con le orecchie da cane, dal 2015?|Snapchat|Zoom|WhatsApp|X
+Quale piattaforma è famosa per l'alieno Snoo?|Reddit|Discord|Pinterest|Twitch
+Quale piattaforma è famosa per lo swipe a destra?|Tinder|Spotify|Clubhouse|BeReal
+Quale piattaforma è famosa per le fotografie condivise da fotografi, con un pallino blu e uno rosa nel logo?|Flickr|LinkedIn|Discord|TikTok
+Quale piattaforma è famosa per i video di sei secondi, chiusa nel 2017?|Vine|Twitch|Medium|WhatsApp
+Quale piattaforma è famosa per il post lungo e gli applausi?|Medium|Facebook|Flickr|Clubhouse
+Quale piattaforma è famosa per i blog a tema con i reblog?|Tumblr|Medium|Clubhouse|Reddit
+Quale piattaforma è famosa per le stanze solo audio lanciate nel 2020?|Clubhouse|WhatsApp|BeReal|Snapchat
+*Quale piattaforma è famosa per i video con i balletti e lo scorrimento infinito?|TikTok|Spotify|Vine|Telegram
+*Quale piattaforma è famosa per il simbolo di una cornetta in un fumetto verde?|WhatsApp|Facebook|Medium|Twitch
+*Quale piattaforma è famosa per il pulsante rosso con il triangolo bianco?|YouTube|X|Telegram|Vine
+*Quale piattaforma è famosa per la lettera "f" bianca su fondo blu?|Facebook|Reddit|BeReal|LinkedIn
+*Quale piattaforma è famosa per il fantasmino bianco su fondo giallo?|Snapchat|Twitch|Discord|Reddit
+*Quale piattaforma è famosa per la macchina fotografica colorata nel logo?|Instagram|Twitch|Pinterest|Tumblr`,
 "Che anno era?":`
-In quale anno fu lanciato o fondato Facebook?|2004|2001|1997|2016
-In quale anno fu lanciato o fondato YouTube?|2005|1998|2002|2006
-In quale anno fu lanciato o fondato Instagram?|2010|2003|1998|2009
-In quale anno fu lanciato o fondato WhatsApp?|2009|2011|2010|2013
-In quale anno fu lanciato o fondato Twitter?|2006|2003|2018|1994
-In quale anno fu lanciato o fondato Snapchat?|2011|2012|1999|2002
-In quale anno fu lanciato o fondato Telegram?|2013|2018|2014|2012
-In quale anno fu lanciato o fondato Spotify?|2008|2003|2015|2012
-In quale anno fu lanciato o fondato Pinterest?|2010|2007|2003|2011
-In quale anno fu lanciato o fondato Twitch?|2011|2009|1999|2012
-In quale anno fu lanciato o fondato Discord?|2015|2008|2014|2012
-In quale anno fu lanciato o fondato Reddit?|2005|2014|1998|2008
-In quale anno fu lanciato o fondato LinkedIn?|2003|2002|2005|2012
-In quale anno fu lanciato o fondato MySpace?|2003|1998|2001|1991
-In quale anno fu lanciato o fondato Tumblr?|2007|2000|2006|1995
-In quale anno fu lanciato o fondato Skype?|2003|2006|1998|2008
-In quale anno fu lanciato o fondato Threads?|2023|2014|2022|2020
-In quale anno fu lanciato o fondato Vine?|2013|2020|2011|2006
-In quale anno fu lanciato o fondato BeReal?|2020|2015|2016|2011
-In quale anno fu lanciato o fondato Google?|1998|1986|1991|1999
-In quale anno fu lanciato o fondato Netflix?|1997|1990|1995|2000
-In quale anno fu lanciato o fondato Wikipedia?|2001|1992|1996|2006
-In quale anno fu lanciato o fondato Gmail?|2004|2005|1995|2016
-In quale anno fu lanciato o fondato ChatGPT?|2022|2010|2013|2019`,
+In quale anno fu lanciato Facebook?|2004|2013|2001|1992
+In quale anno fu lanciato YouTube?|2005|1993|1998|2014
+In quale anno fu lanciato Instagram?|2010|2022|2015|2017
+In quale anno fu lanciato WhatsApp?|2009|2014|2000|2005
+In quale anno fu lanciato Twitter?|2006|2008|2009|2013
+In quale anno fu lanciato Snapchat?|2011|2006|2020|1999
+In quale anno fu lanciato Telegram?|2013|2004|2017|2006
+In quale anno fu lanciato Spotify?|2008|2015|2017|2010
+In quale anno fu lanciato Pinterest?|2010|2019|2003|2017
+In quale anno fu lanciato Twitch?|2011|2013|2014|2010
+In quale anno fu lanciato Discord?|2015|2020|2011|2006
+In quale anno fu lanciato Reddit?|2005|2006|2012|2004
+In quale anno fu lanciato LinkedIn?|2003|2015|1996|2012
+In quale anno fu lanciato MySpace?|2003|2000|2015|1999
+In quale anno fu lanciato Tumblr?|2007|2009|2005|2016
+In quale anno fu lanciato Skype?|2003|1996|1994|2010
+In quale anno fu lanciato Threads?|2023|2021|2018|2022
+In quale anno fu lanciato Vine?|2013|2025|2006|2009
+In quale anno fu lanciato Wikipedia?|2001|1997|2006|2003
+In quale anno fu lanciato Gmail?|2004|2005|2007|1997
+In quale anno fu lanciato ChatGPT?|2022|2020|2018|2015`,
 "Il meme nascosto":`
-A quale meme corrisponde questa descrizione: un ragazzo che si volta a guardare un'altra ragazza?|Il fidanzato distratto|Drake Hotline Bling|Harlem Shake|Harambe
-A quale meme corrisponde questa descrizione: un cane Shiba Inu con scritte sgrammaticate?|Doge|Il fidanzato distratto|Spider-Man che si indica|Roll Safe
-A quale meme corrisponde questa descrizione: una donna che urla contro un gatto a tavola?|Donna che urla al gatto|Harambe|La "S" cool|Community, Troy con le pizze
-A quale meme corrisponde questa descrizione: una bambina che sorride davanti a una casa in fiamme?|Disaster Girl|L'uovo di Instagram|Moo Deng|La "S" cool
-A quale meme corrisponde questa descrizione: una rana verde dei fumetti?|Pepe the Frog|Success Kid|Ice Bucket Challenge|Trollface
-A quale meme corrisponde questa descrizione: un gatto sempre imbronciato?|Grumpy Cat|Galaxy Brain|Harambe|Harlem Shake
-A quale meme corrisponde questa descrizione: un cane seduto tra le fiamme che dice che va tutto bene?|This Is Fine|Nyan Cat|Pepe the Frog|Rickroll
-A quale meme corrisponde questa descrizione: un gatto con il corpo di biscotto e la scia arcobaleno?|Nyan Cat|Harlem Shake|Community, Troy con le pizze|Coffin Dance
-A quale meme corrisponde questa descrizione: un link che ti porta a una canzone di Rick Astley?|Rickroll|La "S" cool|Spider-Man che si indica|Grumpy Cat
-A quale meme corrisponde questa descrizione: un bambino sulla spiaggia con il pugno chiuso?|Success Kid|Pepe the Frog|Mannequin Challenge|Coffin Dance
-A quale meme corrisponde questa descrizione: un cantante che rifiuta una cosa e ne approva un'altra?|Drake Hotline Bling|Harambe|Trollface|L'uovo di Instagram
-A quale meme corrisponde questa descrizione: gente che resta immobile mentre una telecamera gira?|Mannequin Challenge|Galaxy Brain|The Dress|Donna che urla al gatto
-A quale meme corrisponde questa descrizione: persone che si versano acqua gelata addosso?|Ice Bucket Challenge|L'uovo di Instagram|Rickroll|Pepe the Frog
-A quale meme corrisponde questa descrizione: un gorilla dello zoo di Cincinnati?|Harambe|Mannequin Challenge|La "S" cool|Il fidanzato distratto
-A quale meme corrisponde questa descrizione: due pulsanti rossi e un uomo che suda?|Two Buttons|La signora della matematica|Drake Hotline Bling|The Dress
-A quale meme corrisponde questa descrizione: Spider-Man che indica un altro Spider-Man?|Spider-Man che si indica|Coffin Dance|Success Kid|Two Buttons
-A quale meme corrisponde questa descrizione: un uomo anziano che sorride con dolore e una tazza in mano?|Hide the Pain Harold|Trollface|This Is Fine|Two Buttons
-A quale meme corrisponde questa descrizione: una donna confusa circondata da formule?|La signora della matematica|Hide the Pain Harold|Two Buttons|Grumpy Cat
-A quale meme corrisponde questa descrizione: un uomo che si tocca la tempia con il dito?|Roll Safe|Grumpy Cat|Disaster Girl|La signora della matematica
-A quale meme corrisponde questa descrizione: il cervello che si illumina sempre di più?|Galaxy Brain|Spider-Man che si indica|L'uovo di Instagram|Nyan Cat
-A quale meme corrisponde questa descrizione: ballerini in nero con una bara in spalla?|Coffin Dance|Doge|Ice Bucket Challenge|Success Kid
-A quale meme corrisponde questa descrizione: una faccia da troll che sghignazza?|Trollface|Pepe the Frog|The Dress|Spider-Man che si indica
-A quale meme corrisponde questa descrizione: un vestito che alcuni vedono blu e nero, altri bianco e oro?|The Dress|Community, Troy con le pizze|Disaster Girl|Roll Safe
-A quale meme corrisponde questa descrizione: un uovo che batté il record di like su Instagram?|L'uovo di Instagram|Trollface|Drake Hotline Bling|Mannequin Challenge
-A quale meme corrisponde questa descrizione: una folla di balli improvvisi con un solo ballerino all'inizio?|Harlem Shake|Donna che urla al gatto|La signora della matematica|This Is Fine
-A quale meme corrisponde questa descrizione: un ragazzo che entra con le pizze e trova il caos?|Community, Troy con le pizze|Hide the Pain Harold|Harambe|Galaxy Brain
-A quale meme corrisponde questa descrizione: due serpenti intrecciati a forma di S su ogni diario degli anni Novanta?|La "S" cool|Donna che urla al gatto|Two Buttons|Roll Safe
-A quale meme corrisponde questa descrizione: un ippopotamo pigmeo della Thailandia diventato star nel 2024?|Moo Deng|La "S" cool|Drake Hotline Bling|Roll Safe`,
+A quale meme corrisponde questa descrizione: un ragazzo che si volta a guardare un'altra ragazza?|Il fidanzato distratto|Nyan Cat|L'uovo di Instagram|Doge
+A quale meme corrisponde questa descrizione: un cane Shiba Inu con scritte sgrammaticate?|Doge|Il fidanzato distratto|This Is Fine|La signora della matematica
+A quale meme corrisponde questa descrizione: una donna che urla contro un gatto a tavola?|Donna che urla al gatto|Mannequin Challenge|Harlem Shake|Il fidanzato distratto
+A quale meme corrisponde questa descrizione: una bambina che sorride davanti a una casa in fiamme?|Disaster Girl|Coffin Dance|Hide the Pain Harold|Grumpy Cat
+A quale meme corrisponde questa descrizione: una rana verde dei fumetti?|Pepe the Frog|Donna che urla al gatto|Roll Safe|Doge
+A quale meme corrisponde questa descrizione: un gatto sempre imbronciato?|Grumpy Cat|Disaster Girl|Hide the Pain Harold|Doge
+A quale meme corrisponde questa descrizione: un cane seduto tra le fiamme che dice che va tutto bene?|This Is Fine|L'uovo di Instagram|La signora della matematica|Mannequin Challenge
+A quale meme corrisponde questa descrizione: un gatto con il corpo di biscotto e la scia arcobaleno?|Nyan Cat|Galaxy Brain|Mannequin Challenge|The Dress
+A quale meme corrisponde questa descrizione: un link che ti porta a una canzone di Rick Astley?|Rickroll|La signora della matematica|L'uovo di Instagram|The Dress
+A quale meme corrisponde questa descrizione: un bambino sulla spiaggia con il pugno chiuso?|Success Kid|Coffin Dance|Drake Hotline Bling|Donna che urla al gatto
+A quale meme corrisponde questa descrizione: un cantante che rifiuta una cosa e ne approva un'altra?|Drake Hotline Bling|Pepe the Frog|Two Buttons|The Dress
+A quale meme corrisponde questa descrizione: gente che resta immobile mentre una telecamera gira?|Mannequin Challenge|Nyan Cat|Two Buttons|Harlem Shake
+A quale meme corrisponde questa descrizione: persone che si versano acqua gelata addosso?|Ice Bucket Challenge|Nyan Cat|Roll Safe|Pepe the Frog
+A quale meme corrisponde questa descrizione: un gorilla dello zoo di Cincinnati?|Harambe|Galaxy Brain|Donna che urla al gatto|Moo Deng
+A quale meme corrisponde questa descrizione: due pulsanti rossi e un uomo che suda?|Two Buttons|Harambe|The Dress|Roll Safe
+A quale meme corrisponde questa descrizione: Spider-Man che indica un altro Spider-Man?|Spider-Man che si indica|Doge|L'uovo di Instagram|Grumpy Cat
+A quale meme corrisponde questa descrizione: un uomo anziano che sorride con dolore e una tazza in mano?|Hide the Pain Harold|Ice Bucket Challenge|Two Buttons|Donna che urla al gatto
+A quale meme corrisponde questa descrizione: una donna confusa circondata da formule?|La signora della matematica|Disaster Girl|Harambe|Roll Safe
+A quale meme corrisponde questa descrizione: un uomo che si tocca la tempia con il dito?|Roll Safe|Harlem Shake|Donna che urla al gatto|Drake Hotline Bling
+A quale meme corrisponde questa descrizione: il cervello che si illumina sempre di più?|Galaxy Brain|Trollface|Success Kid|La signora della matematica
+A quale meme corrisponde questa descrizione: ballerini in nero con una bara in spalla?|Coffin Dance|Il fidanzato distratto|Donna che urla al gatto|The Dress
+A quale meme corrisponde questa descrizione: una faccia da troll che sghignazza?|Trollface|Harambe|Rickroll|Roll Safe
+A quale meme corrisponde questa descrizione: un vestito che alcuni vedono blu e nero, altri bianco e oro?|The Dress|This Is Fine|Donna che urla al gatto|Rickroll
+A quale meme corrisponde questa descrizione: un uovo che batté il record di like su Instagram?|L'uovo di Instagram|Il fidanzato distratto|Spider-Man che si indica|This Is Fine
+A quale meme corrisponde questa descrizione: una folla di balli improvvisi con un solo ballerino all'inizio?|Harlem Shake|Doge|Coffin Dance|Donna che urla al gatto
+A quale meme corrisponde questa descrizione: un ippopotamo pigmeo della Thailandia diventato star nel 2024?|Moo Deng|Ice Bucket Challenge|Grumpy Cat|Donna che urla al gatto`,
 "Tormentoni italiani":`
-Chi o che cosa ha reso celebre questo tormentone: "Non ce n'è coviddi"?|Una bagnante di Mondello|René Ferretti in Boris|Le lezioni su TikTok di Elisa Esposito|Una canzone per bambini del 2012
-Chi o che cosa ha reso celebre questo tormentone: "Buongiornissimo, kaffè?"?|I meme sui post degli adulti su Facebook|Gomorra - La serie|Morgan a Sanremo 2020|Una bagnante di Mondello
-Chi o che cosa ha reso celebre questo tormentone: "Saluta Andonio"?|Un video diventato virale a Napoli|Gomorra - La serie|Una bagnante di Mondello|Morgan contro Bugo a Sanremo
-Chi o che cosa ha reso celebre questo tormentone: "Il corsivo parlato, il cörsivœ"?|Le lezioni su TikTok di Elisa Esposito|Donato, il salumiere di Napoli|Fabio Rovazzi|Morgan contro Bugo a Sanremo
-Chi o che cosa ha reso celebre questo tormentone: "Con la mollica o senza?"?|Donato, il salumiere di Napoli|I meme sui post degli adulti su Facebook|Una canzone per bambini del 2012|René Ferretti in Boris
-Chi o che cosa ha reso celebre questo tormentone: "Le brutte intenzioni, la maleducazione"?|Morgan contro Bugo a Sanremo|Duccio in Boris|Fabio Rovazzi|Una canzone per bambini del 2012
-Chi o che cosa ha reso celebre questo tormentone: "Bugo dov'è?"?|Morgan a Sanremo 2020|René Ferretti in Boris|I meme sui post degli adulti su Facebook|Morgan contro Bugo a Sanremo
-Chi o che cosa ha reso celebre questo tormentone: "Andiamo a comandare"?|Fabio Rovazzi|Una canzone per bambini del 2012|I meme sui post degli adulti su Facebook|Un video diventato virale a Napoli
-Chi o che cosa ha reso celebre questo tormentone: "Pulcino Pio"?|Una canzone per bambini del 2012|Morgan a Sanremo 2020|Morgan contro Bugo a Sanremo|Donato, il salumiere di Napoli
-Chi o che cosa ha reso celebre questo tormentone: "Tutto molto interessante"?|Fabio Rovazzi|Un video diventato virale a Napoli|Morgan contro Bugo a Sanremo|I meme sui post degli adulti su Facebook
-Chi o che cosa ha reso celebre questo tormentone: "Stai senza pensieri"?|Gomorra - La serie|Fabio Rovazzi|Una bagnante di Mondello|Una canzone per bambini del 2012
-Chi o che cosa ha reso celebre questo tormentone: "Dai, dai, dai!" sul set?|René Ferretti in Boris|Un video diventato virale a Napoli|Duccio in Boris|Morgan contro Bugo a Sanremo
-Chi o che cosa ha reso celebre questo tormentone: "Apri tutto, smarmella"?|Duccio in Boris|Donato, il salumiere di Napoli|Le lezioni su TikTok di Elisa Esposito|Morgan contro Bugo a Sanremo`,
+Chi o che cosa ha reso celebre questo tormentone: "Non ce n'è coviddi"?|Una bagnante di Mondello|Fabio Rovazzi|Donato, il salumiere di Napoli|Duccio in Boris
+Chi o che cosa ha reso celebre questo tormentone: "Buongiornissimo, kaffè?"?|I meme sui post degli adulti su Facebook|René Ferretti in Boris|Morgan contro Bugo a Sanremo|Le lezioni su TikTok di Elisa Esposito
+Chi o che cosa ha reso celebre questo tormentone: "Il corsivo parlato, il cörsivœ"?|Le lezioni su TikTok di Elisa Esposito|Fabio Rovazzi|I meme sui post degli adulti su Facebook|Gomorra - La serie
+Chi o che cosa ha reso celebre questo tormentone: "Con la mollica o senza?"?|Donato, il salumiere di Napoli|Una bagnante di Mondello|I meme sui post degli adulti su Facebook|Una canzone per bambini del 2012
+Chi o che cosa ha reso celebre questo tormentone: "Le brutte intenzioni, la maleducazione"?|Morgan contro Bugo a Sanremo|Duccio in Boris|Una bagnante di Mondello|Una canzone per bambini del 2012
+Chi o che cosa ha reso celebre questo tormentone: "Andiamo a comandare"?|Fabio Rovazzi|Una canzone per bambini del 2012|Duccio in Boris|Morgan contro Bugo a Sanremo
+Chi o che cosa ha reso celebre questo tormentone: "Pulcino Pio"?|Una canzone per bambini del 2012|Donato, il salumiere di Napoli|Gomorra - La serie|I meme sui post degli adulti su Facebook
+Chi o che cosa ha reso celebre questo tormentone: "Tutto molto interessante"?|Fabio Rovazzi|I meme sui post degli adulti su Facebook|Duccio in Boris|René Ferretti in Boris
+Chi o che cosa ha reso celebre questo tormentone: "Stai senza pensieri"?|Gomorra - La serie|Fabio Rovazzi|Duccio in Boris|Donato, il salumiere di Napoli
+Chi o che cosa ha reso celebre questo tormentone: "Dai, dai, dai!" sul set?|René Ferretti in Boris|Le lezioni su TikTok di Elisa Esposito|Morgan contro Bugo a Sanremo|Gomorra - La serie
+Chi o che cosa ha reso celebre questo tormentone: "Apri tutto, smarmella"?|Duccio in Boris|Fabio Rovazzi|I meme sui post degli adulti su Facebook|René Ferretti in Boris`,
 "Personaggi del web":`
-Per che cosa è diventato famoso Khaby Lame?|Per i video muti che smontano i life hack|Per i video surreali e il podcast|Per le notizie satiriche inventate|Per i video ironici sul Sud e le nonne
-Per che cosa è diventato famoso Chiara Ferragni?|Per la moda e il blog The Blonde Salad|Per i video ironici sul Sud e le nonne|Per le sfide e i premi milionari su YouTube|Per le ricette facili di casa
-Per che cosa è diventato famoso MrBeast?|Per le sfide e i premi milionari su YouTube|Per la chimica in cucina|Per i tormentoni musicali e i video|Per i video ironici sul Sud e le nonne
-Per che cosa è diventato famoso PewDiePie?|Per i video di gameplay commentati|Per i video per bambini di Luì e Sofì|Per le sfide e i premi milionari su YouTube|Per la divulgazione scientifica ironica
-Per che cosa è diventato famoso Benedetta Rossi?|Per le ricette facili di casa|Per i gameplay su YouTube Italia|Per il modo di salare la carne|Per la divulgazione scientifica ironica
-Per che cosa è diventato famoso ClioMakeUp?|Per i tutorial di trucco|Per il modo di salare la carne|Per i tormentoni musicali e i video|Per le notizie satiriche inventate
-Per che cosa è diventato famoso Fedez?|Per il rap e la vita raccontata sui social|Per la divulgazione scientifica ironica|Per i gameplay su YouTube Italia|Per raccogliere commenti divertenti
-Per che cosa è diventato famoso i Me contro Te?|Per i video per bambini di Luì e Sofì|Per i video surreali e il podcast|Per l'espressione imbronciata|Per le foto con battute in romanesco
-Per che cosa è diventato famoso Favij?|Per i gameplay su YouTube Italia|Per la vita da influencer e i reality|Per le sfide e i premi milionari su YouTube|Per i tutorial di trucco
-Per che cosa è diventato famoso Salt Bae?|Per il modo di salare la carne|Per le discussioni accese in radio a La Zanzara|Per le ricette facili di casa|Per l'ironia sullo stile di vita milanese
-Per che cosa è diventato famoso Fabio Rovazzi?|Per i tormentoni musicali e i video|Per essere il cane del meme Doge|Per le discussioni accese in radio a La Zanzara|Per i gameplay su YouTube Italia
-Per che cosa è diventato famoso Giuseppe Cruciani nei meme?|Per le discussioni accese in radio a La Zanzara|Per raccogliere commenti divertenti|Per i balletti su TikTok|Per i video muti che smontano i life hack
-Per che cosa è diventato famoso Charli D'Amelio?|Per i balletti su TikTok|Per la moda e il blog The Blonde Salad|Per le sfide e i premi milionari su YouTube|Per i tutorial di trucco
-Per che cosa è diventato famoso Casa Surace?|Per i video ironici sul Sud e le nonne|Per il rap e la vita raccontata sui social|Per l'espressione imbronciata|Per i video surreali e il podcast
-Per che cosa è diventato famoso The Jackal?|Per i video comici napoletani|Per il rap e la vita raccontata sui social|Per il modo di salare la carne|Per i tutorial di trucco
-Per che cosa è diventato famoso Il Milanese Imbruttito?|Per l'ironia sullo stile di vita milanese|Per il modo di salare la carne|Per raccogliere commenti divertenti|Per i tutorial di trucco
-Per che cosa è diventato famoso Lercio?|Per le notizie satiriche inventate|Per i balletti su TikTok|Per le lezioni di storia diventate virali|Per la vita da influencer e i reality
-Per che cosa è diventato famoso Commenti Memorabili?|Per raccogliere commenti divertenti|Per la chimica in cucina|Per la divulgazione scientifica ironica|Per i gameplay su YouTube Italia
-Per che cosa è diventato famoso Osho, "Le più belle frasi"?|Per le foto con battute in romanesco|Per l'espressione imbronciata|Per i video surreali e il podcast|Per raccogliere commenti divertenti
-Per che cosa è diventato famoso Barbascura X?|Per la divulgazione scientifica ironica|Per le lezioni di storia diventate virali|Per il modo di salare la carne|Per il rap e la vita raccontata sui social
-Per che cosa è diventato famoso Dario Bressanini?|Per la chimica in cucina|Per le ricette facili di casa|Per i balletti su TikTok|Per le notizie satiriche inventate
-Per che cosa è diventato famoso Luis Sal?|Per i video surreali e il podcast|Per essere il cane del meme Doge|Per i video di gameplay commentati|Per la chimica in cucina
-Per che cosa è diventato famoso Geopop?|Per la divulgazione scientifica|Per i tutorial di trucco|Per essere il cane del meme Doge|Per la divulgazione scientifica ironica
-Per che cosa è diventato famoso Alessandro Barbero sui social?|Per le lezioni di storia diventate virali|Per i video muti che smontano i life hack|Per i video per bambini di Luì e Sofì|Per la divulgazione scientifica ironica
-Per che cosa è diventato famoso Taylor Mega?|Per la vita da influencer e i reality|Per i gameplay su YouTube Italia|Per raccogliere commenti divertenti|Per i video surreali e il podcast
-Per che cosa è diventato famoso Kabosu?|Per essere il cane del meme Doge|Per i video di gameplay commentati|Per le notizie satiriche inventate|Per la vita da influencer e i reality
-Per che cosa è diventato famoso Grumpy Cat?|Per l'espressione imbronciata|Per la chimica in cucina|Per il modo di salare la carne|Per la divulgazione scientifica`,
+Per che cosa è diventato famoso Khaby Lame?|Per i video muti che smontano i life hack|Per i video ironici sul Sud e le nonne|Per i video comici napoletani|Per i video per bambini di Luì e Sofì
+Per che cosa è diventato famoso Chiara Ferragni?|Per la moda e il blog The Blonde Salad|Per i balletti su TikTok|Per le sfide e i premi milionari su YouTube|Per la chimica in cucina
+Per che cosa è diventato famoso MrBeast?|Per le sfide e i premi milionari su YouTube|Per i tormentoni musicali e i video|Per il rap e la vita raccontata sui social|Per la divulgazione scientifica ironica
+Per che cosa è diventato famoso PewDiePie?|Per i video di gameplay commentati|Per le foto con battute in romanesco|Per il modo di salare la carne|Per essere il cane del meme Doge
+Per che cosa è diventato famoso Benedetta Rossi?|Per le ricette facili di casa|Per i video per bambini di Luì e Sofì|Per le lezioni di storia diventate virali|Per le discussioni accese in radio a La Zanzara
+Per che cosa è diventato famoso ClioMakeUp?|Per i tutorial di trucco|Per il modo di salare la carne|Per i balletti su TikTok|Per le ricette facili di casa
+Per che cosa è diventato famoso Fedez?|Per il rap e la vita raccontata sui social|Per la chimica in cucina|Per i tormentoni musicali e i video|Per il modo di salare la carne
+Per che cosa è diventato famoso i Me contro Te?|Per i video per bambini di Luì e Sofì|Per le foto con battute in romanesco|Per l'espressione imbronciata|Per la moda e il blog The Blonde Salad
+Per che cosa è diventato famoso Favij?|Per i gameplay su YouTube Italia|Per le foto con battute in romanesco|Per il rap e la vita raccontata sui social|Per l'espressione imbronciata
+Per che cosa è diventato famoso Salt Bae?|Per il modo di salare la carne|Per la chimica in cucina|Per i video per bambini di Luì e Sofì|Per i tutorial di trucco
+Per che cosa è diventato famoso Fabio Rovazzi?|Per i tormentoni musicali e i video|Per la chimica in cucina|Per i video comici napoletani|Per la moda e il blog The Blonde Salad
+Per che cosa è diventato famoso Giuseppe Cruciani nei meme?|Per le discussioni accese in radio a La Zanzara|Per i video surreali e il podcast|Per essere il cane del meme Doge|Per i tutorial di trucco
+Per che cosa è diventato famoso Charli D'Amelio?|Per i balletti su TikTok|Per i video per bambini di Luì e Sofì|Per i tutorial di trucco|Per la divulgazione scientifica ironica
+Per che cosa è diventato famoso Casa Surace?|Per i video ironici sul Sud e le nonne|Per la moda e il blog The Blonde Salad|Per raccogliere commenti divertenti|Per i gameplay su YouTube Italia
+Per che cosa è diventato famoso The Jackal?|Per i video comici napoletani|Per i tutorial di trucco|Per i gameplay su YouTube Italia|Per le ricette facili di casa
+Per che cosa è diventato famoso Il Milanese Imbruttito?|Per l'ironia sullo stile di vita milanese|Per i tormentoni musicali e i video|Per i video surreali e il podcast|Per i tutorial di trucco
+Per che cosa è diventato famoso Lercio?|Per le notizie satiriche inventate|Per il modo di salare la carne|Per i tutorial di trucco|Per i video di gameplay commentati
+Per che cosa è diventato famoso Commenti Memorabili?|Per raccogliere commenti divertenti|Per i video di gameplay commentati|Per l'espressione imbronciata|Per la chimica in cucina
+Per che cosa è diventato famoso Osho, "Le più belle frasi"?|Per le foto con battute in romanesco|Per l'espressione imbronciata|Per il modo di salare la carne|Per i video per bambini di Luì e Sofì
+Per che cosa è diventato famoso Barbascura X?|Per la divulgazione scientifica ironica|Per il modo di salare la carne|Per i video ironici sul Sud e le nonne|Per l'espressione imbronciata
+Per che cosa è diventato famoso Dario Bressanini?|Per la chimica in cucina|Per i balletti su TikTok|Per il modo di salare la carne|Per i video muti che smontano i life hack
+Per che cosa è diventato famoso Luis Sal?|Per i video surreali e il podcast|Per i video comici napoletani|Per l'ironia sullo stile di vita milanese|Per le discussioni accese in radio a La Zanzara
+Per che cosa è diventato famoso Alessandro Barbero sui social?|Per le lezioni di storia diventate virali|Per i video per bambini di Luì e Sofì|Per raccogliere commenti divertenti|Per l'espressione imbronciata
+Per che cosa è diventato famoso Kabosu?|Per essere il cane del meme Doge|Per la divulgazione scientifica ironica|Per i tutorial di trucco|Per i tormentoni musicali e i video
+Per che cosa è diventato famoso Grumpy Cat?|Per l'espressione imbronciata|Per le notizie satiriche inventate|Per le sfide e i premi milionari su YouTube|Per i video di gameplay commentati`,
 "Emoji: che cosa vogliono dire?":`
-Che cosa si intende di solito con questa emoji: 🔥?|È fantastico, spacca|Sono arrabbiato|Sto morendo dal ridere|Va bene, d'accordo
-Che cosa si intende di solito con questa emoji: 🙏?|Grazie o per favore|Sto guardando con curiosità|Bravo, applausi|Ho il raffreddore
-Che cosa si intende di solito con questa emoji: 💀?|Sto morendo dal ridere|Un segnale d'allarme|È una bugia|Ci sto pensando
-Che cosa si intende di solito con questa emoji: 🤡?|Ti sei reso ridicolo|Ma che vuoi?|Un cuore fatto con le mani|Resto impassibile
-Che cosa si intende di solito con questa emoji: 👀?|Sto guardando con curiosità|Ho sonno|Bravo, applausi|Fai silenzio
-Che cosa si intende di solito con questa emoji: 🐐?|Il migliore di sempre|Ho freddo|Buon compleanno|Me ne infischio, con stile
-Che cosa si intende di solito con questa emoji: 🫠?|Mi sto sciogliendo per l'imbarazzo o il caldo|Sto morendo dal ridere|Racconto o ascolto un pettegolezzo|Ma che vuoi?
-Che cosa si intende di solito con questa emoji: 🧢?|È una bugia|Il migliore di sempre|Grazie o per favore|Fai silenzio
-Che cosa si intende di solito con questa emoji: ☕?|Racconto o ascolto un pettegolezzo|Accordo fatto|Bravo, applausi|Sto morendo dal ridere
-Che cosa si intende di solito con questa emoji: 🚩?|Un segnale d'allarme|Sono arrabbiato|Ho sonno|Fai silenzio
-Che cosa si intende di solito con questa emoji: 🤌?|Ma che vuoi?|Mi sto sciogliendo per l'imbarazzo o il caldo|Ho il raffreddore|Sono arrabbiato
-Che cosa si intende di solito con questa emoji: 💅?|Me ne infischio, con stile|Resto impassibile|Fai silenzio|Va bene, d'accordo
-Che cosa si intende di solito con questa emoji: 🫶?|Un cuore fatto con le mani|Ti sei reso ridicolo|Accordo fatto|Resto impassibile
-Che cosa si intende di solito con questa emoji: 🗿?|Resto impassibile|Mi sto sciogliendo per l'imbarazzo o il caldo|Non voglio guardare|Va bene, d'accordo
-*Che cosa si intende di solito con questa emoji: 😂?|Sto ridendo tantissimo|È fantastico, spacca|Ho freddo|Buon compleanno
-*Che cosa si intende di solito con questa emoji: 😢?|Sono triste|Ho sonno|Il migliore di sempre|È una bugia
-*Che cosa si intende di solito con questa emoji: 😡?|Sono arrabbiato|Sono triste|Sto morendo dal ridere|Ma che vuoi?
-*Che cosa si intende di solito con questa emoji: 👍?|Va bene, d'accordo|Un segnale d'allarme|Racconto o ascolto un pettegolezzo|Mi sto sciogliendo per l'imbarazzo o il caldo
-*Che cosa si intende di solito con questa emoji: 🎂?|Buon compleanno|Ci sto pensando|Va bene, d'accordo|Sto guardando con curiosità
-*Che cosa si intende di solito con questa emoji: 😴?|Ho sonno|Bravo, applausi|Resto impassibile|Racconto o ascolto un pettegolezzo
-*Che cosa si intende di solito con questa emoji: 🤔?|Ci sto pensando|Il migliore di sempre|Un cuore fatto con le mani|Sono triste
-*Che cosa si intende di solito con questa emoji: 👏?|Bravo, applausi|Ma che vuoi?|Mi sto sciogliendo per l'imbarazzo o il caldo|Un cuore fatto con le mani
-*Che cosa si intende di solito con questa emoji: 🤫?|Fai silenzio|Il migliore di sempre|Ti sei reso ridicolo|Sto ridendo tantissimo
-*Che cosa si intende di solito con questa emoji: 🥶?|Ho freddo|Racconto o ascolto un pettegolezzo|Buon compleanno|Un segnale d'allarme
-*Che cosa si intende di solito con questa emoji: 🤧?|Ho il raffreddore|Ma che vuoi?|Sto guardando con curiosità|Un cuore fatto con le mani
-*Che cosa si intende di solito con questa emoji: 🎉?|Festeggiamo|È fantastico, spacca|Buon compleanno|Accordo fatto
-*Che cosa si intende di solito con questa emoji: 🙈?|Non voglio guardare|Accordo fatto|Ti sei reso ridicolo|Grazie o per favore
-*Che cosa si intende di solito con questa emoji: 🤝?|Accordo fatto|Mi sto sciogliendo per l'imbarazzo o il caldo|Ti sei reso ridicolo|Grazie o per favore`,
+Che cosa si intende di solito con questa emoji: 🔥?|È fantastico, spacca|È una bugia|Il migliore di sempre|Ma che vuoi?
+Che cosa si intende di solito con questa emoji: 🙏?|Grazie o per favore|Ci sto pensando|Festeggiamo|Sto guardando con curiosità
+Che cosa si intende di solito con questa emoji: 💀?|Sto morendo dal ridere|Me ne infischio, con stile|Ci sto pensando|Racconto o ascolto un pettegolezzo
+Che cosa si intende di solito con questa emoji: 🤡?|Ti sei reso ridicolo|Sto morendo dal ridere|Il migliore di sempre|Un cuore fatto con le mani
+Che cosa si intende di solito con questa emoji: 👀?|Sto guardando con curiosità|Non voglio guardare|Mi sto sciogliendo per l'imbarazzo o il caldo|Va bene, d'accordo
+Che cosa si intende di solito con questa emoji: 🐐?|Il migliore di sempre|Ho il raffreddore|Bravo, applausi|Ti sei reso ridicolo
+Che cosa si intende di solito con questa emoji: 🫠?|Mi sto sciogliendo per l'imbarazzo o il caldo|Sono triste|Ho il raffreddore|Sto morendo dal ridere
+Che cosa si intende di solito con questa emoji: 🧢?|È una bugia|Un segnale d'allarme|Fai silenzio|Sto guardando con curiosità
+Che cosa si intende di solito con questa emoji: ☕?|Racconto o ascolto un pettegolezzo|Festeggiamo|Ti sei reso ridicolo|Ho freddo
+Che cosa si intende di solito con questa emoji: 🚩?|Un segnale d'allarme|Festeggiamo|Sto ridendo tantissimo|Sono triste
+Che cosa si intende di solito con questa emoji: 🤌?|Ma che vuoi?|Va bene, d'accordo|Ti sei reso ridicolo|Non voglio guardare
+Che cosa si intende di solito con questa emoji: 💅?|Me ne infischio, con stile|È una bugia|Sto ridendo tantissimo|Sto morendo dal ridere
+Che cosa si intende di solito con questa emoji: 🫶?|Un cuore fatto con le mani|Accordo fatto|Ho sonno|Buon compleanno
+Che cosa si intende di solito con questa emoji: 🗿?|Resto impassibile|Ci sto pensando|Sono triste|Ho freddo
+*Che cosa si intende di solito con questa emoji: 😂?|Sto ridendo tantissimo|È una bugia|Ho il raffreddore|Ho sonno
+*Che cosa si intende di solito con questa emoji: 😢?|Sono triste|Fai silenzio|Festeggiamo|Il migliore di sempre
+*Che cosa si intende di solito con questa emoji: 😡?|Sono arrabbiato|Ho sonno|È una bugia|Fai silenzio
+*Che cosa si intende di solito con questa emoji: 👍?|Va bene, d'accordo|Racconto o ascolto un pettegolezzo|Ho il raffreddore|È fantastico, spacca
+*Che cosa si intende di solito con questa emoji: 🎂?|Buon compleanno|Festeggiamo|Un cuore fatto con le mani|È una bugia
+*Che cosa si intende di solito con questa emoji: 😴?|Ho sonno|Resto impassibile|Un segnale d'allarme|Festeggiamo
+*Che cosa si intende di solito con questa emoji: 🤔?|Ci sto pensando|Il migliore di sempre|Ho il raffreddore|Resto impassibile
+*Che cosa si intende di solito con questa emoji: 👏?|Bravo, applausi|È una bugia|Sto ridendo tantissimo|Sto guardando con curiosità
+*Che cosa si intende di solito con questa emoji: 🤫?|Fai silenzio|Sto guardando con curiosità|Sono triste|Accordo fatto
+*Che cosa si intende di solito con questa emoji: 🥶?|Ho freddo|Sto morendo dal ridere|Grazie o per favore|Va bene, d'accordo
+*Che cosa si intende di solito con questa emoji: 🤧?|Ho il raffreddore|Mi sto sciogliendo per l'imbarazzo o il caldo|Fai silenzio|Ma che vuoi?
+*Che cosa si intende di solito con questa emoji: 🎉?|Festeggiamo|Sto ridendo tantissimo|Ma che vuoi?|Sono arrabbiato
+*Che cosa si intende di solito con questa emoji: 🙈?|Non voglio guardare|Sto guardando con curiosità|Resto impassibile|Ho sonno
+*Che cosa si intende di solito con questa emoji: 🤝?|Accordo fatto|Ho il raffreddore|Ho freddo|Sto morendo dal ridere`,
 "Parole del web":`
-Che cos'è un influencer?|Chi orienta i gusti di chi lo segue|La foto dello schermo|Un codice quadrato da inquadrare|Il galateo della rete
-Che cos'è un tag?|La menzione di una persona in un post|La foto dello schermo|Una sorpresa nascosta in un programma|Il flusso dei post che vedi
-Che cos'è un feed?|Il flusso dei post che vedi|Pubblicare troppo sulla vita dei figli|Chi produce contenuti per il web|La foto dello schermo
-Che cos'è un unboxing?|Il video in cui si apre una confezione|Un certificato digitale di unicità|Una sorpresa nascosta in un programma|Un profilo segreto solo per gli amici
-Che cos'è un reel?|Un video breve e verticale|Un messaggio in codice per pochi|Un "mi piace"|Il video in cui si apre una confezione
-Che cos'è un podcast?|Una trasmissione audio da ascoltare quando vuoi|Una faccina o un simbolo nei messaggi|Il segno di un profilo verificato o abbonato|Video con suoni che rilassano
-Che cos'è un troll?|Chi provoca di proposito|Un titolo esca per farti cliccare|Una notizia falsa|Un certificato digitale di unicità
-Che cos'è una GIF?|Un'immagine animata che si ripete|Il livello di interazione con i post|Un video breve e verticale|Il galateo della rete
-Che cos'è una fake news?|Una notizia falsa|Il flusso dei post che vedi|Un "mi piace"|Una sorpresa nascosta in un programma
-Che cos'è un QR code?|Un codice quadrato da inquadrare|Un "mi piace"|Chi provoca di proposito|Una sfida da imitare in video
-Che cos'è la spunta blu?|Il segno di un profilo verificato o abbonato|La menzione di una persona in un post|Video con suoni che rilassano|Un video breve e verticale
-Che cos'è uno screenshot?|La foto dello schermo|Un video falso creato con l'intelligenza artificiale|Un "mi piace"|Il flusso dei post che vedi
-Che cos'è lo spam?|Messaggi indesiderati in massa|Pubblicare troppo sulla vita dei figli|Un titolo esca per farti cliccare|Un codice quadrato da inquadrare
-Che cos'è un algoritmo dei social?|Il sistema che sceglie cosa mostrarti|Chi trasmette in diretta|La riduzione nascosta della visibilità|Il video in cui si apre una confezione
-Che cos'è un challenge?|Una sfida da imitare in video|Un'immagine animata che si ripete|Una parola preceduta dal cancelletto|Un programma che agisce in automatico
-Che cos'è un vlog?|Un diario in video|La foto dello schermo|Un programma che agisce in automatico|Il galateo della rete
-Che cos'è uno streamer?|Chi trasmette in diretta|Quando i commenti superano i like|Un raggiro per rubare dati|Un video breve e verticale
-Che cos'è un clickbait?|Un titolo esca per farti cliccare|Il video in cui si apre una confezione|Il flusso dei post che vedi|Chi produce contenuti per il web
-Che cos'è un deepfake?|Un video falso creato con l'intelligenza artificiale|Un certificato digitale di unicità|Una conversazione con più persone|Chi trasmette in diretta
-Che cos'è il phishing?|Un raggiro per rubare dati|Un testo copiato e incollato ovunque|Una foto scattata a se stessi|Il livello di interazione con i post
-Che cos'è l'engagement?|Il livello di interazione con i post|Un diario in video|Una faccina o un simbolo nei messaggi|Una sfida da imitare in video
-Che cos'è uno shadowban?|La riduzione nascosta della visibilità|Il flusso dei post che vedi|Una notizia falsa|Una faccina o un simbolo nei messaggi
-Che cos'è un creator?|Chi produce contenuti per il web|Un titolo esca per farti cliccare|Chi trasmette in diretta|Un profilo segreto solo per gli amici
-Che cos'è l'ASMR?|Video con suoni che rilassano|Una sorpresa nascosta in un programma|Il galateo della rete|Il sistema che sceglie cosa mostrarti
-Che cos'è la netiquette?|Il galateo della rete|Chi trasmette in diretta|Una notizia falsa|Pubblicare troppo sulla vita dei figli
-Che cos'è un NFT?|Un certificato digitale di unicità|Chi provoca di proposito|Il sistema che sceglie cosa mostrarti|Un profilo segreto solo per gli amici
-Che cos'è un bot?|Un programma che agisce in automatico|Il sistema che sceglie cosa mostrarti|Una persona che ti segue|Un messaggio in codice per pochi
-Che cos'è lo sharenting?|Pubblicare troppo sulla vita dei figli|Il sistema che sceglie cosa mostrarti|Chi provoca di proposito|Un programma che agisce in automatico
-Che cos'è il copypasta?|Un testo copiato e incollato ovunque|Un "mi piace"|Una persona che ti segue|Un raggiro per rubare dati
-Che cos'è un Easter egg digitale?|Una sorpresa nascosta in un programma|Una persona che ti segue|Una notizia falsa|Un'immagine animata che si ripete
-Che cos'è un finsta?|Un profilo segreto solo per gli amici|La foto dello schermo|Una notizia falsa|La riduzione nascosta della visibilità
-Che cos'è il dogwhistle online?|Un messaggio in codice per pochi|Quando i commenti superano i like|Messaggi indesiderati in massa|Pubblicare troppo sulla vita dei figli
-Che cos'è il ratio?|Quando i commenti superano i like|Chi trasmette in diretta|Un raggiro per rubare dati|Il livello di interazione con i post
-*Che cos'è un selfie?|Una foto scattata a se stessi|Un titolo esca per farti cliccare|Chi trasmette in diretta|Pubblicare troppo sulla vita dei figli
-*Che cos'è un like?|Un "mi piace"|Una parola preceduta dal cancelletto|Un video falso creato con l'intelligenza artificiale|Una persona che ti segue
-*Che cos'è un hashtag?|Una parola preceduta dal cancelletto|Un "mi piace"|Un codice quadrato da inquadrare|Una sfida da imitare in video
-*Che cos'è un follower?|Una persona che ti segue|Il segno di un profilo verificato o abbonato|Un video breve e verticale|Il sistema che sceglie cosa mostrarti
-*Che cos'è un video tutorial?|Un video che insegna a fare qualcosa|Il galateo della rete|Chi trasmette in diretta|Un raggiro per rubare dati
-*Che cos'è un emoji?|Una faccina o un simbolo nei messaggi|Un titolo esca per farti cliccare|Una sfida da imitare in video|Un codice quadrato da inquadrare
-*Che cos'è un gruppo in chat?|Una conversazione con più persone|Un diario in video|Un video che insegna a fare qualcosa|Il flusso dei post che vedi`,
+Che cos'è un influencer?|Chi orienta i gusti di chi lo segue|Un titolo esca per farti cliccare|Chi provoca di proposito|Un messaggio in codice per pochi
+Che cos'è un tag?|La menzione di una persona in un post|Il sistema che sceglie cosa mostrarti|Una parola preceduta dal cancelletto|Una sorpresa nascosta in un programma
+Che cos'è un feed?|Il flusso dei post che vedi|Una parola preceduta dal cancelletto|Il sistema che sceglie cosa mostrarti|Un titolo esca per farti cliccare
+Che cos'è un unboxing?|Il video in cui si apre una confezione|Video con suoni che rilassano|Chi produce contenuti per il web|Un messaggio in codice per pochi
+Che cos'è un reel?|Un video breve e verticale|Un "mi piace"|Un titolo esca per farti cliccare|Un testo copiato e incollato ovunque
+Che cos'è un podcast?|Una trasmissione audio da ascoltare quando vuoi|Un video breve e verticale|Una sfida da imitare in video|Un certificato digitale di unicità
+Che cos'è un troll?|Chi provoca di proposito|Un programma che agisce in automatico|Un video breve e verticale|Il video in cui si apre una confezione
+Che cos'è una GIF?|Un'immagine animata che si ripete|Una sfida da imitare in video|Un video breve e verticale|Il sistema che sceglie cosa mostrarti
+Che cos'è una fake news?|Una notizia falsa|Un codice quadrato da inquadrare|Chi trasmette in diretta|Un video falso creato con l'intelligenza artificiale
+Che cos'è un QR code?|Un codice quadrato da inquadrare|La foto dello schermo|Una conversazione con più persone|Una trasmissione audio da ascoltare quando vuoi
+Che cos'è la spunta blu?|Il segno di un profilo verificato o abbonato|Una sorpresa nascosta in un programma|La menzione di una persona in un post|La foto dello schermo
+Che cos'è uno screenshot?|La foto dello schermo|Una persona che ti segue|Una trasmissione audio da ascoltare quando vuoi|Un titolo esca per farti cliccare
+Che cos'è lo spam?|Messaggi indesiderati in massa|Un diario in video|Un titolo esca per farti cliccare|Un messaggio in codice per pochi
+Che cos'è un algoritmo dei social?|Il sistema che sceglie cosa mostrarti|Chi provoca di proposito|Il livello di interazione con i post|Un profilo segreto solo per gli amici
+Che cos'è un challenge?|Una sfida da imitare in video|Un messaggio in codice per pochi|Un programma che agisce in automatico|Un profilo segreto solo per gli amici
+Che cos'è un vlog?|Un diario in video|Una notizia falsa|Un video falso creato con l'intelligenza artificiale|Una faccina o un simbolo nei messaggi
+Che cos'è uno streamer?|Chi trasmette in diretta|Un programma che agisce in automatico|Il livello di interazione con i post|Una sfida da imitare in video
+Che cos'è un clickbait?|Un titolo esca per farti cliccare|Un certificato digitale di unicità|Un programma che agisce in automatico|Una trasmissione audio da ascoltare quando vuoi
+Che cos'è un deepfake?|Un video falso creato con l'intelligenza artificiale|Un "mi piace"|Chi trasmette in diretta|Il segno di un profilo verificato o abbonato
+Che cos'è il phishing?|Un raggiro per rubare dati|Un testo copiato e incollato ovunque|Una trasmissione audio da ascoltare quando vuoi|Un titolo esca per farti cliccare
+Che cos'è l'engagement?|Il livello di interazione con i post|Un titolo esca per farti cliccare|Un raggiro per rubare dati|Un video breve e verticale
+Che cos'è uno shadowban?|La riduzione nascosta della visibilità|Un messaggio in codice per pochi|Un video falso creato con l'intelligenza artificiale|Il flusso dei post che vedi
+Che cos'è un creator?|Chi produce contenuti per il web|Una conversazione con più persone|Un'immagine animata che si ripete|Un raggiro per rubare dati
+Che cos'è l'ASMR?|Video con suoni che rilassano|Il video in cui si apre una confezione|Una trasmissione audio da ascoltare quando vuoi|Un'immagine animata che si ripete
+Che cos'è la netiquette?|Il galateo della rete|Un "mi piace"|Un messaggio in codice per pochi|Un profilo segreto solo per gli amici
+Che cos'è un NFT?|Un certificato digitale di unicità|Un diario in video|Un video falso creato con l'intelligenza artificiale|Chi produce contenuti per il web
+Che cos'è un bot?|Un programma che agisce in automatico|La foto dello schermo|Un titolo esca per farti cliccare|Il video in cui si apre una confezione
+Che cos'è lo sharenting?|Pubblicare troppo sulla vita dei figli|Un video breve e verticale|Un video falso creato con l'intelligenza artificiale|La foto dello schermo
+Che cos'è il copypasta?|Un testo copiato e incollato ovunque|Un raggiro per rubare dati|Un titolo esca per farti cliccare|Chi orienta i gusti di chi lo segue
+Che cos'è un Easter egg digitale?|Una sorpresa nascosta in un programma|Un messaggio in codice per pochi|Un profilo segreto solo per gli amici|Una notizia falsa
+Che cos'è un finsta?|Un profilo segreto solo per gli amici|Un'immagine animata che si ripete|Una parola preceduta dal cancelletto|Chi produce contenuti per il web
+Che cos'è il dogwhistle online?|Un messaggio in codice per pochi|Il video in cui si apre una confezione|La menzione di una persona in un post|Un video breve e verticale
+Che cos'è il ratio?|Quando i commenti superano i like|Un messaggio in codice per pochi|Video con suoni che rilassano|Un profilo segreto solo per gli amici
+*Che cos'è un selfie?|Una foto scattata a se stessi|Un video che insegna a fare qualcosa|Un titolo esca per farti cliccare|Un "mi piace"
+*Che cos'è un like?|Un "mi piace"|Un video breve e verticale|Un'immagine animata che si ripete|Una faccina o un simbolo nei messaggi
+*Che cos'è un hashtag?|Una parola preceduta dal cancelletto|Un video breve e verticale|Un testo copiato e incollato ovunque|Una sfida da imitare in video
+*Che cos'è un follower?|Una persona che ti segue|Il video in cui si apre una confezione|Un certificato digitale di unicità|Un titolo esca per farti cliccare
+*Che cos'è un video tutorial?|Un video che insegna a fare qualcosa|Una sorpresa nascosta in un programma|Un video breve e verticale|La riduzione nascosta della visibilità
+*Che cos'è un emoji?|Una faccina o un simbolo nei messaggi|Una trasmissione audio da ascoltare quando vuoi|Una sfida da imitare in video|Una persona che ti segue
+*Che cos'è un gruppo in chat?|Una conversazione con più persone|Messaggi indesiderati in massa|Un messaggio in codice per pochi|Il livello di interazione con i post`,
 "Record e curiosità dei social":`
 Quale social superò per primo tre miliardi di utenti al mese?|Facebook|X|Snapchat|Pinterest
 Come si chiama la funzione di Facebook con pollice, cuore e faccine?|Reazioni|Storie|Tag|Pagine
@@ -3553,7 +3557,7 @@ Come si chiama oggi la società di Facebook, Instagram e WhatsApp?|Meta|Alphabet
 Che animale appare nel primo video caricato su YouTube, "Me at the zoo"?|Elefante|Giraffa|Leone|Scimmia
 Quale video musicale superò per primo il miliardo di visualizzazioni su YouTube?|Gangnam Style|Despacito|Baby|Waka Waka
 Quale canzone per bambini è il video più visto di YouTube?|Baby Shark|Pulcino Pio|Wheels on the Bus|Johny Johny Yes Papa
-Come si chiamava TikTok per il mercato occidentale prima della fusione?|Musical.ly|Vine|Dubsmash|Periscope
+Quale app fu unita a TikTok nel 2018?|Musical.ly|Vine|Dubsmash|Periscope
 Quale azienda possiede YouTube?|Google|Meta|Amazon|Microsoft
 Quale azienda possiede Twitch?|Amazon|Google|Meta|Sony
 Quale azienda possiede LinkedIn?|Microsoft|Google|Meta|Apple
@@ -3575,7 +3579,23 @@ Che cosa è meglio fare se ti rubano il profilo?|Recuperare l'accesso e avvisare
 *Che cosa è meglio fare se un sito ti chiede la password di casa?|Non scriverla e chiedere a un genitore|Scriverla subito|Mandarla per messaggio|Dirla a un amico
 *Che cosa è meglio fare se vuoi mettere online la foto di un amico?|Chiedergli prima il permesso|Pubblicarla e basta|Aggiungere il suo indirizzo|Aspettare che dorma
 *Che cosa è meglio fare se un gioco ti chiede di pagare?|Chiedere a un genitore|Usare la carta di nascosto|Premere sempre sì|Mandare i dati in chat
-*Che cosa è meglio fare se un video ti spaventa?|Chiuderlo e parlarne con qualcuno|Guardarlo fino in fondo|Mandarlo a tutti|Tenerlo segreto`}}
+*Che cosa è meglio fare se un video ti spaventa?|Chiuderlo e parlarne con qualcuno|Guardarlo fino in fondo|Mandarlo a tutti|Tenerlo segreto`,
+"Come funziona?":`
+Che cosa significa la @ in un post?|Menziona un profilo|Inserisce un prezzo|Segnala un errore|Chiude la chat
+Che cosa significa bloccare qualcuno sui social?|Impedirgli di contattarti|Mandargli un regalo|Seguirlo di nascosto|Metterlo tra i preferiti
+Che cosa vuol dire andare in "live"?|Trasmettere in diretta|Cancellare il profilo|Pubblicare una foto vecchia|Cambiare nome
+Che cosa vuol dire "silenziare" una chat?|Non riceverne le notifiche|Eliminarla per tutti|Bloccare il telefono|Leggerla ad alta voce
+Che cosa vuol dire "taggare" un amico in una foto?|Collegare il suo profilo alla foto|Ritagliarlo dalla foto|Colorarlo|Stamparlo
+Che cosa vuol dire "condividere" un post?|Farlo vedere anche ad altri|Eliminarlo|Tradurlo|Correggerlo
+Quale animale compare nel nome della Baby Shark Dance?|Squalo|Delfino|Balena|Polpo
+Quale app di messaggi di Meta ha il logo verde?|WhatsApp|Telegram|Discord|Skype
+Che cos'è la bio di un profilo?|La breve descrizione di chi sei|La password|Il numero di telefono|L'elenco dei messaggi
+Che cos'è un filtro nelle foto?|Un effetto che ne cambia l'aspetto|Una copertina di plastica|Un tipo di telefono|Un messaggio vocale
+Che cosa indica un profilo "privato"?|Solo chi è accettato vede i post|Il profilo è a pagamento|Il profilo è finto|I post spariscono dopo un'ora
+Chi canta "Never Gonna Give You Up", la canzone del Rickroll?|Rick Astley|George Michael|Phil Collins|Boy George
+Di quale Paese è Psy, il cantante di Gangnam Style?|Corea del Sud|Giappone|Cina|Thailandia
+Di quale razza era il cane del meme Doge?|Shiba Inu|Akita|Husky|Chow chow
+Che cos'era il celebre meme "The Dress"?|La foto di un vestito dai colori discussi|Un balletto|Una ricetta|Un videogioco`}}
 ];
 
 /* Difficoltà delle domande per adulti, nell'ordine in cui sono scritte: 1 facile, 2 media, 3 difficile.
@@ -3683,8 +3703,8 @@ window.LIVELLI = {
  "Indovinelli": "1122132"
 };
 Object.assign(window.LIVELLI, {
- "Capitali: Paese per Paese": "1111111111112222222221112222222223222122223223221222222323232222223322223333332322333313233223331",
- "Di chi è questa capitale?": "2222212222222222222221222222223333333232",
+ "Capitali: Paese per Paese": "111111111111222222222111222222223222122223223221222222323232222223322223333332322333313233223331",
+ "Di chi è questa capitale?": "222221222222222222221222222223333333232",
  "Città e regioni d'Italia": "11112112222222222222222222222222333222222232322222222222222222233",
  "Simboli chimici": "1111111222222222222222222223333333333333",
  "Che elemento è?": "11112222222222222222222233333333333",
@@ -3696,54 +3716,54 @@ Object.assign(window.LIVELLI, {
  "In che anno accadde?": "1111122222222222222222222222222222222222222222333333333333333333",
  "Chi era costui?": "11111222222222222222222222233333333333333",
  "Inventori e invenzioni": "111112222222233333333333",
- "Date e secoli": "112222222333333",
- "Popoli e luoghi": "111222222223333333",
- "Chi l'ha scritto?": "11111111112222222222222222222222222222222222222222222222222222222333333333333333",
+ "Date e secoli": "1122222233333",
+ "Popoli e luoghi": "11122222223333333",
+ "Chi l'ha scritto?": "111111111222222222222222222222222222222222222222222222222222222333333333333333",
  "Quale opera è sua?": "11111122222222222222222223333333333",
  "Quadri e pittori": "111112222222222222233333333333333333",
  "Dove si trova?": "1111222222222222233333333",
  "Dèi, eroi e miti": "1111122222222222223333333",
- "Piatti dal mondo": "111111112222222222222222222222222222222222222222223333333333",
- "Specialità d'Italia": "111111112222222222222222222222222222222222233333333333",
- "Vini d'Italia": "111111222222222222222222222233333333333",
+ "Piatti dal mondo": "1111111122222222222222222222222222222233333333",
+ "Specialità d'Italia": "1111111122222222222222222222222222222222333333333",
+ "Vini d'Italia": "11111122222222222222222222233333333333",
  "Formaggi e regioni": "1111222222222222333333333",
  "Che cos'è?": "111222223333",
  "Registi e film": "111111122222222222222222222222222222222223333333333333333",
  "Attori e personaggi": "1111112222222222222222222222222222222222223333333333",
  "In quale cartone?": "11111111112222233",
- "TV italiana: chi e cosa": "11111111222222222223333",
+ "TV italiana: chi e cosa": "1111111122222222223333",
  "Successi internazionali": "1111111111111112222222222222222222222222222222222222222333333333",
- "Successi italiani": "111111111111111222222222222222222222222222222223333333333",
+ "Successi italiani": "1111111111111112222222222222222222222222222222333333333",
  "Gruppi e Paesi": "1111112222222222222222222222222333333333",
  "Opere e compositori": "1111112222222222223333333333333333",
  "Strumenti: come si suonano?": "11111222",
- "Campioni e sport": "1111111111112222222222222222222222222222222222222222222222223333333333333333333",
+ "Campioni e sport": "111111111111222222222222222222222222222222222222222222222222333333333333333333",
  "Olimpiadi: anno e città": "11111122222222222222333333333333",
  "Mondiali anno per anno": "1111222222223333322223332",
  "Stadi e città": "1111112222222222222222233333333333",
  "Con che cosa si gioca?": "1111113",
  "Auto e moto: di dove sono?": "111111222222222222222222223333333",
- "Chi la produce?": "11111122222222222222222222333333333",
- "Marchi e Paesi": "1111111122222222222222222222222223333333",
+ "Chi la produce?": "1111112222222222222222222333333333",
+ "Marchi e Paesi": "111111112222222222222222222222223333333",
  "Videogiochi: chi c'è?": "11112222222222233333",
  "Chi l'ha fondata?": "111111222222222222333333",
  "Giochi di società": "111111222333",
  "Mestieri di una volta e di oggi": "1111222333",
  "Buon Natale nel mondo": "111112222222222222233333333333",
- "Dolci di Natale: da dove vengono?": "1111112222222222223333333",
- "Tavole di Natale nel mondo": "1111122222222223333333333",
- "Film di Natale: di che film si parla?": "111111111133333",
- "Canzoni di Natale: chi le canta?": "11222222222333333",
+ "Dolci di Natale: da dove vengono?": "1111112222222223333333",
+ "Tavole di Natale nel mondo": "11111222222222333333333",
+ "Film di Natale: di che film si parla?": "1111111113333",
+ "Canzoni di Natale: chi le canta?": "1122222222333333",
  "Date delle feste": "111222333",
  "Natale per i più piccoli": "",
- "Tradizioni d'Italia": "11111112222222233333",
+ "Tradizioni d'Italia": "1111112222222233333",
  "Sigle e abbreviazioni": "1111111111111111122222222222223333333",
  "Gergo dei giovani": "1111111111111111111122222222222222333333",
- "Che social è?": "11111111111122223333",
- "Che anno era?": "111122222222222333333333",
- "Il meme nascosto": "1111111111111122222222222333",
- "Tormentoni italiani": "1111111111222",
- "Personaggi del web": "111111111112222222222223333",
+ "Che social è?": "111111111112223333",
+ "Che anno era?": "111122222222222333333",
+ "Il meme nascosto": "11111111111111222222222223",
+ "Tormentoni italiani": "11111111222",
+ "Personaggi del web": "1111111111122222222222333",
  "Emoji: che cosa vogliono dire?": "11111111111113",
  "Parole del web": "111111111111111111222222222333333",
  "Record e curiosità dei social": "111111111112222222333333",
@@ -3751,5 +3771,10 @@ Object.assign(window.LIVELLI, {
  "Santi, simboli e curiosità": "1111111122233333311",
  "Frasi e scene famose": "1111111111122222222223333",
  "Monumenti e chi li volle": "111111112222222223333",
- "Guerre e battaglie": "111111112222333"
+ "Guerre e battaglie": "111111112222333",
+ "Natale: lo sai?": "111111122222222233",
+ "In cucina: lo sai?": "111111111122222222233333",
+ "Giochi e numeri": "111111122",
+ "Come funziona?": "111111111122222",
+ "Mondiale 2026": "111223"
 });
