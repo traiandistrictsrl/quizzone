@@ -113,7 +113,18 @@ Sotto quale pianta ci si bacia per tradizione?|Vischio|Edera|Pino|Alloro
 Come si chiama il distacco improvviso di neve da un pendio?|Valanga|Tormenta|Slavata|Bufera
 *Che cosa si usa come naso per il pupazzo di neve?|Una carota|Una banana|Un biscotto|Un cucchiaio
 *Che cosa cade dal cielo ed è bianca e fredda?|La neve|La sabbia|La farina|La lana
-*Quale animale dorme tutto l'inverno?|Il ghiro|Il cane|La gallina|Il cavallo`}},
+*Quale animale dorme tutto l'inverno?|Il ghiro|Il cane|La gallina|Il cavallo`,
+"Natale per esperti":`
+In quale città tedesca si tiene lo Striezelmarkt, tra i mercatini di Natale più antichi?|Dresda|Norimberga|Colonia|Lipsia
+Chi disegnò negli anni Trenta il celebre Babbo Natale della Coca-Cola?|Haddon Sundblom|Norman Rockwell|Thomas Nast|Andy Warhol
+In quale anno uscì a Londra la prima cartolina di Natale in commercio?|1843|1799|1875|1901
+Come si chiama il demone che accompagna San Nicolò nelle Alpi?|Krampus|Barbablù|Rübezahl|Golem
+In quale Paese i doni li portano tredici folletti chiamati Jólasveinar?|Islanda|Finlandia|Estonia|Scozia
+Chi musicò "Stille Nacht"?|Franz Xaver Gruber|Joseph Mohr|Franz Schubert|Johannes Brahms
+Da quale Paese veniva il principe Alberto, che rese popolare l'albero alla corte inglese?|Germania|Norvegia|Francia|Russia
+In quale anno ci fu la celebre tregua di Natale nelle trincee?|1914|1916|1918|1944
+In quale anno uscì "Canto di Natale" di Dickens?|1843|1812|1867|1890
+A quale Paese appartiene l'isola Christmas, nell'Oceano Indiano?|Australia|Regno Unito|Indonesia|India`}},
 
 {cat:"Cinema e TV", ico:"🎬", temi:{
 "Cinema italiano":`
@@ -225,7 +236,18 @@ Chi diresse "Amici miei" nel 1975?|Mario Monicelli|Dino Risi|Ettore Scola|Pietro
 Chi ha diretto "Bianco, rosso e Verdone"?|Carlo Verdone|Sergio Leone|Alberto Sordi|Luigi Magni
 *Che cosa fa una commedia di solito?|Fa ridere|Fa piovere|Fa la spesa|Fa i compiti
 *In "Lo chiamavano Trinità", quale animale trascina il lettino?|Un cavallo|Un elefante|Un cane|Una mucca
-*Di quale colore è di solito il naso di un pagliaccio?|Rosso|Nero|Verde|Marrone`}},
+*Di quale colore è di solito il naso di un pagliaccio?|Rosso|Nero|Verde|Marrone`,
+"Cinema per esperti":`
+Quale film vinse il primo Oscar come miglior film?|Ali|Aurora|Il cantante di jazz|Metropolis
+Quanti Oscar vinse "Ben-Hur" del 1959?|11|8|10|13
+Chi diresse "Ladri di biciclette"?|Vittorio De Sica|Roberto Rossellini|Luchino Visconti|Cesare Zavattini
+Chi diresse "La battaglia di Algeri"?|Gillo Pontecorvo|Francesco Rosi|Elio Petri|Bernardo Bertolucci
+Quale film di Bertolucci vinse nove Oscar?|L'ultimo imperatore|Novecento|Il tè nel deserto|Piccolo Buddha
+Chi diresse "Metropolis"?|Fritz Lang|F. W. Murnau|Robert Wiene|Ernst Lubitsch
+Quale parola sussurra Kane all'inizio di "Quarto potere", in italiano?|Rosabella|Xanadu|Libertà|Mamma
+Chi diresse "Il settimo sigillo"?|Ingmar Bergman|Carl Theodor Dreyer|Andrej Tarkovskij|Lars von Trier
+Chi diresse "I sette samurai"?|Akira Kurosawa|Yasujirō Ozu|Kenji Mizoguchi|Takeshi Kitano
+Con quale film Elio Petri vinse l'Oscar per il miglior film straniero?|Indagine su un cittadino al di sopra di ogni sospetto|La classe operaia va in paradiso|Todo modo|A ciascuno il suo`}},
 
 {cat:"Musica", ico:"🎵", temi:{
 "Musica italiana":`
@@ -337,7 +359,18 @@ Chi compose "Il lago dei cigni"?|Čajkovskij|Stravinskij|Verdi|Debussy
 Quale ballo popolare è legato al Salento?|Pizzica|Saltarello|Sirtaki|Polka
 *Come si chiama la gonna rigida delle ballerine classiche?|Tutù|Pigiama|Poncho|Kimono
 *Su che cosa stanno le ballerine classiche con le scarpette speciali?|Sulle punte dei piedi|Sulle mani|Sulla testa|Sulle ginocchia
-*Come si chiama il ballo in cui ci si passa sotto un'asta?|Limbo|Valzer|Tango|Balletto`}},
+*Come si chiama il ballo in cui ci si passa sotto un'asta?|Limbo|Valzer|Tango|Balletto`,
+"Musica per esperti":`
+Chi scrisse la sonata "Il trillo del diavolo"?|Giuseppe Tartini|Niccolò Paganini|Arcangelo Corelli|Pietro Locatelli
+In quale teatro debuttò "La traviata" nel 1853?|La Fenice|La Scala|San Carlo|Regio di Parma
+Chi compose "Cavalleria rusticana"?|Pietro Mascagni|Ruggero Leoncavallo|Umberto Giordano|Francesco Cilea
+Quale strumento suonava Miles Davis?|Tromba|Sassofono|Pianoforte|Contrabbasso
+Quale album dei Beatles contiene "A Day in the Life"?|Sgt. Pepper's Lonely Hearts Club Band|Abbey Road|Revolver|Let It Be
+Chi completò la "Turandot" dopo la morte di Puccini?|Franco Alfano|Arturo Toscanini|Ottorino Respighi|Ildebrando Pizzetti
+In quale tonalità è la Quinta sinfonia di Beethoven?|Do minore|Re minore|Mi bemolle maggiore|Sol minore
+Chi compose "I pini di Roma"?|Ottorino Respighi|Alfredo Casella|Gian Francesco Malipiero|Ferruccio Busoni
+In quale anno si tenne il festival di Woodstock?|1969|1967|1971|1965
+Quale cantante portoghese fu detta "la regina del fado"?|Amália Rodrigues|Cesária Évora|Mariza|Dulce Pontes`}},
 
 {cat:"Sport", ico:"⚽", temi:{
 "Calcio":`
@@ -449,7 +482,18 @@ A quale altezza è il canestro?|3,05 metri|2,80 metri|3,50 metri|2,44 metri
 Come si chiama nella pallavolo il giocatore specializzato in difesa con la maglia diversa?|Libero|Regista|Opposto|Centrale
 *Che cosa bisogna fare per camminare con la palla nel basket?|Palleggiare|Fischiare|Saltare la corda|Cantare
 *Che cosa c'è in mezzo al campo da pallavolo?|La rete|Una porta|Un canestro|Una piscina
-*Con che cosa si colpisce soprattutto la palla nella pallavolo?|Con le mani|Con la testa|Con una mazza|Con la schiena`}},
+*Con che cosa si colpisce soprattutto la palla nella pallavolo?|Con le mani|Con la testa|Con una mazza|Con la schiena`,
+"Sport per esperti":`
+Quale nazionale vinse il primo Mondiale di calcio, nel 1930?|Uruguay|Argentina|Brasile|Italia
+Chi segnò 13 gol in un solo Mondiale, nel 1958?|Just Fontaine|Pelé|Gerd Müller|Sándor Kocsis
+Chi vinse la maratona di Roma 1960 correndo scalzo?|Abebe Bikila|Mamo Wolde|Emil Zátopek|Paavo Nurmi
+A quale Mondiale debuttarono i cartellini giallo e rosso?|Messico 1970|Inghilterra 1966|Cile 1962|Germania 1974
+Quale arbitro italiano diresse la finale mondiale del 2002?|Pierluigi Collina|Sergio Gonella|Nicola Rizzoli|Stefano Braschi
+Quale tennista completò due volte il Grande Slam nello stesso anno solare?|Rod Laver|Björn Borg|Roy Emerson|Don Budge
+Quanti Giri d'Italia vinse Alfredo Binda?|Cinque|Tre|Quattro|Sei
+In quale anno fu fondata la FIFA?|1904|1896|1912|1930
+Quale squadra vinse la prima Coppa dei Campioni, nel 1956?|Real Madrid|Reims|Milan|Benfica
+Chi saltò 8,95 metri nel lungo nel 1991?|Mike Powell|Carl Lewis|Bob Beamon|Robert Emmiyan`}},
 
 {cat:"Geografia", ico:"🌍", temi:{
 "Italia":`
@@ -561,7 +605,18 @@ In quale Stato si trova principalmente il Grand Canyon?|Arizona|Utah|Colorado|Nu
 Tra quali Paesi si trovano le cascate del Niagara?|Stati Uniti e Canada|Stati Uniti e Messico|Brasile e Argentina|Canada e Groenlandia
 *Quale città americana è chiamata "la Grande Mela"?|New York|Miami|Chicago|Boston
 *Come si chiama la grande foresta del Brasile?|Amazzonia|Foresta Nera|Sherwood|Siberia
-*In quale Paese si porta il sombrero?|Messico|Svezia|Giappone|Egitto`}},
+*In quale Paese si porta il sombrero?|Messico|Svezia|Giappone|Egitto`,
+"Geografia per esperti":`
+Qual è la capitale del Kazakistan?|Astana|Almaty|Taškent|Biškek
+Qual è la capitale del Bhutan?|Thimphu|Kathmandu|Dacca|Paro
+Quale Paese africano ha per capitale Ouagadougou?|Burkina Faso|Mali|Niger|Benin
+Qual è il lago più grande del mondo per superficie?|Mar Caspio|Lago Superiore|Lago d'Aral|Lago Vittoria
+In quale Paese si trova la maggior parte del deserto di Atacama?|Cile|Perù|Argentina|Bolivia
+Quale stretto separa l'Asia dal Nord America?|Bering|Magellano|Davis|Hudson
+Qual è il punto più basso della terraferma?|Rive del Mar Morto|Valle della Morte|Depressione di Qattara|Rive del Mar Caspio
+Con quanti Stati confina la Germania?|Nove|Sette|Otto|Dieci
+Qual è il comune più alto d'Italia?|Sestriere|Livigno|Courmayeur|Cogne
+Quale Paese ha più fusi orari, contando i territori d'oltremare?|Francia|Russia|Stati Uniti|Regno Unito`}},
 
 {cat:"Storia", ico:"🏛️", temi:{
 "Antica Roma":`
@@ -673,7 +728,18 @@ Chi comandava, alla partenza nel 1519, la prima spedizione che fece il giro del 
 Da chi prende il nome l'America?|Amerigo Vespucci|Cristoforo Colombo|Hernán Cortés|Giovanni da Verrazzano
 *Quale generale piccolo di statura nella leggenda portava un cappello a due punte?|Napoleone|Giulio Cesare|Garibaldi|Annibale
 *Quale suora vestita di bianco e azzurro aiutava i poveri di Calcutta?|Madre Teresa|Santa Lucia|Mary Poppins|Santa Chiara
-*Quale scienziato è famoso per la mela caduta dall'albero?|Isaac Newton|Albert Einstein|Alessandro Volta|Galileo Galilei`}},
+*Quale scienziato è famoso per la mela caduta dall'albero?|Isaac Newton|Albert Einstein|Alessandro Volta|Galileo Galilei`,
+"Storia per esperti":`
+In quale anno fu concessa la Magna Charta?|1215|1066|1348|1415
+Chi fu l'ultimo imperatore romano d'Occidente, secondo la tradizione?|Romolo Augustolo|Teodosio|Onorio|Valentiniano III
+Quale pace chiuse la Guerra dei trent'anni?|Vestfalia|Augusta|Utrecht|Cateau-Cambrésis
+Chi fu il primo presidente della Repubblica eletto secondo la Costituzione italiana?|Luigi Einaudi|Enrico De Nicola|Giovanni Gronchi|Alcide De Gasperi
+Dove Napoleone sconfisse austriaci e russi nel dicembre 1805?|Austerlitz|Jena|Wagram|Marengo
+Quale imperatore estese la cittadinanza romana quasi a tutti gli uomini liberi nel 212?|Caracalla|Settimio Severo|Adriano|Costantino
+In quale anno finì la Repubblica di Venezia?|1797|1815|1748|1861
+Chi era detto "il re di maggio" in Italia?|Umberto II|Vittorio Emanuele III|Amedeo d'Aosta|Umberto I
+Quale faraone impose il culto di Aton?|Akhenaton|Ramses II|Seti I|Thutmose III
+Quale navigatore europeo doppiò per primo il Capo di Buona Speranza?|Bartolomeo Diaz|Vasco da Gama|Enrico il Navigatore|Pedro Cabral`}},
 
 {cat:"Scienza e natura", ico:"🔬", temi:{
 "Animali":`
@@ -785,7 +851,18 @@ Quale strato dell'atmosfera contiene la maggior parte dell'ozono protettivo?|Str
 Quale percentuale circa della superficie terrestre è coperta dalle acque?|71%|50%|33%|90%
 *Che cosa appare in cielo quando piove e c'è il sole?|L'arcobaleno|La Luna piena|La neve|Le stelle
 *Che cosa si sente dopo il lampo?|Il tuono|Il campanello|Il fischio|La musica
-*Quanti sono i colori dell'arcobaleno che si imparano a scuola?|Sette|Tre|Cinque|Dieci`}},
+*Quanti sono i colori dell'arcobaleno che si imparano a scuola?|Sette|Tre|Cinque|Dieci`,
+"Scienza per esperti":`
+Qual è il simbolo chimico del tungsteno?|W|Tu|Tn|Wg
+Qual è il numero atomico del carbonio?|6|12|8|14
+Quale particella fu annunciata al CERN nel 2012?|Bosone di Higgs|Neutrino|Quark top|Gluone
+Quale satellite di Saturno ha un'atmosfera densa?|Titano|Encelado|Mimas|Rea
+Quante paia di cromosomi ha di norma una cellula umana?|23|22|24|46
+Quale matematico dimostrò l'ultimo teorema di Fermat?|Andrew Wiles|Grigorij Perel'man|Terence Tao|John Nash
+Qual è l'osso più piccolo del corpo umano?|La staffa|L'incudine|Il martello|Il coccige
+Quale vitamina è l'acido ascorbico?|C|A|D|B12
+Chi propose la tavola periodica nel 1869?|Dmitrij Mendeleev|Antoine Lavoisier|John Dalton|Amedeo Avogadro
+Quale scienziata italiana vinse il Nobel nel 1986?|Rita Levi-Montalcini|Margherita Hack|Fabiola Gianotti|Maria Montessori`}},
 
 {cat:"Cultura", ico:"📚", temi:{
 "Letteratura":`
@@ -897,7 +974,18 @@ Chi è il fondatore della psicoanalisi?|Sigmund Freud|Carl Gustav Jung|Alfred Ad
 Quale filosofo fu bruciato a Campo de' Fiori nel 1600?|Giordano Bruno|Tommaso Campanella|Galileo Galilei|Girolamo Savonarola
 *Che cosa fa un filosofo?|Pensa e fa domande|Ripara le auto|Guida i treni|Fa il pane
 *Che cosa facciamo con la testa quando risolviamo un problema?|Pensiamo|Annusiamo|Camminiamo|Mastichiamo
-*Dove si prendono in prestito i libri?|In biblioteca|In piscina|In pizzeria|In palestra`}},
+*Dove si prendono in prestito i libri?|In biblioteca|In piscina|In pizzeria|In palestra`,
+"Cultura per esperti":`
+Chi fu il primo italiano a vincere il Nobel per la letteratura?|Giosuè Carducci|Grazia Deledda|Luigi Pirandello|Salvatore Quasimodo
+Quanti canti ha in tutto la "Divina Commedia"?|100|99|33|120
+Chi scrisse "L'uomo senza qualità"?|Robert Musil|Thomas Mann|Franz Kafka|Hermann Broch
+Chi dipinse "Il quarto stato"?|Giuseppe Pellizza da Volpedo|Giovanni Segantini|Giovanni Fattori|Umberto Boccioni
+Come si chiama il cavallo di Don Chisciotte?|Ronzinante|Bucefalo|Baiardo|Babieca
+Chi scrisse "Il Gattopardo"?|Giuseppe Tomasi di Lampedusa|Federico De Roberto|Leonardo Sciascia|Luigi Capuana
+Chi progettò la Casa sulla cascata?|Frank Lloyd Wright|Le Corbusier|Mies van der Rohe|Walter Gropius
+Chi scrisse "Le città invisibili"?|Italo Calvino|Dino Buzzati|Umberto Eco|Elio Vittorini
+Da quale lingua deriva la parola "algebra"?|Arabo|Greco|Latino|Persiano
+Come si chiama il padre di Ulisse?|Laerte|Telemaco|Peleo|Priamo`}},
 
 {cat:"Cucina", ico:"🍝", temi:{
 "Cucina regionale":`
@@ -1009,7 +1097,18 @@ Come si chiama la preparazione di carne marinata cotta a lungo nel vino rosso?|B
 Quale attrezzo si usa per stendere la sfoglia?|Mattarello|Mestolo|Frusta|Colino
 *Che cosa si usa per mangiare la minestra?|Il cucchiaio|La forchetta|Il coltello|Lo stecchino
 *Che cosa si usa per scolare la pasta?|Lo scolapasta|Il piatto|La tazzina|Il tagliere
-*Dove si tengono freddi i cibi?|Nel frigorifero|Nel forno|Nell'armadio|Sul balcone al sole`}},
+*Dove si tengono freddi i cibi?|Nel frigorifero|Nel forno|Nell'armadio|Sul balcone al sole`,
+"Cucina per esperti":`
+Da quale pesce si ricava il caviale?|Storione|Salmone|Lompo|Trota
+Che cos'è il "Tuber magnatum"?|Tartufo bianco|Porcino|Ovolo|Finferlo
+Quale scala misura la piccantezza?|Scoville|Brix|Mohs|Kelvin
+Chi scrisse "La scienza in cucina e l'arte di mangiar bene"?|Pellegrino Artusi|Auguste Escoffier|Bartolomeo Scappi|Gualtiero Marchesi
+Con quale vitigno si fa il Brunello di Montalcino?|Sangiovese|Nebbiolo|Montepulciano|Merlot
+Quale formaggio francese erborinato è di latte di pecora?|Roquefort|Camembert|Brie|Comté
+Che cos'era il garum?|Una salsa di pesce romana|Un pane egizio|Un vino greco|Un dolce arabo
+Quale città dà il nome all'aceto balsamico tradizionale, insieme a Reggio Emilia?|Modena|Parma|Ferrara|Mantova
+Da che cosa si ricava l'agar-agar?|Alghe|Ossa|Mais|Patate
+Quale riso veronese ha il marchio IGP?|Vialone nano|Carnaroli|Arborio|Basmati`}},
 
 {cat:"Tempo libero", ico:"🎲", temi:{
 "Tecnologia":`
@@ -1121,5 +1220,120 @@ Un mattone pesa un chilo più mezzo mattone: quanto pesa il mattone?|Due chili|U
 In una corsa superi il secondo: in che posizione sei?|Secondo|Primo|Terzo|Ultimo
 *Ha quattro gambe ma non cammina: che cos'è?|Il tavolo|Il cavallo|Il gatto|Il bambino
 *Ha le lancette ma non punge: che cos'è?|L'orologio|L'ape|Il riccio|Il cactus
-*Più ti asciuga e più si bagna: che cos'è?|L'asciugamano|Il sole|Il phon|Il sapone`}}
+*Più ti asciuga e più si bagna: che cos'è?|L'asciugamano|Il sole|Il phon|Il sapone`,
+"Curiosità per esperti":`
+Quante carte ha un mazzo completo di tarocchi?|78|72|80|64
+In quale anno uscì il Commodore 64?|1982|1979|1985|1987
+Quale matematico inglese contribuì a decifrare Enigma?|Alan Turing|John von Neumann|Claude Shannon|Bertrand Russell
+Chi ideò il cubo magico?|Ernő Rubik|László Bíró|Dennis Gabor|János Bolyai
+Quante tessere ha il domino classico?|28|24|32|36
+In quale città nacque la Nintendo?|Kyoto|Tokyo|Osaka|Nagoya
+Chi inventò la penna a sfera moderna?|László Bíró|Marcel Bich|Lewis Waterman|Ernő Rubik
+Quante caselle ha il gioco dell'oca tradizionale?|63|90|50|100
+Quale computer batté Kasparov nel 1997?|Deep Blue|AlphaGo|Watson|Stockfish
+Quale azienda lanciò il Walkman?|Sony|Philips|Panasonic|Aiwa`}}
 ];
+/* Difficoltà delle domande per adulti, nell'ordine in cui sono scritte: 1 facile, 2 media, 3 difficile.
+   Gli argomenti "per esperti" valgono sempre 3, quelli non elencati 2. */
+window.LIVELLI = {
+ "Tradizioni di Natale": "1311112",
+ "Film di Natale": "2223122",
+ "Canzoni di Natale": "1133321",
+ "Dolci e piatti delle feste": "1112121",
+ "Natale nel mondo": "3213112",
+ "Babbo Natale e le renne": "1122132",
+ "Capodanno ed Epifania": "1121221",
+ "Presepe e personaggi": "1233123",
+ "Racconti di Natale": "1122232",
+ "Inverno e neve": "1211111",
+ "Cinema italiano": "1121111",
+ "Cinema internazionale": "1211111",
+ "Cartoni animati": "1121232",
+ "Serie TV": "2121111",
+ "Televisione italiana": "1221211",
+ "Disney e Pixar": "1112112",
+ "Supereroi": "1111221",
+ "Oscar e premi": "3112131",
+ "Attori e attrici": "2111111",
+ "Commedie italiane": "1112121",
+ "Musica italiana": "1111112",
+ "Sanremo": "2311132",
+ "Rock e pop internazionale": "1111111",
+ "Opera e classica": "1211122",
+ "Cantautori": "1211112",
+ "Strumenti musicali": "1231321",
+ "Anni 80 e 90": "1111121",
+ "Canzoni per bambini": "1122231",
+ "Canzone napoletana": "3212113",
+ "Danza e ballo": "1112111",
+ "Calcio": "1111112",
+ "Regole del calcio": "1222232",
+ "Olimpiadi": "1112112",
+ "Motori": "1111211",
+ "Tennis e altri sport": "1111111",
+ "Mondiali ed Europei di calcio": "1111112",
+ "Serie A e club": "1111122",
+ "Ciclismo": "1222121",
+ "Sci e sport invernali": "1112122",
+ "Basket e pallavolo": "1112121",
+ "Italia": "1111212",
+ "Capitali del mondo": "2211222",
+ "Europa": "1112211",
+ "Mondo": "1111121",
+ "Bandiere": "1212111",
+ "Regioni e capoluoghi": "1122111",
+ "Monumenti famosi": "1132211",
+ "Mari e isole": "1122111",
+ "Fiumi, laghi e monti": "1111311",
+ "Le Americhe": "1111121",
+ "Antica Roma": "1111112",
+ "Storia d'Italia": "1121221",
+ "Storia del mondo": "1121121",
+ "Invenzioni e scoperte": "1212111",
+ "Antica Grecia": "1111212",
+ "Antico Egitto": "1212212",
+ "Medioevo": "1121211",
+ "Rinascimento": "1112121",
+ "Il Novecento": "1111112",
+ "Grandi personaggi": "1111111",
+ "Animali": "1121111",
+ "Corpo umano": "2121111",
+ "Spazio": "1111111",
+ "Piante e natura": "1113211",
+ "Matematica e logica": "1111112",
+ "Scienza di tutti i giorni": "1221121",
+ "Dinosauri e preistoria": "2112212",
+ "Mare e pesci": "1111112",
+ "Cani, gatti e animali di casa": "1111112",
+ "Meteo e pianeta Terra": "2121122",
+ "Letteratura": "1111111",
+ "Arte": "1111121",
+ "Mitologia": "1111111",
+ "Lingua italiana": "2111212",
+ "Proverbi": "1111112",
+ "Bibbia e santi": "1111212",
+ "Fiabe e libri per ragazzi": "1121211",
+ "Teatro": "1122122",
+ "Latino e modi di dire": "1111311",
+ "Filosofi e pensatori": "2122112",
+ "Cucina regionale": "1111111",
+ "Vini e bevande": "2222211",
+ "Cucina dal mondo": "1112121",
+ "Pasta e primi piatti": "1121121",
+ "Formaggi e salumi": "1131122",
+ "Dolci italiani": "1111122",
+ "Frutta e verdura": "1131122",
+ "Pizza e pane": "2111221",
+ "Erbe e spezie": "2122311",
+ "Tecniche e attrezzi": "1211121",
+ "Tecnologia": "2122113",
+ "Videogiochi": "1212212",
+ "Giochi da tavolo e carte": "1111112",
+ "Marchi e moda": "1121112",
+ "Napoli e Campania": "1111111",
+ "Brescia e lago di Garda": "1211112",
+ "Mestieri": "1233123",
+ "Auto e trasporti": "1121111",
+ "Internet e social": "1212111",
+ "Indovinelli": "1122132"
+};

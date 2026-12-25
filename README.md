@@ -28,6 +28,14 @@ Serve internet su tutti i dispositivi. Il collegamento è più affidabile se son
 
 Nel passo della durata scegli tu: **a voce** (decide il conduttore) oppure **toccando la risposta** (chi si prenota sceglie sul telefono e il gioco corregge).
 
+## Cosa si imposta all'inizio
+
+- **Chi risponde:** chi si prenota per primo, oppure tutti insieme dal telefono.
+- **Difficoltà:** facili, medie, difficili, con punti diversi se vuoi (5, 10, 15).
+- **Formula:** partita unica o torneo a eliminazione da 3 a 32 squadre, dai sedicesimi alla finale.
+- **Extra:** jolly, domanda finale con puntata, premi di fine partita.
+- **Foto e musica:** sono due categorie di argomenti. Puoi caricare anche le tue basi audio: restano sul tuo dispositivo.
+
 ## Contestazioni e spareggio
 
 - **Domanda contestata:** annulla la domanda in corso, toglie i punti che ha dato e ne fa uscire un'altra. Quella contestata non torna più su quel dispositivo.
@@ -42,7 +50,7 @@ Nel passo della durata scegli tu: **a voce** (decide il conduttore) oppure **toc
 
 Dal gioco: **Argomenti > Aggiungi domande vostre** (restano su quel dispositivo).
 
-Per tutti: modifica `domande.js`, una domanda per riga:
+Le domande con immagini e melodie sono in `media.js`. Per aggiungerne altre a tutti: modifica `domande.js`, una domanda per riga:
 
     Domanda|Giusta|Sbagliata|Sbagliata|Sbagliata
 
@@ -50,4 +58,4 @@ Con `*` davanti è una domanda per bambini.
 
 ## Librerie incluse
 
-PeerJS (MIT), qrcode-generator (MIT), carattere Lilita One (SIL OFL).
+PeerJS (MIT), qrcode-generator (MIT), carattere Lilita One (SIL OFL), bandiere flag-icons (MIT), sagome Natural Earth (pubblico dominio). Le foto vengono da Wikimedia Commons: autore e licenza sono in `media.js` e compaiono con la risposta. Le melodie sono di pubblico dominio.

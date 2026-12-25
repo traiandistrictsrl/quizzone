@@ -72,6 +72,15 @@ summary h3{flex:1}details .chips{padding:2px 0 18px}
 #toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));width:max-content;transform:translateX(-50%);background:#fff;color:#1c2b25;padding:12px 18px;border-radius:12px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;z-index:9}#toast.on{opacity:1}
 .opz li.tocca{padding:0;background:#fff;box-shadow:inset 0 0 0 2px #8e1717}.opz li button{display:flex;gap:10px;width:100%;min-height:52px;padding:10px 12px;background:none;text-align:left;font-weight:700;align-items:center;border-radius:10px}
 .opz li.tocca:active{background:#ffe2dc}.opz li.sba{text-decoration:line-through;opacity:.5}.opz li.scelta{box-shadow:inset 0 0 0 3px var(--inchiostro)}
+/* immagini, esiti, premi, torneo */
+.foto{display:block;width:100%;max-height:min(44dvh,420px);object-fit:contain;border-radius:10px;margin:4px 0 14px;background:#0000000d}
+.ascolta{font-weight:700;margin:10px 0 0}.cred{font-size:13px;opacity:.75;margin-top:4px}
+.freccia svg{display:block;transition:transform .15s}.freccia[aria-expanded=true] svg{transform:rotate(180deg)}
+.squadra input.nomesq{background:var(--carta);color:var(--inchiostro);padding:8px 12px;margin:4px 0 8px}
+.esito{margin:16px 0}.esito td:first-child{width:30px;font-weight:700;color:#ffb3a8}.esito .si td:first-child{color:#8fe39b}
+.premi{list-style:none;margin:10px 0;padding:0}.premi li{display:grid;padding:12px 0;border-bottom:1px solid var(--riga)}.premi b{font:24px/1.15 Lilita;color:var(--oro);overflow-wrap:anywhere}
+.tab{display:flex;gap:18px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x proximity}.turno{flex:0 0 210px;display:flex;flex-direction:column;justify-content:space-around;gap:12px;scroll-snap-align:start}.turno h3{font-size:18px}
+.sfida{background:var(--velo);border-radius:12px;padding:4px 12px}.sfida div{display:flex;justify-content:space-between;gap:8px;padding:8px 0}.sfida div+div{border-top:1px solid var(--riga)}.sfida span{overflow-wrap:anywhere;min-width:0}.sfida .v{font-weight:700;color:var(--oro)}.sfida .p{opacity:.6}.sfida.ora{box-shadow:0 0 0 3px var(--oro)}
 /* schermo TV */
 .tv main{max-width:1500px;padding:3vh 4vw}
 .tv .carta{padding:4vh 3vw}.tv .carta .testo{font-size:clamp(30px,4.4vw,76px)}.tv .carta .tema{font-size:clamp(18px,1.8vw,30px)}
