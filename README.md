@@ -61,3 +61,7 @@ Con `*` davanti è una domanda per bambini.
 ## Librerie incluse
 
 PeerJS (MIT), qrcode-generator (MIT), carattere Lilita One (SIL OFL), bandiere flag-icons (MIT), sagome Natural Earth (pubblico dominio). Le foto vengono da Wikimedia Commons: autore e licenza sono in `media.js` e compaiono con la risposta. Le melodie sono di pubblico dominio; le registrazioni vengono da Wikimedia Commons, con autore e licenza accanto a ognuna.
+
+## Voci delle battute
+
+La cartella `voci/` contiene le battute registrate (sintesi SVOX Pico): `categoria-numero.mp3`, nell'ordine di `battute.js`. Se si cambia una battuta va rigenerato anche il suo file.
